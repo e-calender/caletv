@@ -333,480 +333,415 @@ https://tv-trtturk.medya.trt.com.tr/master_480.m3u8
 https://tv-trtbelgesel.medya.trt.com.tr/master_480.m3u8
 
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/GitLatte/m3ueditor/refs/heads/site/images/kanal-gorselleri/turkiye/trt-1-tr.png" group-title="Ulusal",TRT 1
+#EXTINF:-1  tvg-name="TRT 1" tvg-id="ext" group-title="Yeni",TRT 1
 https://trt.daioncdn.net/trt-1/master.m3u8?app=clean
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Show_TV_logo.svg/250px-Show_TV_logo.svg.png" group-title="Ulusal",Show TV
+#EXTINF:-1  tvg-name="Show TV" tvg-id="ext" group-title="Yeni",Show TV
 https://www.showtv.com.tr/canli-yayin
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/NOW_TV_%28Turkey%29_wordmark-red.svg/960px-NOW_TV_%28Turkey%29_wordmark-red.png" group-title="Ulusal",NOW
+#EXTINF:-1  tvg-name="NOW" tvg-id="ext" group-title="Yeni",NOW
 https://www.nowtv.com.tr/canli-yayin
-#EXTINF:-1 tvg-logo="https://images.seeklogo.com/logo-png/30/2/star-tv-logo-png_seeklogo-309642.png" group-title="Ulusal",Star TV
+#EXTINF:-1  tvg-name="Star TV" tvg-id="ext" group-title="Yeni",Star TV
 https://dogus.impresents.workers.dev/startv
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/tr/6/68/Tv8_Yeni_Logo.png" group-title="Ulusal",TV8
+#EXTINF:-1  tvg-name="TV8" tvg-id="ext" group-title="Yeni",TV8
 https://www.tv8.com.tr/canli-yayin
-#EXTINF:-1 tvg-logo="https://gitlatte.github.io/m3ueditor/images/kanal-gorselleri/turkiye/360-tr.png" group-title="Ulusal",360
+#EXTINF:-1  tvg-name="360" tvg-id="ext" group-title="Yeni",360
 https://360tv-live.lg.mncdn.com/tv360_turkmedya/live.m3u8
-#EXTINF:-1 tvg-logo="https://turkey.mom-rsf.org/uploads/_processed_/e/7/csm_241-101_import_d773c9bbb4.png" group-title="Ulusal",Kanal 7
+#EXTINF:-1  tvg-name="Kanal 7" tvg-id="ext" group-title="Yeni",Kanal 7
 https://kanal7-live.daioncdn.net/kanal7/kanal7.m3u8
-#EXTINF:-1 tvg-logo="https://gitlatte.github.io/m3ueditor/images/kanal-gorselleri/turkiye/a2-tr.png" group-title="Ulusal",A2
+#EXTINF:-1  tvg-name="A2" tvg-id="ext" group-title="Yeni",A2
 https://www.atv.com.tr/a2tv/canli-yayin
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/tr/a/ae/Tv2_logo_%282026%29.png" group-title="Ulusal",Tv2
+#EXTINF:-1  tvg-name="Tv2" tvg-id="ext" group-title="Yeni",Tv2
 https://ackaxsqacw.turknet.ercdn.net/ozfkfbbjba/teve2/teve2.m3u8
-#EXTINF:-1 tvg-logo="https://i.ibb.co/jP6rFMrG/TRT-GENC-kare-transparan.png" group-title="Ulusal",TRT GENÇ
+#EXTINF:-1  tvg-name="TRT GEN�" tvg-id="ext" group-title="Yeni",TRT GEN�
 https://tv-trtgenc.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 tvg-logo="https://i.ibb.co/KxJCzH0Y/TRT-AVAZ-transparan.png" group-title="Ulusal",TRT Avaz
+#EXTINF:-1  tvg-name="TRT Avaz" tvg-id="ext" group-title="Yeni",TRT Avaz
 https://tv-trtavaz.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 tvg-logo="https://i.ibb.co/fYv5GLCG/TRT-TURK-transparan.png" group-title="Ulusal",TRT Türk
+#EXTINF:-1  tvg-name="TRT T�rk" tvg-id="ext" group-title="Yeni",TRT T�rk
 https://tv-trtturk.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 tvg-logo="https://itv224186.tmp.tivibu.com.tr:6430/images/poster/20250809846224.png" group-title="Ulusal",TV4
+#EXTINF:-1  tvg-name="TV4" tvg-id="ext" group-title="Yeni",TV4
 https://tv4-live.lg.mncdn.com/tv4_turkmedya/live.m3u8
-#EXTINF:-1 tvg-logo="https://itv224186.tmp.tivibu.com.tr:6430/images/poster/20250801839153.png" group-title="Ulusal",TRT 2
+#EXTINF:-1  tvg-name="TRT 2" tvg-id="ext" group-title="Yeni",TRT 2
 https://tv-trt2.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 tvg-logo="https://i.ibb.co/YB2VsQqG/TRT-SPOR-transparan.png" group-title="Spor",TRT Spor
+#EXTINF:-1  tvg-name="TRT Spor" tvg-id="ext" group-title="Yeni",TRT Spor
 https://trt.daioncdn.net/trtspor/master.m3u8?app=web
-#EXTINF:-1 tvg-logo="https://i.ibb.co/Gf8zF2cf/TRT-EBA-TV-transparan.png" group-title="Ulusal",TRT EBA
+#EXTINF:-1  tvg-name="TRT EBA" tvg-id="ext" group-title="Yeni",TRT EBA
 https://tv-e-okul01.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/DMAX_Spain_2023_Logo.svg/960px-DMAX_Spain_2023_Logo.svg.png" group-title="Belgesel",DMAX
+#EXTINF:-1  tvg-name="DMAX" tvg-id="ext" group-title="Yeni",DMAX
 https://dogus.daioncdn.net/dmax/dmax.m3u8?ce=3&app=5a02c599-d17e-4982-9b04-090934d51af7
-#EXTINF:-1 tvg-logo="https://brandslogos.com/wp-content/uploads/images/large/tlc-logo.png" group-title="Belgesel",TLC
+#EXTINF:-1  tvg-name="TLC" tvg-id="ext" group-title="Yeni",TLC
 https://dogus.daioncdn.net/tlc/tlc.m3u8?ce=3&app=1aca0aa1-06e3-41ff-a8e5-38d7df475469
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/GitLatte/m3ueditor/refs/heads/site/images/kanal-gorselleri/turkiye/trt-belgesel-tr.png" group-title="Belgesel",TRT Belgesel
+#EXTINF:-1  tvg-name="TRT Belgesel" tvg-id="ext" group-title="Yeni",TRT Belgesel
 https://tv-trtbelgesel.medya.trt.com.tr/master.m3u8?app=clean
-#EXTINF:-1 tvg-logo="https://www.aztv.az/theme/img/logo-512.png" group-title="Azerbaycan",AZTV 1
+#EXTINF:-1  tvg-name="AZTV 1" tvg-id="ext" group-title="Yeni",AZTV 1
 https://str.yodacdn.net/azertv/index.m3u8
-#EXTINF:-1 tvg-logo="https://cdn.technettv.com/channel/14715/logo_256_1659592459.png" group-title="Azerbaycan",Mədəniyyət TV
+#EXTINF:-1  tvg-name="M" tvg-id="ext" group-title="Yeni",M
 https://str.yodacdn.net/medeniyyettele/index.m3u8
-#EXTINF:-1 tvg-logo="https://cdn.technettv.com/channel/10423/logo_256_1659589825.jpeg" group-title="Azerbaycan",Xəzər TV
+#EXTINF:-1  tvg-name="X" tvg-id="ext" group-title="Yeni",X
 https://sunar.impresents.workers.dev/xezertv
-#EXTINF:-1 tvg-logo="https://cdn.technettv.com/channel/10422/logo_256.png" group-title="Azerbaycan",Ictimai Televiziya
+#EXTINF:-1  tvg-name="Ictimai Televiziya" tvg-id="ext" group-title="Yeni",Ictimai Televiziya
 https://sunar.impresents.workers.dev/itv
-#EXTINF:-1 tvg-logo="https://cdn.technettv.com/channel/14680/logo_256_1659591816.png" group-title="Azerbaycan",ARB
+#EXTINF:-1  tvg-name="ARB" tvg-id="ext" group-title="Yeni",ARB
 https://sunar.impresents.workers.dev/arb
-#EXTINF:-1 tvg-logo="https://cdn.technettv.com/channel/10421/logo_256_1660800461.png" group-title="Azerbaycan",CBC
-https://volo.impresents.workers.dev/watch/cbc-tv-az.m3u8
-#EXTINF:-1 tvg-logo="https://cdn.technettv.com/channel/14687/logo_256_1659591924.jpg" group-title="Azerbaycan",ARB 24
+#EXTINF:-1  tvg-name="ARB 24" tvg-id="ext" group-title="Yeni",ARB 24
 https://sunar.impresents.workers.dev/arb24
-#EXTINF:-1 tvg-logo="https://cdn.technettv.com/channel/33027/logo_256.png" group-title="Azerbaycan",BakuTV
+#EXTINF:-1  tvg-name="BakuTV" tvg-id="ext" group-title="Yeni",BakuTV
 https://rtmp.baku.tv/hls/bakutv_1080p.m3u8
-#EXTINF:-1 tvg-logo="https://cdn.technettv.com/channel/14743/logo_256_1659592875.png" group-title="Azerbaycan",Space TV
+#EXTINF:-1  tvg-name="Space TV" tvg-id="ext" group-title="Yeni",Space TV
 https://sunar.impresents.workers.dev/spacetv
-#EXTINF:-1 tvg-logo="https://cdn.technettv.com/channel/14736/logo_256_1659592776.png" group-title="Azerbaycan",Real TV
+#EXTINF:-1  tvg-name="Real TV" tvg-id="ext" group-title="Yeni",Real TV
 https://sunar.impresents.workers.dev/realtv
-#EXTINF:-1 tvg-logo="https://cdn.technettv.com/channel/14694/logo_256_1659592213.jpg" group-title="Azerbaycan",ARB Günəş
+#EXTINF:-1  tvg-name="ARB G�n" tvg-id="ext" group-title="Yeni",ARB G�n
 https://sunar.impresents.workers.dev/arbgunes
-#EXTINF:-1 tvg-logo="https://cdn.technettv.com/channel/14715/logo_256_1659592459.png" group-title="Azerbaycan",Mədəniyyət TV
+#EXTINF:-1  tvg-name="M" tvg-id="ext" group-title="Yeni",M
 https://volo.impresents.workers.dev/watch/medeniyet-tv-canli-yayin.m3u8
-#EXTINF:-1 tvg-logo="https://cdn.technettv.com/channel/14757/logo_256_1659593250.png" group-title="Azerbaycan",Dünya TV
+#EXTINF:-1  tvg-name="D�nya TV" tvg-id="ext" group-title="Yeni",D�nya TV
 https://sunar.impresents.workers.dev/dunyatv
-#EXTINF:-1 tvg-logo="https://cdn.technettv.com/channel/14701/logo_256_1659592190.png" group-title="Azerbaycan",Kanal S
+#EXTINF:-1  tvg-name="Kanal S" tvg-id="ext" group-title="Yeni",Kanal S
 https://sunar.impresents.workers.dev/kanals
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/en/a/a1/MTV_Azerbaijan_Logo.png" group-title="Azerbaycan",MTV
+#EXTINF:-1  tvg-name="MTV" tvg-id="ext" group-title="Yeni",MTV
 https://sunar.impresents.workers.dev/myztv
-#EXTINF:-1 tvg-logo="https://cdn.technettv.com/channel/10424/logo_256.jpeg" group-title="Azerbaycan",ATV Azerbaycan
+#EXTINF:-1  tvg-name="ATV Azerbaycan" tvg-id="ext" group-title="Yeni",ATV Azerbaycan
 https://lives.atv.az:5443/ATV_TV_STREAM/streams/atvcanli.m3u8
-#EXTINF:-1 tvg-logo="https://cdn.technettv.com/channel/14778/logo_256_1659593579.png" group-title="Azerbaycan",GunAz TV
-https://tv.gunaz.tv/hls/live.m3u8
-#EXTINF:-1 tvg-logo="https://vipotv.com/wp-content/uploads/2024/05/Show-Plus-TV-canli-izle-vipotv.png" group-title="Azerbaycan",Show Plus Tv
+#EXTINF:-1  tvg-name="Show Plus Tv" tvg-id="ext" group-title="Yeni",Show Plus Tv
 https://rtmp.showplus.tv/hls/myshow.m3u8
-#EXTINF:-1 tvg-logo="https://vipotv.com/wp-content/uploads/2024/07/ayaz-tv-izle-vipotv.png" group-title="Azerbaycan",Ayaz Tv
+#EXTINF:-1  tvg-name="Ayaz Tv" tvg-id="ext" group-title="Yeni",Ayaz Tv
 https://janya-ayaztv.vgcdn.net/ptnr-VipoTV/title-Ayaz_TV/v1/vglive-sk-934820/main.m3u8
-#EXTINF:-1 tvg-logo="https://www.egemengzt.com/images/haber/images_2_bba4a666e431feb7b173.jpeg" group-title="Haber",Koza TV
+#EXTINF:-1  tvg-name="Koza TV" tvg-id="ext" group-title="Yeni",Koza TV
 https://live.artidijitalmedya.com/artidijital_kozatv/kozatv/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://www.tarimtv.gov.tr/uploads/logo/basliksiz-3nC8dUbGZs.png" group-title="Belgesel",Tarım TV
+#EXTINF:-1  tvg-name="Tar" tvg-id="ext" group-title="Yeni",Tar
 https://tarimtv.impresents.workers.dev/
-#EXTINF:-1 tvg-logo="https://agrotvcomtr.teimg.com/agrotv-com-tr/uploads/2024/09/100x400-1.png" group-title="Belgesel",AgroTv
+#EXTINF:-1  tvg-name="AgroTv" tvg-id="ext" group-title="Yeni",AgroTv
 https://agro.fatihdemirsoy.com:8181/memfs/5ff3d33b-25c1-400c-99ab-a60caa4c6873_output_0.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/turkey/ciftci-tv-tr.png" group-title="Belgesel",Çiftçi TV
+#EXTINF:-1  tvg-name="�ift�i TV" tvg-id="ext" group-title="Yeni",�ift�i TV
 https://live.artidijitalmedya.com/artidijital_ciftcitv/ciftcitv/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://www.digiturkburada.com.tr/kanal3/kanal-buyuk/koy-tv-buyuk.png" group-title="Belgesel",Köy TV
+#EXTINF:-1  tvg-name="K�y TV" tvg-id="ext" group-title="Yeni",K�y TV
 http://sultanios.alwaysdata.net/vavo.php?ID=870320507
-#EXTINF:-1 tvg-logo="https://i.imgur.com/C3m6w5S.png" group-title="Dini",Meltem TV
-https://vhxyrsly.rocketcdn.com/meltemtv/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/gOPAi2c.png" group-title="Kıbrıs",BRT 1
+#EXTINF:-1  tvg-name="BRT 1" tvg-id="ext" group-title="Yeni",BRT 1
 https://edge.kuzeykibrissmart.tv/brt1hd/bant1/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/t5kbIuj.png" group-title="Kıbrıs",BRT 2
+#EXTINF:-1  tvg-name="BRT 2" tvg-id="ext" group-title="Yeni",BRT 2
 https://edge.kuzeykibrissmart.tv/brt2hd/bant1/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://www.trt.net.tr/_nuxt/img/trt-fm-radyo-kanali.f4fa31f.png" group-title="Radyo",TRT FM
+#EXTINF:-1  tvg-name="TRT FM" tvg-id="ext" group-title="Yeni",TRT FM
 https://rd-trtfm.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 tvg-logo="https://www.trt.net.tr/_nuxt/img/trt-turku-radyo-kanali.7cd2153.png" group-title="Radyo",TRT Türkü
+#EXTINF:-1  tvg-name="TRT T�rk�" tvg-id="ext" group-title="Yeni",TRT T�rk�
 https://rd-trtturku.medya.trt.com.tr/master_128.m3u8
-#EXTINF:-1 tvg-logo="https://www.trt.net.tr/_nuxt/img/trt-nagme-radyo-kanali.287afc0.png" group-title="Radyo",TRT Nagme
+#EXTINF:-1  tvg-name="TRT Nagme" tvg-id="ext" group-title="Yeni",TRT Nagme
 https://rd-trtnagme.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 tvg-logo="https://www.trt.net.tr/_nuxt/img/trt-radyo-1-radyo-kanali.1dc612f.png" group-title="Radyo",TRT Radyo 1
+#EXTINF:-1  tvg-name="TRT Radyo 1" tvg-id="ext" group-title="Yeni",TRT Radyo 1
 https://trt.radyotvonline.net/trt1
-#EXTINF:-1 tvg-logo="https://www.trt.net.tr/_nuxt/img/trt-radyo-haber-radyo-kanali.4efd784.png" group-title="Radyo",TRT Radyo Haber
+#EXTINF:-1  tvg-name="TRT Radyo Haber" tvg-id="ext" group-title="Yeni",TRT Radyo Haber
 https://trt.radyotvonline.net/trt_haber.aac
-#EXTINF:-1 tvg-logo="https://www.trt.net.tr/_nuxt/img/trt-radyo-3-radyo-kanali.101a3cf.png" group-title="Radyo",TRT Radyo 3
+#EXTINF:-1  tvg-name="TRT Radyo 3" tvg-id="ext" group-title="Yeni",TRT Radyo 3
 https://rd-trtradyo3.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 tvg-logo="https://static.mytuner.mobi/media/tvos_radios/faj3mgnsmwzu.png" group-title="Radyo",Türkiye Polis Radyosu
+#EXTINF:-1  tvg-name="T�rkiye Polis Radyosu" tvg-id="ext" group-title="Yeni",T�rkiye Polis Radyosu
 https://m.egm.gov.tr:8093/stream
-#EXTINF:-1 tvg-logo="https://muzrad.com/wp-content/uploads/2017/05/muzrad_meteorolojinin-sesi-radyosunun-arayuzu-yenilendi.jpg" group-title="Radyo",Meteorolojinin Sesi
+#EXTINF:-1  tvg-name="Meteorolojinin Sesi" tvg-id="ext" group-title="Yeni",Meteorolojinin Sesi
 https://radyomgm.canliyayinda.com/;
-#EXTINF:-1 tvg-logo="https://www.canliradyodinle.fm/wp-content/uploads/virgin-radio.jpg" group-title="Radyo",Virgin Radio Türkiye
+#EXTINF:-1  tvg-name="Virgin Radio T�rkiye" tvg-id="ext" group-title="Yeni",Virgin Radio T�rkiye
 https://playerservices.streamtheworld.com/api/livestream-redirect/VIRGIN_RADIO_ITUNES.mp3
-#EXTINF:-1 tvg-logo="https://www.canliradyodinle.fm/wp-content/uploads/radyo-pal-station.jpg" group-title="Radyo",Pal Station
+#EXTINF:-1  tvg-name="Pal Station" tvg-id="ext" group-title="Yeni",Pal Station
 http://shoutcast.radyogrup.com:1020/;
-#EXTINF:-1 tvg-logo="https://www.canliradyodinle.fm/wp-content/uploads/pal-nostalji-radyo.jpg" group-title="Radyo",Pal Nostalji
+#EXTINF:-1  tvg-name="Pal Nostalji" tvg-id="ext" group-title="Yeni",Pal Nostalji
 http://shoutcast.radyogrup.com:1010/;
-#EXTINF:-1 tvg-logo="https://www.canliradyodinle.fm/wp-content/uploads/45lik-radyo-fm.jpg" group-title="Radyo",Radyo 45lik
+#EXTINF:-1  tvg-name="Radyo 45lik" tvg-id="ext" group-title="Yeni",Radyo 45lik
 https://stream.radyo45lik.com:4545/stream
-#EXTINF:-1 tvg-logo="https://www.canliradyodinle.fm/wp-content/uploads/radyo-seymen.jpg" group-title="Radyo",Radyo Seymen
+#EXTINF:-1  tvg-name="Radyo Seymen" tvg-id="ext" group-title="Yeni",Radyo Seymen
 https://yayin.radyoseymen.com.tr:1070/stream
-#EXTINF:-1 tvg-logo="https://www.canliradyodinle.fm/wp-content/uploads/radyo-odtu.jpg" group-title="Radyo",Radyo ODTÜ
+#EXTINF:-1  tvg-name="Radyo ODT�" tvg-id="ext" group-title="Yeni",Radyo ODT�
 http://stream.radyoodtu.com.tr/rock;
-#EXTINF:-1 tvg-logo="https://i0.wp.com/bluesradio.gr/wp-content/uploads/2017/12/letsgoblues-radio-trans.png" group-title="Radyo",Blues Radio
+#EXTINF:-1  tvg-name="Blues Radio" tvg-id="ext" group-title="Yeni",Blues Radio
 https://strm112.1.fm/blues_mobile_mp3
-#EXTINF:-1 tvg-logo="https://asset.istanbulfm.com.tr/image/300x300/channels/v3/logo_3005.png?v=16" group-title="Radyo",İstanbul FM Nostalji
-https://yayin.istanbulfm.com.tr/istanbulfm/nostalji/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://asset.istanbulfm.com.tr/image/300x300/channels/v3/logo_3009.png?v=7" group-title="Radyo",İstanbul FM Alaturka
-https://yayin.istanbulfm.com.tr/istanbulfm/alaturka/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://www.hepsibest.com/wp-content/uploads/2025/02/kina-slider.png" group-title="Radyo",Best Kına
+#EXTINF:-1  tvg-name="Best K" tvg-id="ext" group-title="Yeni",Best K
 https://hepsibest.radyotvonline.net/bestkina
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/GitLatte/m3ueditor/refs/heads/site/images/kanal-gorselleri/turkiye/trt-1-tr.png" group-title="Ulusal",TRT 1 Test
+#EXTINF:-1  tvg-name="TRT 1 Test" tvg-id="ext" group-title="Yeni",TRT 1 Test
 https://tv-trt1-esdai.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/NOW_TV_%28Turkey%29_wordmark-red.svg/960px-NOW_TV_%28Turkey%29_wordmark-red.png" group-title="Ulusal",NOW TV Test
-https://viptine.site/2/vavoo.php?hls=2578197593a87a0ba68631
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Show_TV_logo.svg/250px-Show_TV_logo.svg.png" group-title="Ulusal",Show TV Test
-https://viptine.site/2/vavoo.php?hls=8795889605c7795ac9528
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/TRT_4K_logo.svg/3840px-TRT_4K_logo.png" group-title="Ulusal",TRT 4K
-https://viptine.site/2/vavoo.php?hls=3317656516b0224418b6a8
-#EXTINF:-1 tvg-logo="https://naturetimetv.com/wp-content/uploads/2023/05/NatureTime_white_Primary.png" group-title="Belgesel",Nature Time Türkçe
+#EXTINF:-1  tvg-name="Nature Time T�rk�e" tvg-id="ext" group-title="Yeni",Nature Time T�rk�e
 https://raw.githubusercontent.com/sunarproje/yt/main/streams/naturetime.m3u8
-#EXTINF:-1 tvg-logo="https://naturetimetv.com/wp-content/uploads/2023/05/NatureTime_white_Primary.png" group-title="Belgesel",Nature Time Türkçe 2
+#EXTINF:-1  tvg-name="Nature Time T�rk�e 2" tvg-id="ext" group-title="Yeni",Nature Time T�rk�e 2
 https://raw.githubusercontent.com/sunarproje/yt/main/streams/naturetime2.m3u8
-#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Hdkaradenizlogo.png/250px-Hdkaradenizlogo.png" group-title="Yerel",KARADENİZ TV
+#EXTINF:-1  tvg-name="KARADEN" tvg-id="ext" group-title="Yeni",KARADEN
 https://panel.5gtvhosting.com:2020/hls/karadeniztv/karadeniztv.m3u8
-#EXTINF:-1 tvg-logo="https://ryok.tvheryerde.com/ake/resize/500/500/channellogos//1778570143261-logoSec.png" group-title="Belgesel",National Geographic
-https://viptine.site/2/vavoo.php?hls=1960546091bcaf052d3800
-#EXTINF:-1 tvg-logo="https://ryok.tvheryerde.com/ake/resize/500/500/channellogos//1778570141589-logoSec.png" group-title="Belgesel",Natgeo Wild
-https://viptine.site/2/vavoo.php?hls=1519237116daf8e783a22b
-#EXTINF:-1 tvg-logo="https://tvlogolar.xyz/europa/turkey/bbcearth.png" group-title="Belgesel",Bbc Earth
-https://viptine.site/2/vavoo.php?hls=22284968562a623d1b95b4
-#EXTINF:-1 tvg-logo="https://cosmobluemedia.com/wp-content/uploads/elementor/thumbs/docu-screen-qgrlw9k53qtkw9x3e5srongpk03r2ri6ef69wswoky.png" group-title="Belgesel",DocuScreen
+#EXTINF:-1  tvg-name="DocuScreen" tvg-id="ext" group-title="Yeni",DocuScreen
 https://65.108.239.207/docubox/index.m3u8
-#EXTINF:-1 tvg-logo="https://ryok.tvheryerde.com/ake/resize/500/500/channellogos//1778570178301-logoSec.png" group-title="Belgesel",Love Nature
-https://viptine.site/2/vavoo.php?hls=259380083927b83aced3e1
-#EXTINF:-1 tvg-logo="https://i.imgur.com/72JmyjM.png" group-title="Belgesel",Nature Time
+#EXTINF:-1  tvg-name="Nature Time" tvg-id="ext" group-title="Yeni",Nature Time
 https://amg00090-blueantmedia-naturetime-samsungfr-yakbf.amagi.tv/playlist/amg00090-blueantmedia-naturetime-samsungfr/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.ibb.co/Qv1tzH0W/destnat.png" group-title="Belgesel",Destination Nature
+#EXTINF:-1  tvg-name="Destination Nature" tvg-id="ext" group-title="Yeni",Destination Nature
 https://d2cl8wi5f8zf1j.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-0ay35jkybhd8m/DestinationNature_FR.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/9a/Traceurban2022.png" group-title="Müzik",Trace Urban
+#EXTINF:-1  tvg-name="Trace Urban" tvg-id="ext" group-title="Yeni",Trace Urban
 https://lightning-traceurban-samsungau.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/TRACE_Latina_Logo.png/250px-TRACE_Latina_Logo.png" group-title="Müzik",Trace Latin
+#EXTINF:-1  tvg-name="Trace Latin" tvg-id="ext" group-title="Yeni",Trace Latin
 https://amg01131-tracetv-tracelatina-glewed-vtnk7.amagi.tv/playlist1080P.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/rI1wo2l.png" group-title="Müzik",4Fun TV
-https://stream.4fun.tv:8888/hls/4f_high/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/ccdwsWj.png" group-title="Müzik",Company TV
+#EXTINF:-1  tvg-name="Company TV" tvg-id="ext" group-title="Yeni",Company TV
 https://5929b138b139d.streamlock.net/CompanyTV/smil:CompanyTV.smil/chunklist_w2056647378_b1428000_slita.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/75qUdR7.png" group-title="Müzik",RTL 102.5 Tv
+#EXTINF:-1  tvg-name="RTL 102.5 Tv" tvg-id="ext" group-title="Yeni",RTL 102.5 Tv
 https://streamcdnb4-dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S97044836/tbbP8T1ZRPBL/chunklist_b3256000.m3u8
-#EXTINF:-1 tvg-logo="https://i.ibb.co/399jRGDw/blknmsc.png" group-title="Müzik",BALKAN MUSIC TV
-http://giganet.mk/hls/balkanmusictv.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/dZHktKR.png" group-title="Müzik",Vevo Pop
+#EXTINF:-1  tvg-name="Vevo Pop" tvg-id="ext" group-title="Yeni",Vevo Pop
 https://amg00056-amg00056c9-rakuten-fr-3243.playouts.now.amagi.tv/playlist/amg00056-vevotvfast-vevopopfr-rakutenfr/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Lbc9cYw.png" group-title="Müzik",Vevo Hip-Hop RB
-https://amg00056-amg00056c14-rakuten-fr-3244.playouts.now.amagi.tv/playlist/amg00056-vevotvfast-vevohiphopandrbfr-rakutenfr/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/ru/8/81/Logo_Clubbing_TV.png" group-title="Müzik",Clubbing TV
-https://d1j2csarxnwazk.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-uze1m6xh4fiyr-ssai-prd/master.m3u8
-#EXTINF:-1 tvg-logo="https://i.ibb.co/B2Z50vtt/qwest.png" group-title="Müzik",Qwest Jazz
+#EXTINF:-1  tvg-name="Qwest Jazz" tvg-id="ext" group-title="Yeni",Qwest Jazz
 https://qwestjazz-rakuten.amagi.tv/hls/amagi_hls_data_rakutenAA-qwestjazz-rakuten/CDN/master.m3u8
-#EXTINF:-1 tvg-logo="https://i.ibb.co/Y7kyGdtG/Qello.png" group-title="Müzik",Emotion Music
-https://amg01736-harmonysecomgro-harmonymelody-samsungfr-n25pe.amagi.tv/playlist/amg01736-harmonysecomgro-harmonymelody-samsungfr/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.ibb.co/Y7kyGdtG/Qello.png" group-title="Müzik",Classica
+#EXTINF:-1  tvg-name="Classica" tvg-id="ext" group-title="Yeni",Classica
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=3038
-#EXTINF:-1 tvg-logo="https://i.ibb.co/Y7kyGdtG/Qello.png" group-title="Müzik",Djazz
+#EXTINF:-1  tvg-name="Djazz" tvg-id="ext" group-title="Yeni",Djazz
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=3037
-#EXTINF:-1 tvg-logo="https://i.ibb.co/Y7kyGdtG/Qello.png" group-title="Müzik",Movie Music
+#EXTINF:-1  tvg-name="Movie Music" tvg-id="ext" group-title="Yeni",Movie Music
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=3034
-#EXTINF:-1 tvg-logo="https://i.ibb.co/Y7kyGdtG/Qello.png" group-title="Müzik",Qello Concerts 1
+#EXTINF:-1  tvg-name="Qello Concerts 1" tvg-id="ext" group-title="Yeni",Qello Concerts 1
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=3031
-#EXTINF:-1 tvg-logo="https://i.ibb.co/Y7kyGdtG/Qello.png" group-title="Müzik",Qello Concerts 2
+#EXTINF:-1  tvg-name="Qello Concerts 2" tvg-id="ext" group-title="Yeni",Qello Concerts 2
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=3039
-#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/6/68/That%27s_70s_2023.png" group-title="Müzik",that's 70s
+#EXTINF:-1  tvg-name="thats 70s" tvg-id="ext" group-title="Yeni",thats 70s
 https://lightning-now70s-samsungnz.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/5/5a/That%27s_80s_2023.png" group-title="Müzik",that's 80s
+#EXTINF:-1  tvg-name="thats 80s" tvg-id="ext" group-title="Yeni",thats 80s
 https://lightning-now80s-samsungnz.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/UZxC-gpx9mg/hqdefault.jpg" group-title="Müzik",that's Rock
+#EXTINF:-1  tvg-name="thats Rock" tvg-id="ext" group-title="Yeni",thats Rock
 https://lightning-now90s-samsungnz.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://musicboxclassic.com/music_box_classic_logo.png" group-title="Müzik",Music Box Classic
+#EXTINF:-1  tvg-name="Music Box Classic" tvg-id="ext" group-title="Yeni",Music Box Classic
 https://dash4.antik.sk/live/mb_classic/index.m3u8
-#EXTINF:-1 tvg-logo="https://musicboxhits.com/music_box_hits_logo.png" group-title="Müzik",Music Box Hits
+#EXTINF:-1  tvg-name="Music Box Hits" tvg-id="ext" group-title="Yeni",Music Box Hits
 http://88.212.7.14/live/mb_hits/index.m3u8
-#EXTINF:-1 tvg-logo="https://musicboxdance.com/music_box_dance_logo.png" group-title="Müzik",Music Box Dance
+#EXTINF:-1  tvg-name="Music Box Dance" tvg-id="ext" group-title="Yeni",Music Box Dance
 http://88.212.7.14/live/mb_dance/index.m3u8
-#EXTINF:-1 tvg-logo="https://musicboxsexy.com/music_box_sexy_logo.png" group-title="Müzik",Music Box Sexy
+#EXTINF:-1  tvg-name="Music Box Sexy" tvg-id="ext" group-title="Yeni",Music Box Sexy
 http://88.212.7.14/live/mb_sexy/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.ibb.co/6t2ztJT/dlxmsc.png" group-title="Müzik",DELUXE MUSIC English
-https://sdn-global-live-streaming-packager-cache.3qsdn.com/13456/13456_264_live.m3u8
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2ks2Ys7/dlxdnc.png" group-title="Müzik",DELUXE MUSIC Dance
+#EXTINF:-1  tvg-name="DELUXE MUSIC Dance" tvg-id="ext" group-title="Yeni",DELUXE MUSIC Dance
 https://d37i8mvsaxucfl.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-0785d94zsjwwd/index.m3u8?uid=%7BPSID%7D&optout=%7BTARGETOPT%7D&country=DE&vendor=Samsung
-#EXTINF:-1 tvg-logo="https://i.ibb.co/WBKwntS/dlxrap.png" group-title="Müzik",DELUXE MUSIC Rap
-https://sdn-global-live-streaming-packager-cache.3qsdn.com/65183/65183_264_live.m3u8
-#EXTINF:-1 tvg-logo="https://i.ibb.co/6RvHVvn/dlxdtschpp.png" group-title="Müzik",DELUXE MUSIC Deutsch Pop
-https://d46c0ebf9ef94053848fdd7b1f2f6b90.mediatailor.eu-central-1.amazonaws.com/v1/master/81bfcafb76f9c947b24574657a9ce7fe14ad75c0/live-prod/95d6544c-4164-11ec-9c7c-2cf753b8a203/0/master.m3u8?uid=%7BPSID%7D&optout=%7BTARGETOPT%7D&country=DE&vendor=samsung
-#EXTINF:-1 tvg-logo="https://imgur.com/uNK6W3n" group-title="Müzik",DELUXE MUSIC Summer Time
-https://d46c0ebf9ef94053848fdd7b1f2f6b90.mediatailor.eu-central-1.amazonaws.com/v1/master/81bfcafb76f9c947b24574657a9ce7fe14ad75c0/live-prod/4efad08a-8190-11f0-8cb4-fe31fa51a447/0/master.m3u8?uid=%7BPSID%7D&optout=%7BTARGETOPT%7D&country=FR&vendor=samsung
-#EXTINF:-1 tvg-logo="https://i.ibb.co/pKt53kX/dl1.png" group-title="Müzik",DELUXE MUSIC Lounge Extra
-https://d46c0ebf9ef94053848fdd7b1f2f6b90.mediatailor.eu-central-1.amazonaws.com/v1/master/81bfcafb76f9c947b24574657a9ce7fe14ad75c0/live-prod/ec8e5c43-6fae-11eb-908d-533d39655269/0/master.m3u8?uid=%7BPSID%7D&optout=%7BTARGETOPT%7D&country=DE&vendor=samsung
-#EXTINF:-1 tvg-logo="https://i.imgur.com/nh1k5RC.png" group-title="Müzik",Stingray Classica
+#EXTINF:-1  tvg-name="Stingray Classica" tvg-id="ext" group-title="Yeni",Stingray Classica
 https://lotus.stingray.com/manifest/classica-cla008-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/syB1XDN.png" group-title="Müzik",Movie Music by Stingray
+#EXTINF:-1  tvg-name="Movie Music by Stingray" tvg-id="ext" group-title="Yeni",Movie Music by Stingray
 https://lotus.stingray.com/manifest/cmusic-cme004-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/GKc7RFz.png" group-title="Müzik",Stingray iConcerts
+#EXTINF:-1  tvg-name="Stingray iConcerts" tvg-id="ext" group-title="Yeni",Stingray iConcerts
 https://dash4.antik.sk/live/test_stingray_iconcerts_hd_hevc50/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/IRyFTWq.png" group-title="Müzik",Qello Concerts by Stingray
+#EXTINF:-1  tvg-name="Qello Concerts by Stingray" tvg-id="ext" group-title="Yeni",Qello Concerts by Stingray
 https://lotus.stingray.com/manifest/qello-qello001-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/wu4atsT.png" group-title="Müzik",Stingray DJAZZ
+#EXTINF:-1  tvg-name="Stingray DJAZZ" tvg-id="ext" group-title="Yeni",Stingray DJAZZ
 https://lotus.stingray.com/manifest/djazz-djaads-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/UcprEcq.png" group-title="Müzik",Stingray Holidayscapes
+#EXTINF:-1  tvg-name="Stingray Holidayscapes" tvg-id="ext" group-title="Yeni",Stingray Holidayscapes
 https://plextv.ott-channels.stingray.com/holidayscapes/master.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/882kd90.png" group-title="Müzik",Stingray Naturescape
+#EXTINF:-1  tvg-name="Stingray Naturescape" tvg-id="ext" group-title="Yeni",Stingray Naturescape
 https://lotus.stingray.com/manifest/naturescape-a003-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/l1EbIAu.png" group-title="Müzik",Stingray Alternative
+#EXTINF:-1  tvg-name="Stingray Alternative" tvg-id="ext" group-title="Yeni",Stingray Alternative
 https://lotus.stingray.com/manifest/ose-102ads-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/FBgu8yB.png" group-title="Müzik",Stingray Classic Rock
+#EXTINF:-1  tvg-name="Stingray Classic Rock" tvg-id="ext" group-title="Yeni",Stingray Classic Rock
 https://lotus.stingray.com/manifest/ose-101ads-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/l1EbIAu.png" group-title="Müzik",Stingray Easy Listening
+#EXTINF:-1  tvg-name="Stingray Easy Listening" tvg-id="ext" group-title="Yeni",Stingray Easy Listening
 https://lotus.stingray.com/manifest/ose-137ads-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/wiasHUR.png" group-title="Müzik",Stingray Exitos del Momento
+#EXTINF:-1  tvg-name="Stingray Exitos del Momento" tvg-id="ext" group-title="Yeni",Stingray Exitos del Momento
 https://lotus.stingray.com/manifest/ose-190ads-montreal/samsungtvplus/master.m3u8
-
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/jf5C9QF.png" group-title="Müzik",Stingray Flashback 70's
+#EXTINF:-1  tvg-name="Stingray Flashback 70s" tvg-id="ext" group-title="Yeni",Stingray Flashback 70s
 https://lotus.stingray.com/manifest/ose-115ads-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/duwc8E8.png" group-title="Müzik",Stingray Remember the 80s
+#EXTINF:-1  tvg-name="Stingray Remember the 80s" tvg-id="ext" group-title="Yeni",Stingray Remember the 80s
 https://lotus.stingray.com/manifest/ose-128ads-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Tq3I0po.png" group-title="Müzik",Stingray Nothin' But 90s
+#EXTINF:-1  tvg-name="Stingray Nothin But 90s" tvg-id="ext" group-title="Yeni",Stingray Nothin But 90s
 https://lotus.stingray.com/manifest/ose-142ads-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/l1EbIAu.png" group-title="Müzik",Stingray Greatest Hits
+#EXTINF:-1  tvg-name="Stingray Greatest Hits" tvg-id="ext" group-title="Yeni",Stingray Greatest Hits
 https://lotus.stingray.com/manifest/ose-155ads-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/ErFzYwn.png" group-title="Müzik",Stingray Hip-Hop/R&B
+#EXTINF:-1  tvg-name="Stingray Hip-Hop/R&B" tvg-id="ext" group-title="Yeni",Stingray Hip-Hop/R&B
 https://lotus.stingray.com/manifest/ose-133ads-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/lgpIwId.png" group-title="Müzik",Stingray Hit List
+#EXTINF:-1  tvg-name="Stingray Hit List" tvg-id="ext" group-title="Yeni",Stingray Hit List
 https://lotus.stingray.com/manifest/ose-107ads-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/l1EbIAu.png" group-title="Müzik",Stingray Hot Country
+#EXTINF:-1  tvg-name="Stingray Hot Country" tvg-id="ext" group-title="Yeni",Stingray Hot Country
 https://lotus.stingray.com/manifest/ose-108ads-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/9TLTLS3.png" group-title="Müzik",Stingray Karaoke
+#EXTINF:-1  tvg-name="Stingray Karaoke" tvg-id="ext" group-title="Yeni",Stingray Karaoke
 https://lotus.stingray.com/manifest/karaoke-kar000-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/H2ugC9L.png" group-title="Müzik",Stingray Pop Adult
+#EXTINF:-1  tvg-name="Stingray Pop Adult" tvg-id="ext" group-title="Yeni",Stingray Pop Adult
 https://lotus.stingray.com/manifest/ose-104ads-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/l1EbIAu.png" group-title="Müzik",Stingray Romance Latino
+#EXTINF:-1  tvg-name="Stingray Romance Latino" tvg-id="ext" group-title="Yeni",Stingray Romance Latino
 https://lotus.stingray.com/manifest/ose-202ads-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/h1DsOzH.png" group-title="Müzik",Stingray Smooth Jazz
+#EXTINF:-1  tvg-name="Stingray Smooth Jazz" tvg-id="ext" group-title="Yeni",Stingray Smooth Jazz
 https://lotus.stingray.com/manifest/ose-140ads-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/l1EbIAu.png" group-title="Müzik",Stingray Soul Storm
+#EXTINF:-1  tvg-name="Stingray Soul Storm" tvg-id="ext" group-title="Yeni",Stingray Soul Storm
 https://lotus.stingray.com/manifest/ose-134ads-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/ywAN923.png" group-title="Müzik",Stingray The Spa
+#EXTINF:-1  tvg-name="Stingray The Spa" tvg-id="ext" group-title="Yeni",Stingray The Spa
 https://lotus.stingray.com/manifest/ose-122ads-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/mMbntB5.png" group-title="Müzik",Stingray Today's K-Pop
+#EXTINF:-1  tvg-name="Stingray Todays K-Pop" tvg-id="ext" group-title="Yeni",Stingray Todays K-Pop
 https://lotus.stingray.com/manifest/ose-317ads-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/01/%C4%B0dman_TV_logo.png" group-title="Azerbaycan",idman tv [Sadece Azerbaycan]
+#EXTINF:-1  tvg-name="idman tv [Sadece Azerbaycan]" tvg-id="ext" group-title="Yeni",idman tv [Sadece Azerbaycan]
 https://atakannn19833.lxi.be/vaybe.php?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F2368422760ba45ce579307
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/en/0/0b/CBC_Sport_Logo.png" group-title="Azerbaycan",CBC Sport [Sadece Azerbaycan]
+#EXTINF:-1  tvg-name="CBC Sport [Sadece Azerbaycan]" tvg-id="ext" group-title="Yeni",CBC Sport [Sadece Azerbaycan]
 https://cbcsports-live.lg.mncdn.com/cbcsports_live/cbcsports/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://e7.pngegg.com/pngimages/944/778/png-clipart-lightning-mcqueen-cars-pixar-logo-disney-pixar-text-logo.png" group-title="Çocuk",CARS
+#EXTINF:-1  tvg-name="CARS" tvg-id="ext" group-title="Yeni",CARS
 https://ctcst.impresents.workers.dev/50941.m3u8
-#EXTINF:-1 tvg-logo="https://i.pinimg.com/736x/e4/4c/f4/e44cf44af60cb2cfb40a69ccd5d48706.jpg" group-title="Çocuk",TOM ve JERRY
+#EXTINF:-1  tvg-name="TOM ve JERRY" tvg-id="ext" group-title="Yeni",TOM ve JERRY
 https://ctcst.impresents.workers.dev/50849.m3u8
-#EXTINF:-1 tvg-logo="https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/adventureearth_white.png" group-title="🇩🇪 Almanya",Adventure Earth (1080p)
+#EXTINF:-1  tvg-name="Adventure Earth (1080p)" tvg-id="ext" group-title="Yeni",Adventure Earth (1080p)
 https://a57e9c69976649b582a8d7604c00e69a.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RlaxxTV-eu_AdventureEarth/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Allg%C3%A4u_TV_Logo_%282021%29.svg/960px-Allg%C3%A4u_TV_Logo_%282021%29.svg.png" group-title="🇩🇪 Almanya",Allgau TV (1080p)
+#EXTINF:-1  tvg-name="Allgau TV (1080p)" tvg-id="ext" group-title="Yeni",Allgau TV (1080p)
 https://stream01.welocal.stream/stream/fhd-allgaeutv_25679/ngrp:stream_all/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/ARD_alpha.svg/960px-ARD_alpha.svg.png" group-title="🇩🇪 Almanya",ARD-alpha (720p)
+#EXTINF:-1  tvg-name="ARD-alpha (720p)" tvg-id="ext" group-title="Yeni",ARD-alpha (720p)
 https://mcdn.br.de/br/fs/ard_alpha/hls/de/master.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/ecXMjNl.png" group-title="🇩🇪 Almanya",arte (Germany) (720p) [Geo-blocked]
+#EXTINF:-1  tvg-name="arte (Germany) (720p) [Geo-blocked]" tvg-id="ext" group-title="Yeni",arte (Germany) (720p) [Geo-blocked]
 https://artesimulcast.akamaized.net/hls/live/2030993/artelive_de/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/ecXMjNl.png" group-title="🇩🇪 Almanya",arte (Germany) HD
+#EXTINF:-1  tvg-name="arte (Germany) HD" tvg-id="ext" group-title="Yeni",arte (Germany) HD
 https://dash4.antik.sk/live/test_arte_avc_25p/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/27AKMUL.png" group-title="🇩🇪 Almanya",Augsburg TV (1080p)
+#EXTINF:-1  tvg-name="Augsburg TV (1080p)" tvg-id="ext" group-title="Yeni",Augsburg TV (1080p)
 https://stream02.welocal.stream/stream/fhd-augsburgtv_104951/ngrp:stream_all/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/autentichistory_white.png" group-title="🇩🇪 Almanya",Autentic History (1080p)
+#EXTINF:-1  tvg-name="Autentic History (1080p)" tvg-id="ext" group-title="Yeni",Autentic History (1080p)
 https://9e754fa707344ccca6d84955c8fcaf36.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RlaxxTV-eu_AutenticHistory/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/autentictravel_white.png" group-title="🇩🇪 Almanya",Autentic Travel (1080p)
+#EXTINF:-1  tvg-name="Autentic Travel (1080p)" tvg-id="ext" group-title="Yeni",Autentic Travel (1080p)
 https://cb0c87cc605942ff9766a4e6744bbadc.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RlaxxTV-eu_AutenticTravel/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Peo1QiZ.png" group-title="🇩🇪 Almanya",AXN Black (Germany)
-http://46.244.99.71:8181/stream/35/index.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/68/AXN_White_logo_%282015%29.svg" group-title="🇩🇪 Almanya",AXN White (Germany)
-http://46.244.99.71:8181/stream/50/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/k4tbW3W.png" group-title="🇩🇪 Almanya",Bibel TV Impuls (720p)
+#EXTINF:-1  tvg-name="Bibel TV Impuls (720p)" tvg-id="ext" group-title="Yeni",Bibel TV Impuls (720p)
 https://bibeltv02.iptv-playoutcenter.de/bibeltv02/bibeltv02.stream_1/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/yIqOcP5.png" group-title="🇩🇪 Almanya",Bibel TV Musik (720p)
+#EXTINF:-1  tvg-name="Bibel TV Musik (720p)" tvg-id="ext" group-title="Yeni",Bibel TV Musik (720p)
 https://bibeltv03.iptv-playoutcenter.de/bibeltv03/bibeltv03.stream_1/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Logo_Bayerischer_Rundfunk_2024.svg/960px-Logo_Bayerischer_Rundfunk_2024.svg.png" group-title="🇩🇪 Almanya",BR Fernsehen (720p)
+#EXTINF:-1  tvg-name="BR Fernsehen (720p)" tvg-id="ext" group-title="Yeni",BR Fernsehen (720p)
 https://mcdn.br.de/br/fs/bfs_nord/hls/de/master.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Logo_Bayerischer_Rundfunk_2024.svg/960px-Logo_Bayerischer_Rundfunk_2024.svg.png" group-title="🇩🇪 Almanya",BR Fernsehen Sud (1080p)
+#EXTINF:-1  tvg-name="BR Fernsehen Sud (1080p)" tvg-id="ext" group-title="Yeni",BR Fernsehen Sud (1080p)
 https://mcdn.br.de/br/fs/bfs_sued/hls/de/master.m3u8
-#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/ytc/APkrFKZYgQTsDhkbaqmPRCPZIf0UgZqF1wa6aG2eo8ti=s176-c-k-c0x00ffffff-no-rj-mo" group-title="🇩🇪 Almanya",BTL TV (Netherlands) (1080p)
+#EXTINF:-1  tvg-name="BTL TV (Netherlands) (1080p)" tvg-id="ext" group-title="Yeni",BTL TV (Netherlands) (1080p)
 https://cdn.liveplustv.com/v1/live/btl-tv/master.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Comedy_Central_2018.svg/960px-Comedy_Central_2018.svg.png" group-title="🇩🇪 Almanya",Comedy Central (Germany)
+#EXTINF:-1  tvg-name="Comedy Central (Germany)" tvg-id="ext" group-title="Yeni",Comedy Central (Germany)
 https://ma.anixa.tv/clips/stream/comedy_central/playlist.php
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Curiosity_Channel_Logo_2023.svg/960px-Curiosity_Channel_Logo_2023.svg.png" group-title="🇩🇪 Almanya",Curiosity Channel (720p)
+#EXTINF:-1  tvg-name="Curiosity Channel (720p)" tvg-id="ext" group-title="Yeni",Curiosity Channel (720p)
 https://jmp2.uk/plu-6576c20fb3801200084786c9.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/ARD_Dachmarke_2014.svg/960px-ARD_Dachmarke_2014.svg.png" group-title="🇩🇪 Almanya",Das Erste HD (1080p)
+#EXTINF:-1  tvg-name="Das Erste HD (1080p)" tvg-id="ext" group-title="Yeni",Das Erste HD (1080p)
 https://daserste-live.ard-mcdn.de/daserste/live/hls/int/master.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/BmklHs8.png" group-title="🇩🇪 Almanya",DASDING 90.8 (720p)
+#EXTINF:-1  tvg-name="DASDING 90.8 (720p)" tvg-id="ext" group-title="Yeni",DASDING 90.8 (720p)
 https://swrdasdingvr-hls.akamaized.net/hls/live/2018681/dasdingvr/master.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Qu7t15Y.png" group-title="🇩🇪 Almanya",Deluxe Dance (1080p)
+#EXTINF:-1  tvg-name="Deluxe Dance (1080p)" tvg-id="ext" group-title="Yeni",Deluxe Dance (1080p)
 https://sdn-global-live-streaming-packager-cache.3qsdn.com/64733/64733_264_live.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/pgCA35z.png" group-title="🇩🇪 Almanya",Deluxe Lounge (720p)
+#EXTINF:-1  tvg-name="Deluxe Lounge (720p)" tvg-id="ext" group-title="Yeni",Deluxe Lounge (720p)
 https://jmp2.uk/stvp-CHAJ0500413A
-#EXTINF:-1 tvg-logo="https://i.imgur.com/HimuPPb.png" group-title="🇩🇪 Almanya",Deluxe Music (720p)
+#EXTINF:-1  tvg-name="Deluxe Music (720p)" tvg-id="ext" group-title="Yeni",Deluxe Music (720p)
 https://sdn-global-live-streaming-packager-cache.3qsdn.com/13456/13456_264_live.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/s3h67hx.png" group-title="🇩🇪 Almanya",Deluxe Rap (1080p)
+#EXTINF:-1  tvg-name="Deluxe Rap (1080p)" tvg-id="ext" group-title="Yeni",Deluxe Rap (1080p)
 https://sdn-global-live-streaming-packager-cache.3qsdn.com/65183/65183_264_live.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/K3lvrog.png" group-title="🇩🇪 Almanya",Die Neue Zeit TV (576p)
+#EXTINF:-1  tvg-name="Die Neue Zeit TV (576p)" tvg-id="ext" group-title="Yeni",Die Neue Zeit TV (576p)
 https://bild-und-ton.stream/die-neue-zeit-tv-live/smil:dnz-de.smil/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/sJaBU7X.jpeg" group-title="🇩🇪 Almanya",DMF (1080p) [Not 24/7]
+#EXTINF:-1  tvg-name="DMF (1080p) [Not 24/7]" tvg-id="ext" group-title="Yeni",DMF (1080p) [Not 24/7]
 https://d-m-f.iptv-playoutcenter.de/dmf/dmf1/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/GadfTwF.png" group-title="🇩🇪 Almanya",Dokusat (1080p)
+#EXTINF:-1  tvg-name="Dokusat (1080p)" tvg-id="ext" group-title="Yeni",Dokusat (1080p)
 https://muc3.iptv-playoutcenter.de/dokusat/dokusat1/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/8MRNFb9.png" group-title="🇩🇪 Almanya",DW Russian (1080p)
+#EXTINF:-1  tvg-name="DW Russian (1080p)" tvg-id="ext" group-title="Yeni",DW Russian (1080p)
 https://dwamdstream110.akamaized.net/hls/live/2017971/dwstream110/master.m3u8
-#EXTINF:-1 tvg-logo="https://i.ibb.co/ccNRGVj/download-10.png" group-title="🇩🇪 Almanya",EchtJetzt TV (720p)
+#EXTINF:-1  tvg-name="EchtJetzt TV (720p)" tvg-id="ext" group-title="Yeni",EchtJetzt TV (720p)
 https://bibeltv03.iptv-playoutcenter.de/bibeltv03/bibeltv03.stream_all/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/olQJgm7.png" group-title="🇩🇪 Almanya",Eurosport 1 Germany
+#EXTINF:-1  tvg-name="Eurosport 1 Germany" tvg-id="ext" group-title="Yeni",Eurosport 1 Germany
 http://90.183.52.46:4000/play/a06v/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/f56dHgR.png" group-title="🇩🇪 Almanya",Eurosport 2 Germany
-http://46.244.99.71:8181/stream/74/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/NXeygNk.png" group-title="🇩🇪 Almanya",EWTN (Germany) (720p)
+#EXTINF:-1  tvg-name="EWTN (Germany) (720p)" tvg-id="ext" group-title="Yeni",EWTN (Germany) (720p)
 https://cdn3.wowza.com/1/ZUkxSDBrZHlMbjVn/ZkhNRFNZ/hls/live/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/ze04puX.png" group-title="🇩🇪 Almanya",Folx Music Television
+#EXTINF:-1  tvg-name="Folx Music Television" tvg-id="ext" group-title="Yeni",Folx Music Television
 https://folxapp.b-cdn.net/1080p/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/wFqhK3p.png" group-title="🇩🇪 Almanya",Grjngo Western Movies (720p)
+#EXTINF:-1  tvg-name="Grjngo Western Movies (720p)" tvg-id="ext" group-title="Yeni",Grjngo Western Movies (720p)
 https://amogonetworx-grjngo-3-dk.samsung.wurl.tv/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/oMIygVf.png" group-title="🇩🇪 Almanya",Handystar (404p) [Not 24/7]
+#EXTINF:-1  tvg-name="Handystar (404p) [Not 24/7]" tvg-id="ext" group-title="Yeni",Handystar (404p) [Not 24/7]
 https://sparhandytv.cdn.ses-ps.com/live/channel01/hls/index.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/HGTV_logo.svg/960px-HGTV_logo.svg.png" group-title="🇩🇪 Almanya",HGTV (Germany)
-http://46.244.99.71:8181/stream/18/index.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/HR-Fernsehen_Logo_2023.svg/960px-HR-Fernsehen_Logo_2023.svg.png" group-title="🇩🇪 Almanya",hr-fernsehen (1080p)
+#EXTINF:-1  tvg-name="hr-fernsehen (1080p)" tvg-id="ext" group-title="Yeni",hr-fernsehen (1080p)
 https://hrhls.akamaized.net/hls/live/2024525/hrhls/index.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/HR-Fernsehen_Logo_2023.svg/960px-HR-Fernsehen_Logo_2023.svg.png" group-title="🇩🇪 Almanya",hr-fernsehen HD
+#EXTINF:-1  tvg-name="hr-fernsehen HD" tvg-id="ext" group-title="Yeni",hr-fernsehen HD
 https://dash4.antik.sk/live/test_hr_tizen/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/IecRNCk.png" group-title="🇩🇪 Almanya",HSE (1080p)
+#EXTINF:-1  tvg-name="HSE (1080p)" tvg-id="ext" group-title="Yeni",HSE (1080p)
 https://hse24.akamaized.net/hls/live/2006663/hse24/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/nvMpbip.png" group-title="🇩🇪 Almanya",HSE Extra (1080p)
+#EXTINF:-1  tvg-name="HSE Extra (1080p)" tvg-id="ext" group-title="Yeni",HSE Extra (1080p)
 https://hse24extra.akamaized.net/hls/live/2006596/hse24extra/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/6pulSHZ.png" group-title="🇩🇪 Almanya",kabel eins
+#EXTINF:-1  tvg-name="kabel eins" tvg-id="ext" group-title="Yeni",kabel eins
 https://dash4.antik.sk/live/test_kabel_eins_tizen/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/CVJWiM0.png" group-title="🇩🇪 Almanya",KaufBei TV (720p)
+#EXTINF:-1  tvg-name="KaufBei TV (720p)" tvg-id="ext" group-title="Yeni",KaufBei TV (720p)
 https://elephant.t62a.com/hls/8103/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/vZdNp5S.png" group-title="🇩🇪 Almanya",KiKA (1080p) [Not 24/7]
+#EXTINF:-1  tvg-name="KiKA (1080p) [Not 24/7]" tvg-id="ext" group-title="Yeni",KiKA (1080p) [Not 24/7]
 https://kikahls.akamaized.net/hls/live/2022690/livetvkika_ww/master.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/vZdNp5S.png" group-title="🇩🇪 Almanya",KiKA HD
+#EXTINF:-1  tvg-name="KiKA HD" tvg-id="ext" group-title="Yeni",KiKA HD
 https://dash4.antik.sk/live/test_kika_tizen/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/io7cJ1Z.png" group-title="🇩🇪 Almanya",KulturMD (1080p)
+#EXTINF:-1  tvg-name="KulturMD (1080p)" tvg-id="ext" group-title="Yeni",KulturMD (1080p)
 http://58bd5b7a98e04.streamlock.net/medienasa-live/kulturmd_high/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://www.tlm.de/assets/uploads/general/Sonstiges/LogoExt/_500xAUTO_crop_center-center_none/21labor14.jpg" group-title="🇩🇪 Almanya",labor14 (720p)
+#EXTINF:-1  tvg-name="labor14 (720p)" tvg-id="ext" group-title="Yeni",labor14 (720p)
 https://5acade5fc0c29.streamlock.net/OKGera/tmbz_live_high.stream/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/tr/c/ca/MC_TV_logosu.png" group-title="🇩🇪 Almanya",MC TV (720p)
+#EXTINF:-1  tvg-name="MC TV (720p)" tvg-id="ext" group-title="Yeni",MC TV (720p)
 https://rrr.sz.xlcdn.com/?account=mceutv&file=mc2&output=playlist.m3u8&protocol=https&service=wowza&type=live
-#EXTINF:-1 tvg-logo="https://i.imgur.com/IFGXK6u.png" group-title="🇩🇪 Almanya",MDF.1 (1080p)
+#EXTINF:-1  tvg-name="MDF.1 (1080p)" tvg-id="ext" group-title="Yeni",MDF.1 (1080p)
 http://58bd5b7a98e04.streamlock.net/medienasa-live/mdf1_high/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/MTV_2021_%28brand_version%29.svg/960px-MTV_2021_%28brand_version%29.svg.png" group-title="🇩🇪 Almanya",MTV (Germany)
+#EXTINF:-1  tvg-name="MTV (Germany)" tvg-id="ext" group-title="Yeni",MTV (Germany)
 https://ma.anixa.tv/clips/stream/mtv/playlist.php
-#EXTINF:-1 tvg-logo="https://i.imgur.com/lt7xNWW.png" group-title="🇩🇪 Almanya",Munchen TV (1080p) [Not 24/7]
+#EXTINF:-1  tvg-name="Munchen TV (1080p) [Not 24/7]" tvg-id="ext" group-title="Yeni",Munchen TV (1080p) [Not 24/7]
 https://muenchentv.iptv-playoutcenter.de/muenchentv/muenchentv.stream_1/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/N-tv_logo-september2017.svg/960px-N-tv_logo-september2017.svg.png" group-title="🇩🇪 Almanya",n-tv
+#EXTINF:-1  tvg-name="n-tv" tvg-id="ext" group-title="Yeni",n-tv
 https://dash4.antik.sk/live/test_ntv_tizen/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DE4300003MR_20251209T125847SQUARE.png" group-title="🇩🇪 Almanya",Nachrichten 360 (1080p) [Geo-blocked]
+#EXTINF:-1  tvg-name="Nachrichten 360 (1080p) [Geo-blocked]" tvg-id="ext" group-title="Yeni",Nachrichten 360 (1080p) [Geo-blocked]
 https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg01821-lovetvfast-nachrichten360-samsungde/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Logo_NDR_Fernsehen_2017.svg/960px-Logo_NDR_Fernsehen_2017.svg.png" group-title="🇩🇪 Almanya",NDR Fernsehen (720p)
+#EXTINF:-1  tvg-name="NDR Fernsehen (720p)" tvg-id="ext" group-title="Yeni",NDR Fernsehen (720p)
 https://mcdn.ndr.de/ndr/hls/ndr_fs/ndr_hh/master.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/08ZUI9k.png" group-title="🇩🇪 Almanya",Nick/Comedy Central +1
+#EXTINF:-1  tvg-name="Nick/Comedy Central +1" tvg-id="ext" group-title="Yeni",Nick/Comedy Central +1
 http://90.183.52.46:4000/play/a046/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/E84jnP8.png" group-title="🇩🇪 Almanya",Nickelodeon (Germany)
+#EXTINF:-1  tvg-name="Nickelodeon (Germany)" tvg-id="ext" group-title="Yeni",Nickelodeon (Germany)
 https://ma.anixa.tv/clips/stream/nickelodeon/playlist.php
-#EXTINF:-1 tvg-logo="https://i.imgur.com/mAaIh3C.png" group-title="🇩🇪 Almanya",Niederbayern TV Deggendorf & Straubing (1080p)
+#EXTINF:-1  tvg-name="Niederbayern TV Deggendorf & Straubing (1080p)" tvg-id="ext" group-title="Yeni",Niederbayern TV Deggendorf & Straubing (1080p)
 https://stream03.welocal.stream/stream/fhd-nbydeggendorf_99148/ngrp:stream_all/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/0wnFhNi.png" group-title="🇩🇪 Almanya",Niederbayern TV Passau (1080p)
+#EXTINF:-1  tvg-name="Niederbayern TV Passau (1080p)" tvg-id="ext" group-title="Yeni",Niederbayern TV Passau (1080p)
 https://stream03.welocal.stream/stream/fhd-nbypassau_49171/ngrp:stream_all/index.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Nitro_Logo.svg/960px-Nitro_Logo.svg.png" group-title="🇩🇪 Almanya",Nitro
+#EXTINF:-1  tvg-name="Nitro" tvg-id="ext" group-title="Yeni",Nitro
 https://dash4.antik.sk/live/test_rtl_nitro_tizen/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/7A2LRKI.png" group-title="🇩🇪 Almanya",noa4 Hamburg (1080p)
+#EXTINF:-1  tvg-name="noa4 Hamburg (1080p)" tvg-id="ext" group-title="Yeni",noa4 Hamburg (1080p)
 https://hls1.wtnet.de/noa4hh/apple/wifi6500.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/nx4Wc8l.png" group-title="🇩🇪 Almanya",OK Dessau (1080p) [Not 24/7]
+#EXTINF:-1  tvg-name="OK Dessau (1080p) [Not 24/7]" tvg-id="ext" group-title="Yeni",OK Dessau (1080p) [Not 24/7]
 http://58bd5b7a98e04.streamlock.net/medienasa-live/ok-dessau_high/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/NPbfgQC.png" group-title="🇩🇪 Almanya",OK Flensburg (576p)
+#EXTINF:-1  tvg-name="OK Flensburg (576p)" tvg-id="ext" group-title="Yeni",OK Flensburg (576p)
 https://live-cdn.oksh.de/play/hls/flensburgtv/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/eToHabX.png" group-title="🇩🇪 Almanya",OK Kiel (576p)
+#EXTINF:-1  tvg-name="OK Kiel (576p)" tvg-id="ext" group-title="Yeni",OK Kiel (576p)
 https://live-cdn.oksh.de/play/hls/kieltv/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/zftoymR.png" group-title="🇩🇪 Almanya",OK Magdeburg (1080p)
+#EXTINF:-1  tvg-name="OK Magdeburg (1080p)" tvg-id="ext" group-title="Yeni",OK Magdeburg (1080p)
 http://58bd5b7a98e04.streamlock.net/medienasa-live/ok-magdeburg_high/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/QfzdESc.png" group-title="🇩🇪 Almanya",OK Merseburg-Querfurt (1080p) [Not 24/7]
+#EXTINF:-1  tvg-name="OK Merseburg-Querfurt (1080p) [Not 24/7]" tvg-id="ext" group-title="Yeni",OK Merseburg-Querfurt (1080p) [Not 24/7]
 http://58bd5b7a98e04.streamlock.net/medienasa-live/ok-merseburg_high/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/jDmiTOS.png" group-title="🇩🇪 Almanya",OK Salzwedel (1080p) [Not 24/7]
+#EXTINF:-1  tvg-name="OK Salzwedel (1080p) [Not 24/7]" tvg-id="ext" group-title="Yeni",OK Salzwedel (1080p) [Not 24/7]
 http://58bd5b7a98e04.streamlock.net/medienasa-live/ok-salzwedel_high/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/s9wo85l.png" group-title="🇩🇪 Almanya",OK Stendal (1080p)
+#EXTINF:-1  tvg-name="OK Stendal (1080p)" tvg-id="ext" group-title="Yeni",OK Stendal (1080p)
 http://58bd5b7a98e04.streamlock.net/medienasa-live/ok-stendal_high/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/dLgoKJ0.png" group-title="🇩🇪 Almanya",One Music Television
+#EXTINF:-1  tvg-name="One Music Television" tvg-id="ext" group-title="Yeni",One Music Television
 https://oneapp.b-cdn.net/1080p/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/zZOk3nh.png" group-title="🇩🇪 Almanya",ProSieben (1080p)
+#EXTINF:-1  tvg-name="ProSieben (1080p)" tvg-id="ext" group-title="Yeni",ProSieben (1080p)
 https://dash4.antik.sk/live/test_pro_sieben_tizen/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/94K94k2.png" group-title="🇩🇪 Almanya",RTL (Germany)
+#EXTINF:-1  tvg-name="RTL (Germany)" tvg-id="ext" group-title="Yeni",RTL (Germany)
 https://dash4.antik.sk/live/test_rtl_ger_tizen/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/KbdK8t9.png" group-title="🇩🇪 Almanya",RTL Super
+#EXTINF:-1  tvg-name="RTL Super" tvg-id="ext" group-title="Yeni",RTL Super
 https://dash4.antik.sk/live/test_super_rtl_tizen/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/KbdK8t9.png" group-title="🇩🇪 Almanya",RTL Super HD (576p)
-https://wer.hopslan.com/superX/index.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/RTLZWEI_Logo_2019.svg/960px-RTLZWEI_Logo_2019.svg.png" group-title="🇩🇪 Almanya",RTL Zwei
+#EXTINF:-1  tvg-name="RTL Zwei" tvg-id="ext" group-title="Yeni",RTL Zwei
 https://dash4.antik.sk/live/test_rtl_zwei_tizen/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/RTLZWEI_Logo_2019.svg/960px-RTLZWEI_Logo_2019.svg.png" group-title="🇩🇪 Almanya",RTL Zwei HD (576p)
-https://wer.hopslan.com/3/index.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/RTLup_Logo_2021.svg/960px-RTLup_Logo_2021.svg.png" group-title="🇩🇪 Almanya",RTLup (576p)
-https://wer.hopslan.com/2/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/OodehFV.png" group-title="🇩🇪 Almanya",Saarland Fernsehen 1 (1080p)
+#EXTINF:-1  tvg-name="Saarland Fernsehen 1 (1080p)" tvg-id="ext" group-title="Yeni",Saarland Fernsehen 1 (1080p)
 https://saarland1.iptv-playoutcenter.de/saarland1/saarland1.stream_1/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Yv7j4ia.png" group-title="🇩🇪 Almanya",Saarland Fernsehen 2 (720p) [Not 24/7]
+#EXTINF:-1  tvg-name="Saarland Fernsehen 2 (720p) [Not 24/7]" tvg-id="ext" group-title="Yeni",Saarland Fernsehen 2 (720p) [Not 24/7]
 https://saarland2.iptv-playoutcenter.de/saarland2/saarland2.stream_2/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/622f40c901d4b70007ad7609/colorLogoPNG.png" group-title="🇩🇪 Almanya",Sabrina: Total verhext!
+#EXTINF:-1  tvg-name="Sabrina: Total verhext!" tvg-id="ext" group-title="Yeni",Sabrina: Total verhext!
 https://jmp2.uk/plu-622f40c901d4b70007ad7609.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/2EXNdd8.png" group-title="🇩🇪 Almanya",Sachsen Eins (1080p)
+#EXTINF:-1  tvg-name="Sachsen Eins (1080p)" tvg-id="ext" group-title="Yeni",Sachsen Eins (1080p)
 https://sachsen1.iptv-playoutcenter.de/sachsen1/sachsen1.stream_1/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/4SEAbVf.png" group-title="🇩🇪 Almanya",Sachsen Fernsehen Chemnitz (1080p)
+#EXTINF:-1  tvg-name="Sachsen Fernsehen Chemnitz (1080p)" tvg-id="ext" group-title="Yeni",Sachsen Fernsehen Chemnitz (1080p)
 https://chemnitz.iptv-playoutcenter.de/chemnitz/chemnitzfernsehen.stream_1/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/rnvprGj.png" group-title="🇩🇪 Almanya",Sachsen Fernsehen Dresden (1080p) [Not 24/7]
+#EXTINF:-1  tvg-name="Sachsen Fernsehen Dresden (1080p) [Not 24/7]" tvg-id="ext" group-title="Yeni",Sachsen Fernsehen Dresden (1080p) [Not 24/7]
 https://dresden.iptv-playoutcenter.de/dresden/dresdenfernsehen.stream_1/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/easmJUw.png" group-title="🇩🇪 Almanya",Sachsen Fernsehen Leipzig (1080p)
+#EXTINF:-1  tvg-name="Sachsen Fernsehen Leipzig (1080p)" tvg-id="ext" group-title="Yeni",Sachsen Fernsehen Leipzig (1080p)
 https://leipzig.iptv-playoutcenter.de/leipzig/leipzigfernsehen.stream_1/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/GhKjHMG.png" group-title="🇩🇪 Almanya",Salve TV (720p)
-https://58de7a369a9c4.streamlock.net/salvetv/ngrp:stream_720p_web/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Sat.1_Gold_Logo_2019.svg/960px-Sat.1_Gold_Logo_2019.svg.png" group-title="🇩🇪 Almanya",SAT.1 Gold (576p)
+#EXTINF:-1  tvg-name="SAT.1 Gold (576p)" tvg-id="ext" group-title="Yeni",SAT.1 Gold (576p)
 https://dash4.antik.sk/live/test_sat_eins_gold_tizen/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Sixx_Logo.svg/960px-Sixx_Logo.svg.png" group-title="🇩🇪 Almanya",sixx
+#EXTINF:-1  tvg-name="sixx" tvg-id="ext" group-title="Yeni",sixx
 https://dash4.antik.sk/live/test_sixx_tizen/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/SR_Fernsehen_Logo_2023.svg/960px-SR_Fernsehen_Logo_2023.svg.png" group-title="🇩🇪 Almanya",SR Fernsehen (720p)
+#EXTINF:-1  tvg-name="SR Fernsehen (720p)" tvg-id="ext" group-title="Yeni",SR Fernsehen (720p)
 https://srfs.akamaized.net/hls/live/689649/srfsgeo/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/92XNBmr.png" group-title="🇩🇪 Almanya",SRF (1080p)
-https://58de7a369a9c4.streamlock.net/srf/stream_720p/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/SWR_Logo_2023.svg/960px-SWR_Logo_2023.svg.png" group-title="🇩🇪 Almanya",SWR Fernsehen HD
+#EXTINF:-1  tvg-name="SWR Fernsehen HD" tvg-id="ext" group-title="Yeni",SWR Fernsehen HD
 https://dash4.antik.sk/live/test_swr_tizen/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/SWR_Logo_2023.svg/960px-SWR_Logo_2023.svg.png" group-title="🇩🇪 Almanya",SWR Fernsehen Rheinland-Pfalz (720p) [Geo-blocked]
+#EXTINF:-1  tvg-name="SWR Fernsehen Rheinland-Pfalz (720p) [Geo-blocked]" tvg-id="ext" group-title="Yeni",SWR Fernsehen Rheinland-Pfalz (720p) [Geo-blocked]
 https://swrrpd-hls.akamaized.net/hls/live/2018676/swrrpd/master.m3u8
-#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/6054a9f4bc8a5f000771504c/colorLogoPNG.png" group-title="🇩🇪 Almanya",Takeshi's Castle
+#EXTINF:-1  tvg-name="Takeshis Castle" tvg-id="ext" group-title="Yeni",Takeshis Castle
 https://jmp2.uk/plu-6054a9f4bc8a5f000771504c.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/QPcmfZb.png" group-title="🇩🇪 Almanya",VOX
+#EXTINF:-1  tvg-name="VOX" tvg-id="ext" group-title="Yeni",VOX
 https://dash4.antik.sk/live/test_vox_tizen/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/tUTspbW.png" group-title="🇩🇪 Almanya",Voxup (576p)
-https://wer.hopslan.com/5/index.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/WDR_Fernsehen_Logo_2018.svg/960px-WDR_Fernsehen_Logo_2018.svg.png" group-title="🇩🇪 Almanya",WDR Fernsehen (720p)
+#EXTINF:-1  tvg-name="WDR Fernsehen (720p)" tvg-id="ext" group-title="Yeni",WDR Fernsehen (720p)
 https://wdr-live.ard-mcdn.de/wdr/live/hls/de/master.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/WDR_Fernsehen_Logo_2018.svg/960px-WDR_Fernsehen_Logo_2018.svg.png" group-title="🇩🇪 Almanya",WDR Fernsehen Bielefeld (720p) [Geo-blocked]
+#EXTINF:-1  tvg-name="WDR Fernsehen Bielefeld (720p) [Geo-blocked]" tvg-id="ext" group-title="Yeni",WDR Fernsehen Bielefeld (720p) [Geo-blocked]
 https://wdrlokalzeit.akamaized.net/hls/live/2018026-b/wdrlz_bielefeld/master.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/WDR_Fernsehen_Logo_2018.svg/960px-WDR_Fernsehen_Logo_2018.svg.png" group-title="🇩🇪 Almanya",WDR Fernsehen Bonn (720p) [Geo-blocked]
+#EXTINF:-1  tvg-name="WDR Fernsehen Bonn (720p) [Geo-blocked]" tvg-id="ext" group-title="Yeni",WDR Fernsehen Bonn (720p) [Geo-blocked]
 https://wdrlokalzeit.akamaized.net/hls/live/2018021-b/wdrlz_bonn/master.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/rTBX6lS.png" group-title="🇩🇪 Almanya",YOL TV (720p)
+#EXTINF:-1  tvg-name="YOL TV (720p)" tvg-id="ext" group-title="Yeni",YOL TV (720p)
 https://live.yoltv.com/hls/stream.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/rtLb6m9.png" group-title="🇩🇪 Almanya",ZDF
+#EXTINF:-1  tvg-name="ZDF" tvg-id="ext" group-title="Yeni",ZDF
 https://dash4.antik.sk/live/test_zdf_avc_25p/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/rtLb6m9.png" group-title="🇩🇪 Almanya",ZDF HD (540p)
+#EXTINF:-1  tvg-name="ZDF HD (540p)" tvg-id="ext" group-title="Yeni",ZDF HD (540p)
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/zdf/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/vtq1IWp.png" group-title="🇩🇪 Almanya",ZDFinfo (720p)
+#EXTINF:-1  tvg-name="ZDFinfo (720p)" tvg-id="ext" group-title="Yeni",ZDFinfo (720p)
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/zdfinfo/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/1JIIGgL.png" group-title="🇩🇪 Almanya",ZDFneo (1080p)
+#EXTINF:-1  tvg-name="ZDFneo (1080p)" tvg-id="ext" group-title="Yeni",ZDFneo (1080p)
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/zdfneo/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/24/Zee_One_Logo_2025.png" group-title="🇩🇪 Almanya",Zee One German (720p)
+#EXTINF:-1  tvg-name="Zee One German (720p)" tvg-id="ext" group-title="Yeni",Zee One German (720p)
 https://e4955b54.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1kZV9aZWVPbmVfSExT/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/RbdpCNf.png" group-title="🇩🇪 Almanya",Zwei Music Television
+#EXTINF:-1  tvg-name="Zwei Music Television" tvg-id="ext" group-title="Yeni",Zwei Music Television
 https://zweiapp.b-cdn.net/1080p/index.m3u8
+
 
 
 
