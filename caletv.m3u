@@ -2,7 +2,7 @@
 #EXTINF:-1  tvg-name="Hd_Karadeniz" tvg-id="ext" group-title="Anasayfa",Hd_Karadeniz
 https://panel.5gtvhosting.com:2020/hls/karadeniztv/karadeniztv.m3u8
 #EXTINF:-1  tvg-name="TRT Belgesel" tvg-id="ext" group-title="Anasayfa",TRT Belgesel
-https://tv-trtbelgesel.medya.trt.com.tr/master.m3u8?app=clean
+https://tv-trtbelgesel.medya.trt.com.tr/master.m3u8
 #EXTINF:-1  tvg-name="Dinlence" tvg-id="ext" group-title="Anasayfa",Dinlence
 https://plextv.ott-channels.stingray.com/holidayscapes/master.m3u8
 #EXTINF:-1  tvg-name="Koza TV" tvg-id="ext" group-title="Anasayfa",Koza TV
