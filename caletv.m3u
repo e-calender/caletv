@@ -1,538 +1,515 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="ext" tvg-name="Holidayscapes" tvg-logo="" group-title="Tv_Stingray",Holidayscapes
-https://plextv.ott-channels.stingray.com/holidayscapes/master.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="Holiday Hits" tvg-logo="" group-title="Tv_Stingray",Holiday Hits
-https://lotus.stingray.com/manifest/ose-155ads-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="Easy Listening" tvg-logo="" group-title="Tv_Stingray",Easy Listening
-https://lotus.stingray.com/manifest/ose-137ads-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="Flashback 70s" tvg-logo="" group-title="Tv_Stingray",Flashback 70s
-https://lotus.stingray.com/manifest/ose-115ads-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="Remember the 80s" tvg-logo="" group-title="Tv_Stingray",Remember the 80s
-https://lotus.stingray.com/manifest/ose-128ads-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="Nothin But 90s" tvg-logo="" group-title="Tv_Stingray",Nothin But 90s
-https://lotus.stingray.com/manifest/ose-142ads-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="Naturescape" tvg-logo="" group-title="Tv_Stingray",Naturescape
-https://lotus.stingray.com/manifest/naturescape-a003-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="Naturescape 1" tvg-logo="" group-title="Tv_Stingray",Naturescape 1
-https://lotus.stingray.com/manifest/naturescape-a002-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="Classic Rock" tvg-logo="" group-title="Tv_Stingray",Classic Rock
-https://lotus.stingray.com/manifest/ose-101ads-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="Classica" tvg-logo="" group-title="Tv_Stingray",Classica
-https://lotus.stingray.com/manifest/classica-cla008-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="CMusic" tvg-logo="" group-title="Tv_Stingray",CMusic
-https://lotus.stingray.com/manifest/cmusic-cme004-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="Djazz" tvg-logo="" group-title="Tv_Stingray",Djazz
-https://lotus.stingray.com/manifest/djazz-djaads-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="Hit List" tvg-logo="" group-title="Tv_Stingray",Hit List
-https://lotus.stingray.com/manifest/ose-107ads-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="Hot Country" tvg-logo="" group-title="Tv_Stingray",Hot Country
-https://lotus.stingray.com/manifest/ose-108ads-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="Karaoke" tvg-logo="" group-title="Tv_Stingray",Karaoke
-https://lotus.stingray.com/manifest/karaoke-kar000-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="Pop Adult" tvg-logo="" group-title="Tv_Stingray",Pop Adult
-https://lotus.stingray.com/manifest/ose-104ads-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="Rock Alternative" tvg-logo="" group-title="Tv_Stingray",Rock Alternative
-https://lotus.stingray.com/manifest/ose-102ads-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="Romance Latino" tvg-logo="" group-title="Tv_Stingray",Romance Latino
-https://lotus.stingray.com/manifest/ose-202ads-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="Smooth Jazz" tvg-logo="" group-title="Tv_Stingray",Smooth Jazz
-https://lotus.stingray.com/manifest/ose-140ads-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="The Spa" tvg-logo="" group-title="Tv_Stingray",The Spa
-https://lotus.stingray.com/manifest/ose-122ads-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="Todays KPOP" tvg-logo="" group-title="Tv_Stingray",Todays KPOP
-https://lotus.stingray.com/manifest/ose-317ads-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="Todays Latin Pop" tvg-logo="" group-title="Tv_Stingray",Todays Latin Pop
-https://lotus.stingray.com/manifest/ose-190ads-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="Urban Beat" tvg-logo="" group-title="Tv_Stingray",Urban Beat
-https://lotus.stingray.com/manifest/ose-133ads-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="Now 70S" tvg-logo="" group-title="Tv_Muzik",Now 70S
-https://lightning-now70s-samsungnz.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="Now 80S" tvg-logo="" group-title="Tv_Muzik",Now 80S
-https://lightning-now80s-samsungnz.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="Myzen Tv" tvg-logo="" group-title="Tv_Muzik",Myzen Tv
-https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01255-secomcofites-my-myzen-en-plex/playlist.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="Nr1" tvg-logo="" group-title="Tv_Muzik",Nr1
-https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/broadcast_5c9e17cd59e8b.smil/chunklist_b400000.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="Power Hd" tvg-logo="" group-title="Tv_Muzik",Power Hd
-https://livetv.powerapp.com.tr/powerTV/powerhd.smil/playist.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="Number 1 Dance" tvg-logo="" group-title="Tv_Muzik",Number 1 Dance
-https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/broadcast_5c9e2aa89e721.smil/chunklist_b400000.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="Power Dance" tvg-logo="" group-title="Tv_Muzik",Power Dance
-https://livetv.powerapp.com.tr/dance/dance.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="Number 1 TV" tvg-logo="" group-title="Tv_Muzik",Number 1 TV
-https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/broadcast_5c9e17cd59e8b.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="Power Love" tvg-logo="" group-title="Tv_Muzik",Power Love
-https://livetv.powerapp.com.tr/plove/love.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="Power TV" tvg-logo="" group-title="Tv_Muzik",Power TV
-https://livetv.powerapp.com.tr/powerTV/powerhd.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="Trace Urban" tvg-logo="" group-title="Tv_Muzik",Trace Urban
-https://lightning-traceurban-samsungau.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="Trace Latin" tvg-logo="" group-title="Tv_Muzik",Trace Latin
-https://amg01131-tracetv-tracelatina-glewed-vtnk7.amagi.tv/playlist1080P.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="Company TV" tvg-logo="" group-title="Tv_Muzik",Company TV
-https://5929b138b139d.streamlock.net/CompanyTV/smil:CompanyTV.smil/chunklist_w2056647378_b1428000_slita.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="RTL 102.5 Tv" tvg-logo="" group-title="Tv_Muzik",RTL 102.5 Tv
-https://streamcdnb4-dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S97044836/tbbP8T1ZRPBL/chunklist_b3256000.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="Vevo Pop" tvg-logo="" group-title="Tv_Muzik",Vevo Pop
-https://amg00056-amg00056c9-rakuten-fr-3243.playouts.now.amagi.tv/playlist/amg00056-vevotvfast-vevopopfr-rakutenfr/playlist.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="Qwest Jazz" tvg-logo="" group-title="Tv_Muzik",Qwest Jazz
-https://qwestjazz-rakuten.amagi.tv/hls/amagi_hls_data_rakutenAA-qwestjazz-rakuten/CDN/master.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="Classica" tvg-logo="" group-title="Tv_Muzik",Classica
-https://stream.ads.ottera.tv/playlist.m3u8?network_id=3038
-#EXTINF:-1 tvg-id="ext" tvg-name="Djazz" tvg-logo="" group-title="Tv_Muzik",Djazz
-https://stream.ads.ottera.tv/playlist.m3u8?network_id=3037
-#EXTINF:-1 tvg-id="ext" tvg-name="Movie Music" tvg-logo="" group-title="Tv_Muzik",Movie Music
-https://stream.ads.ottera.tv/playlist.m3u8?network_id=3034
-#EXTINF:-1 tvg-id="ext" tvg-name="Qello Concerts 1" tvg-logo="" group-title="Tv_Muzik",Qello Concerts 1
-https://stream.ads.ottera.tv/playlist.m3u8?network_id=3031
-#EXTINF:-1 tvg-id="ext" tvg-name="Qello Concerts 2" tvg-logo="" group-title="Tv_Muzik",Qello Concerts 2
-https://stream.ads.ottera.tv/playlist.m3u8?network_id=3039
-#EXTINF:-1 tvg-id="ext" tvg-name="thats Rock" tvg-logo="" group-title="Tv_Muzik",thats Rock
-https://lightning-now90s-samsungnz.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="Music Box Hits" tvg-logo="" group-title="Tv_Muzik",Music Box Hits
-http://88.212.7.14/live/mb_hits/index.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="Music Box Dance" tvg-logo="" group-title="Tv_Muzik",Music Box Dance
-http://88.212.7.14/live/mb_dance/index.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="Music Box Sexy" tvg-logo="" group-title="Tv_Muzik",Music Box Sexy
-http://88.212.7.14/live/mb_sexy/index.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="DELUXE MUSIC Dance" tvg-logo="" group-title="Tv_Muzik",DELUXE MUSIC Dance
-https://d37i8mvsaxucfl.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-0785d94zsjwwd/index.m3u8?uid=%7BPSID%7D&optout=%7BTARGETOPT%7D&country=DE&vendor=Samsung
-#EXTINF:-1 tvg-id="ext" tvg-name="Koza TV" tvg-logo="" group-title="Sol_TV",Koza TV
-https://live.artidijitalmedya.com/artidijital_kozatv/kozatv/playlist.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="YOL TV (720p)" tvg-logo="" group-title="Sol_TV",YOL TV (720p)
-https://live.yoltv.com/hls/stream.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="CemTV" tvg-logo="" group-title="Sol_TV",CemTV
-https://panel.5gtvhosting.com/hls/cemtv/cemtv.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="Radyo_Alaturka" tvg-logo="" group-title="Radyo_TSM",Radyo_Alaturka
-https://yayin.jumboserver.net:9100/stream?/;stream.mp3
-#EXTINF:-1 tvg-id="ext" tvg-name="HD_Karadeniz" tvg-logo="" group-title="Radyo_TSM",HD_Karadeniz
+#EXTINF:-1  tvg-name="Hd_Karadeniz" tvg-id="ext" group-title="Anasayfa",Hd_Karadeniz
 https://panel.5gtvhosting.com:2020/hls/karadeniztv/karadeniztv.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="Bayrak Turk Muzigi" tvg-logo="" group-title="Radyo_TSM",Bayrak Turk Muzigi
-http://sc.brtk.net:8010/stream/1/
-#EXTINF:-1 tvg-id="ext" tvg-name="Umc Radyosu" tvg-logo="" group-title="Radyo_TSM",Umc Radyosu
-https://eustr75.mediatriple.net/Number1Media/14_Uskudar_Musiki_Cemiyeti.stream/chunklist.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="TRT Nagme" tvg-logo="" group-title="Radyo_TSM",TRT Nagme
-https://rd-trtnagme.medya.trt.com.tr/master_128.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="Polis TSM" tvg-logo="" group-title="Radyo_TSM",Polis TSM
-https://m.egm.gov.tr:8095/stream?/;
-#EXTINF:-1 tvg-id="ext" tvg-name="Polis TSM Ydk" tvg-logo="" group-title="Radyo_TSM",Polis TSM Ydk
-https://m.egm.gov.tr:8095/stream?/;stream.mp3
-#EXTINF:-1 tvg-id="ext" tvg-name="Trt_Turku" tvg-logo="" group-title="Radyo_TSM",Trt_Turku
-https://rd-trtturku.medya.trt.com.tr/master_128.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="Radyo Ilef" tvg-logo="" group-title="Radyo_Sakin",Radyo Ilef
-https://radyo.ilef.net/stream
-#EXTINF:-1 tvg-id="ext" tvg-name="Radyo Voyage" tvg-logo="" group-title="Radyo_Sakin",Radyo Voyage
-http://voyagewmp.radyotvonline.com/;
-#EXTINF:-1 tvg-id="ext" tvg-name="Bayrak Klasik" tvg-logo="" group-title="Radyo_Sakin",Bayrak Klasik
-http://sc.brtk.net:8006/stream/1/
-#EXTINF:-1 tvg-id="ext" tvg-name="Joy_Fm" tvg-logo="" group-title="Radyo_Sakin",Joy_Fm
-https://21633.live.streamtheworld.com/JOY_FM128AAC.aac
-#EXTINF:-1 tvg-id="ext" tvg-name="Borusan" tvg-logo="" group-title="Radyo_Sakin",Borusan
-https://28553.live.streamtheworld.com/BORUSAN_KLASIK128AAC.aac?/;stream.mp3
-#EXTINF:-1 tvg-id="ext" tvg-name="Borusan_Klasik" tvg-logo="" group-title="Radyo_Sakin",Borusan_Klasik
-https://27953.live.streamtheworld.com/BORUSAN_KLASIK128AAC.aac
-#EXTINF:-1 tvg-id="ext" tvg-name="Itu Jazz" tvg-logo="" group-title="Radyo_Sakin",Itu Jazz
-https://22593.live.streamtheworld.com/LITERAL128AAC.aac?/;stream.mp3
-#EXTINF:-1 tvg-id="ext" tvg-name="Itu Jazzblues" tvg-logo="" group-title="Radyo_Sakin",Itu Jazzblues
-http://160.75.86.29:8088/itucazmp3
-#EXTINF:-1 tvg-id="ext" tvg-name="Nrk Klasik" tvg-logo="" group-title="Radyo_Sakin",Nrk Klasik
-https://lyd.nrk.no/icecast/mp3/high/s0w7hwn47m/klassisk
-#EXTINF:-1 tvg-id="ext" tvg-name="Number1 Lounge" tvg-logo="" group-title="Radyo_Sakin",Number1 Lounge
-https://ssldyg2.radyotvonline.com/live/lounge.stream/chunklist_w422275622.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="Abc Classic1" tvg-logo="" group-title="Radyo_Sakin",Abc Classic1
-https://mediaserviceslive.akamaized.net/hls/live/2108546/classic2/v0-222.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="Abc Classic2" tvg-logo="" group-title="Radyo_Sakin",Abc Classic2
-https://mediaserviceslive.akamaized.net/hls/live/2108546/classic2/v0-221.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="Radyo Voyage Ydk2" tvg-logo="" group-title="Radyo_Sakin",Radyo Voyage Ydk2
-https://dygedge.radyotvonline.net/radyovoyage/playlist.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="Bayrak Radyo" tvg-logo="" group-title="Radyo_Genel",Bayrak Radyo
-http://sc.brtk.net:8002/stream/1/
-#EXTINF:-1 tvg-id="ext" tvg-name="Trt Radyo3" tvg-logo="" group-title="Radyo_Genel",Trt Radyo3
-https://rd-trtradyo3.medya.trt.com.tr/master_128.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="Bayrak Fm" tvg-logo="" group-title="Radyo_Genel",Bayrak Fm
-http://sc.brtk.net:8000/stream/1/
-#EXTINF:-1 tvg-id="ext" tvg-name="CgtnTurk" tvg-logo="" group-title="Radyo_Genel",CgtnTurk
-https://criturk.radyotvonline.net/
-#EXTINF:-1 tvg-id="ext" tvg-name="Pal Station" tvg-logo="" group-title="Radyo_Genel",Pal Station
-http://shoutcast.radyogrup.com:1020/;
-#EXTINF:-1 tvg-id="ext" tvg-name="Kafa_Radyo" tvg-logo="" group-title="Radyo_Genel",Kafa_Radyo
-https://moondigitaledge2.radyotvonline.net/kafaradyo/playlist.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="Sputnik Radyo" tvg-logo="" group-title="Radyo_Genel",Sputnik Radyo
-https://icecast-rian.cdnvideo.ru/voicestm
-#EXTINF:-1 tvg-id="ext" tvg-name="TRT FM" tvg-logo="" group-title="Radyo_TRT",TRT FM
-https://rd-trtfm.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="TRT Türkü" tvg-logo="" group-title="Radyo_TRT",TRT Türkü
-https://rd-trtturku.medya.trt.com.tr/master_128.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="TRT Nagme" tvg-logo="" group-title="Radyo_TRT",TRT Nagme
-https://rd-trtnagme.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="TRT Radyo Haber" tvg-logo="" group-title="Radyo_TRT",TRT Radyo Haber
-https://trt.radyotvonline.net/trt_haber.aac
-#EXTINF:-1 tvg-id="ext" tvg-name="TRT Radyo 3" tvg-logo="" group-title="Radyo_TRT",TRT Radyo 3
-https://rd-trtradyo3.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="Türkiye Polis Radyosu" tvg-logo="" group-title="Radyo_TRT",Türkiye Polis Radyosu
-https://m.egm.gov.tr:8093/stream
-#EXTINF:-1 tvg-id="ext" tvg-name="Meteorolojinin Sesi" tvg-logo="" group-title="Radyo_TRT",Meteorolojinin Sesi
-https://radyomgm.canliyayinda.com/;
-#EXTINF:-1 tvg-id="ext" tvg-name="Swiss Pop" tvg-logo="" group-title="Radyo_Swiss",Swiss Pop
-https://livestreaming-node-3.srg-ssr.ch/srgssr/rsp/aac/96
-#EXTINF:-1 tvg-id="ext" tvg-name="Swiss Classic" tvg-logo="" group-title="Radyo_Swiss",Swiss Classic
-https://livestreaming-node-4.srg-ssr.ch/srgssr/rsc_de/aac/96
-#EXTINF:-1 tvg-id="ext" tvg-name="Swiss Jazz" tvg-logo="" group-title="Radyo_Swiss",Swiss Jazz
-https://livestreaming-node-2.srg-ssr.ch/srgssr/rsj/aac/96
-#EXTINF:-1 tvg-id="ext" tvg-name="Swiss Pop Ydk" tvg-logo="" group-title="Radyo_Swiss",Swiss Pop Ydk
-https://stream.srg-ssr.ch/m/rsp/mp3_128
-#EXTINF:-1 tvg-id="ext" tvg-name="Swiss Classic Ydk" tvg-logo="" group-title="Radyo_Swiss",Swiss Classic Ydk
-https://stream.srg-ssr.ch/srgssr/rsc_de/mp3/128
-#EXTINF:-1 tvg-id="ext" tvg-name="Swiss Jazz Ydk" tvg-logo="" group-title="Radyo_Swiss",Swiss Jazz Ydk
-https://stream.srg-ssr.ch/m/rsj/mp3_128
-#EXTINF:-1 tvg-id="ext" tvg-name="Trt1" tvg-logo="" group-title="Tv_TRT",Trt1
-https://tv-trt1.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="Trt2" tvg-logo="" group-title="Tv_TRT",Trt2
-https://tv-trt2.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="TrtAvaz" tvg-logo="" group-title="Tv_TRT",TrtAvaz
-https://tv-trtavaz.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="TrtHaber" tvg-logo="" group-title="Tv_TRT",TrtHaber
-https://tv-trthaber.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="TrtMuzik" tvg-logo="" group-title="Tv_TRT",TrtMuzik
-https://tv-trtmuzik.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="TrtSpor1" tvg-logo="" group-title="Tv_TRT",TrtSpor1
-https://tv-trtspor1.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="TrtSpor2" tvg-logo="" group-title="Tv_TRT",TrtSpor2
-https://tv-trtspor2.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="TrtBelgesel" tvg-logo="" group-title="Tv_TRT",TrtBelgesel
-https://tv-trtbelgesel.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="TrtTurk" tvg-logo="" group-title="Tv_TRT",TrtTurk
-https://tv-trtturk.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="TRT 1" tvg-logo="" group-title="Tv_TRT",TRT 1
-https://trt.daioncdn.net/trt-1/master.m3u8?app=clean
-#EXTINF:-1 tvg-id="ext" tvg-name="TRT GENÇ" tvg-logo="" group-title="Tv_TRT",TRT GENÇ
-https://tv-trtgenc.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="TRT Avaz" tvg-logo="" group-title="Tv_TRT",TRT Avaz
-https://tv-trtavaz.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="TRT Türk" tvg-logo="" group-title="Tv_TRT",TRT Türk
-https://tv-trtturk.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="TRT 2" tvg-logo="" group-title="Tv_TRT",TRT 2
-https://tv-trt2.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="TRT Spor" tvg-logo="" group-title="Tv_TRT",TRT Spor
-https://trt.daioncdn.net/trtspor/master.m3u8?app=web
-#EXTINF:-1 tvg-id="ext" tvg-name="TRT EBA" tvg-logo="" group-title="Tv_TRT",TRT EBA
-https://tv-e-okul01.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="TRT Belgesel" tvg-logo="" group-title="Tv_TRT",TRT Belgesel
+#EXTINF:-1  tvg-name="TRT Belgesel" tvg-id="ext" group-title="Anasayfa",TRT Belgesel
 https://tv-trtbelgesel.medya.trt.com.tr/master.m3u8?app=clean
-#EXTINF:-1 tvg-id="ext" tvg-name="Ntv" tvg-logo="" group-title="Tv_Genel",Ntv
-https://dogus.daioncdn.net/ntv/ntv_1080p.m3u8?ce=3
-#EXTINF:-1 tvg-id="ext" tvg-name="Halk Tv" tvg-logo="" group-title="Tv_Genel",Halk Tv
-https://halktv-live.daioncdn.net/halktv/halktv_1080p.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="Trt Haber" tvg-logo="" group-title="Tv_Genel",Trt Haber
-https://tv-trthaber.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="TRT 1" tvg-logo="" group-title="Tv_Genel",TRT 1
-https://trt.daioncdn.net/trt-1/master.m3u8?app=web
-#EXTINF:-1 tvg-id="ext" tvg-name="TRT 2" tvg-logo="" group-title="Tv_Genel",TRT 2
-https://tv-trt2.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="TRT Belgesel" tvg-logo="" group-title="Tv_Genel",TRT Belgesel
-https://tv-trtbelgesel.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="TRT Haber" tvg-logo="" group-title="Tv_Genel",TRT Haber
-https://tv-trthaber.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="TRT Spor Yildiz" tvg-logo="" group-title="Tv_Genel",TRT Spor Yildiz
-https://tv-trtspor2.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="TLC" tvg-logo="" group-title="Tv_Genel",TLC
-http://dygvideo.dygdigital.com/live/hls/tlctvdai?m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="DMAX" tvg-logo="" group-title="Tv_Genel",DMAX
-http://dygvideo.dygdigital.com/live/hls/dmaxdai?m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="NTV" tvg-logo="" group-title="Tv_Genel",NTV
-http://dygvideo.dygdigital.com/live/hls/ntv4puhu?m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="Now TV" tvg-logo="" group-title="Tv_Genel",Now TV
-https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv_720p.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="Halk TV" tvg-logo="" group-title="Tv_Genel",Halk TV
-https://halktv-live.daioncdn.net/halktv/halktv.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="DHA Canli" tvg-logo="" group-title="Tv_Genel",DHA Canli
-https://603c568fccdf5.streamlock.net/live/dhaweb1_C5efC/playlist.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="CNBC-E" tvg-logo="" group-title="Tv_Genel",CNBC-E
-https://hnpsechtsc.turknet.ercdn.net/xpnvudnlsv/cnbc-e/cnbc-e.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="360 TV" tvg-logo="" group-title="Tv_Genel",360 TV
-https://turkmedya-live.ercdn.net/tv360/tv360.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="Rtv" tvg-logo="" group-title="Tv_Yabanci",Rtv
-https://rt-glb.rttv.com/dvr/rtnews/playlist_2500Kb.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="Rt_Doc" tvg-logo="" group-title="Tv_Yabanci",Rt_Doc
-https://rt-rtd.rttv.com/dvr/rtdoc/playlist_2500Kb.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="Nhk1" tvg-logo="" group-title="Tv_Yabanci",Nhk1
-https://media-osa.hls.nhkworld.jp/hls/w/live/1/sig/f15f9e1edc8ea58b08e14cf65578954528742cadb8d571e09bbbd5850f67daa2/v3.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="Nhk2" tvg-logo="" group-title="Tv_Yabanci",Nhk2
-https://media-osa.hls.nhkworld.jp/hls/w/live/1/sig/45ae6bf6dcf644cfbf5fe0e13dc72d6333bcfdbb60a040d574b3fd4f93c64313/v2.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="CgtnEn" tvg-logo="" group-title="Tv_Yabanci",CgtnEn
-https://english-livebkali.cgtn.com/live/encgtn_1.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="CgtnDoc" tvg-logo="" group-title="Tv_Yabanci",CgtnDoc
-https://english-livebkali.cgtn.com/live/doccgtn_1.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="Show TV" tvg-logo="" group-title="Yedek",Show TV
-https://www.showtv.com.tr/canli-yayin
-#EXTINF:-1 tvg-id="ext" tvg-name="NOW" tvg-logo="" group-title="Yedek",NOW
-https://www.nowtv.com.tr/canli-yayin
-#EXTINF:-1 tvg-id="ext" tvg-name="Star TV" tvg-logo="" group-title="Yedek",Star TV
-https://dogus.impresents.workers.dev/startv
-#EXTINF:-1 tvg-id="ext" tvg-name="360" tvg-logo="" group-title="Yedek",360
-https://360tv-live.lg.mncdn.com/tv360_turkmedya/live.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="Kanal 7" tvg-logo="" group-title="Yedek",Kanal 7
-https://kanal7-live.daioncdn.net/kanal7/kanal7.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="A2" tvg-logo="" group-title="Yedek",A2
-https://www.atv.com.tr/a2tv/canli-yayin
-#EXTINF:-1 tvg-id="ext" tvg-name="Tv2" tvg-logo="" group-title="Yedek",Tv2
-https://ackaxsqacw.turknet.ercdn.net/ozfkfbbjba/teve2/teve2.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="TV4" tvg-logo="" group-title="Yedek",TV4
-https://tv4-live.lg.mncdn.com/tv4_turkmedya/live.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="DMAX" tvg-logo="" group-title="Yedek",DMAX
-https://dogus.daioncdn.net/dmax/dmax.m3u8?ce=3&app=5a02c599-d17e-4982-9b04-090934d51af7
-#EXTINF:-1 tvg-id="ext" tvg-name="TLC" tvg-logo="" group-title="Yedek",TLC
-https://dogus.daioncdn.net/tlc/tlc.m3u8?ce=3&app=1aca0aa1-06e3-41ff-a8e5-38d7df475469
-#EXTINF:-1 tvg-id="ext" tvg-name="AZTV 1" tvg-logo="" group-title="Yedek",AZTV 1
-https://str.yodacdn.net/azertv/index.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="Ictimai Televiziya" tvg-logo="" group-title="Yedek",Ictimai Televiziya
-https://sunar.impresents.workers.dev/itv
-#EXTINF:-1 tvg-id="ext" tvg-name="ARB" tvg-logo="" group-title="Yedek",ARB
-https://sunar.impresents.workers.dev/arb
-#EXTINF:-1 tvg-id="ext" tvg-name="ARB 24" tvg-logo="" group-title="Yedek",ARB 24
-https://sunar.impresents.workers.dev/arb24
-#EXTINF:-1 tvg-id="ext" tvg-name="BakuTV" tvg-logo="" group-title="Yedek",BakuTV
-https://rtmp.baku.tv/hls/bakutv_1080p.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="Space TV" tvg-logo="" group-title="Yedek",Space TV
-https://sunar.impresents.workers.dev/spacetv
-#EXTINF:-1 tvg-id="ext" tvg-name="Real TV" tvg-logo="" group-title="Yedek",Real TV
-https://sunar.impresents.workers.dev/realtv
-#EXTINF:-1 tvg-id="ext" tvg-name="ARB Gün" tvg-logo="" group-title="Yedek",ARB Gün
-https://sunar.impresents.workers.dev/arbgunes
-#EXTINF:-1 tvg-id="ext" tvg-name="Dünya TV" tvg-logo="" group-title="Yedek",Dünya TV
-https://sunar.impresents.workers.dev/dunyatv
-#EXTINF:-1 tvg-id="ext" tvg-name="Kanal S" tvg-logo="" group-title="Yedek",Kanal S
-https://sunar.impresents.workers.dev/kanals
-#EXTINF:-1 tvg-id="ext" tvg-name="MTV" tvg-logo="" group-title="Yedek",MTV
-https://sunar.impresents.workers.dev/myztv
-#EXTINF:-1 tvg-id="ext" tvg-name="ATV Azerbaycan" tvg-logo="" group-title="Yedek",ATV Azerbaycan
-https://lives.atv.az:5443/ATV_TV_STREAM/streams/atvcanli.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="Show Plus Tv" tvg-logo="" group-title="Yedek",Show Plus Tv
-https://rtmp.showplus.tv/hls/myshow.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="Ayaz Tv" tvg-logo="" group-title="Yedek",Ayaz Tv
-https://janya-ayaztv.vgcdn.net/ptnr-VipoTV/title-Ayaz_TV/v1/vglive-sk-934820/main.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="TarimTV" tvg-logo="" group-title="Yedek",TarimTV
-https://tarimtv.impresents.workers.dev/
-#EXTINF:-1 tvg-id="ext" tvg-name="AgroTv" tvg-logo="" group-title="Yedek",AgroTv
-https://agro.fatihdemirsoy.com:8181/memfs/5ff3d33b-25c1-400c-99ab-a60caa4c6873_output_0.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="Çiftçi TV" tvg-logo="" group-title="Yedek",Çiftçi TV
-https://live.artidijitalmedya.com/artidijital_ciftcitv/ciftcitv/playlist.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="Köy TV" tvg-logo="" group-title="Yedek",Köy TV
-http://sultanios.alwaysdata.net/vavo.php?ID=870320507
-#EXTINF:-1 tvg-id="ext" tvg-name="BRT 1" tvg-logo="" group-title="Yedek",BRT 1
-https://edge.kuzeykibrissmart.tv/brt1hd/bant1/playlist.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="BRT 2" tvg-logo="" group-title="Yedek",BRT 2
-https://edge.kuzeykibrissmart.tv/brt2hd/bant1/playlist.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="Virgin Radio Türkiye" tvg-logo="" group-title="Yedek",Virgin Radio Türkiye
-https://playerservices.streamtheworld.com/api/livestream-redirect/VIRGIN_RADIO_ITUNES.mp3
-#EXTINF:-1 tvg-id="ext" tvg-name="Pal Station" tvg-logo="" group-title="Yedek",Pal Station
-http://shoutcast.radyogrup.com:1020/;
-#EXTINF:-1 tvg-id="ext" tvg-name="Pal Nostalji" tvg-logo="" group-title="Yedek",Pal Nostalji
-http://shoutcast.radyogrup.com:1010/;
-#EXTINF:-1 tvg-id="ext" tvg-name="Radyo 45lik" tvg-logo="" group-title="Yedek",Radyo 45lik
-https://stream.radyo45lik.com:4545/stream
-#EXTINF:-1 tvg-id="ext" tvg-name="Radyo ODTÜ" tvg-logo="" group-title="Yedek",Radyo ODTÜ
-http://stream.radyoodtu.com.tr/rock;
-#EXTINF:-1 tvg-id="ext" tvg-name="Blues Radio" tvg-logo="" group-title="Yedek",Blues Radio
-https://strm112.1.fm/blues_mobile_mp3
-#EXTINF:-1 tvg-id="ext" tvg-name="Best K" tvg-logo="" group-title="Yedek",Best K
-https://hepsibest.radyotvonline.net/bestkina
-#EXTINF:-1 tvg-id="ext" tvg-name="TRT 1 Test" tvg-logo="" group-title="Yedek",TRT 1 Test
-https://tv-trt1-esdai.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="Nature Time Türkçe" tvg-logo="" group-title="Yedek",Nature Time Türkçe
-https://raw.githubusercontent.com/sunarproje/yt/main/streams/naturetime.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="Nature Time Türkçe 2" tvg-logo="" group-title="Yedek",Nature Time Türkçe 2
-https://raw.githubusercontent.com/sunarproje/yt/main/streams/naturetime2.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="KARADEN" tvg-logo="" group-title="Yedek",KARADEN
+#EXTINF:-1  tvg-name="Dinlence" tvg-id="ext" group-title="Anasayfa",Dinlence
+https://plextv.ott-channels.stingray.com/holidayscapes/master.m3u8
+#EXTINF:-1  tvg-name="Koza TV" tvg-id="ext" group-title="Anasayfa",Koza TV
+https://live.artidijitalmedya.com/artidijital_kozatv/kozatv/playlist.m3u8
+#EXTINF:-1  tvg-name="Radyo_Alaturka" tvg-id="ext" group-title="Radyo_TSM",Radyo_Alaturka
+https://yayin.jumboserver.net:9100/stream?/;stream.mp3
+#EXTINF:-1  tvg-name="HD_Karadeniz" tvg-id="ext" group-title="Radyo_TSM",HD_Karadeniz
 https://panel.5gtvhosting.com:2020/hls/karadeniztv/karadeniztv.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="DocuScreen" tvg-logo="" group-title="Yedek",DocuScreen
+#EXTINF:-1  tvg-name="Bayrak Turk Muzigi" tvg-id="ext" group-title="Radyo_TSM",Bayrak Turk Muzigi
+http://sc.brtk.net:8010/stream/1/
+#EXTINF:-1  tvg-name="Umc Radyosu" tvg-id="ext" group-title="Radyo_TSM",Umc Radyosu
+https://eustr75.mediatriple.net/Number1Media/14_Uskudar_Musiki_Cemiyeti.stream/chunklist.m3u8
+#EXTINF:-1  tvg-name="TRT Nagme" tvg-id="ext" group-title="Radyo_TSM",TRT Nagme
+https://rd-trtnagme.medya.trt.com.tr/master_128.m3u8
+#EXTINF:-1  tvg-name="Polis TSM" tvg-id="ext" group-title="Radyo_TSM",Polis TSM
+https://m.egm.gov.tr:8095/stream?/;
+#EXTINF:-1  tvg-name="Polis TSM Ydk" tvg-id="ext" group-title="Radyo_TSM",Polis TSM Ydk
+https://m.egm.gov.tr:8095/stream?/;stream.mp3
+#EXTINF:-1  tvg-name="Trt_Turku" tvg-id="ext" group-title="Radyo_TSM",Trt_Turku
+https://rd-trtturku.medya.trt.com.tr/master_128.m3u8
+#EXTINF:-1  tvg-name="Holidayscapes" tvg-id="ext" group-title="Tv_Stingray",Holidayscapes
+https://plextv.ott-channels.stingray.com/holidayscapes/master.m3u8
+#EXTINF:-1  tvg-name="Holiday Hits" tvg-id="ext" group-title="Tv_Stingray",Holiday Hits
+https://lotus.stingray.com/manifest/ose-155ads-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1  tvg-name="Easy Listening" tvg-id="ext" group-title="Tv_Stingray",Easy Listening
+https://lotus.stingray.com/manifest/ose-137ads-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1  tvg-name="Flashback 70s" tvg-id="ext" group-title="Tv_Stingray",Flashback 70s
+https://lotus.stingray.com/manifest/ose-115ads-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1  tvg-name="Remember the 80s" tvg-id="ext" group-title="Tv_Stingray",Remember the 80s
+https://lotus.stingray.com/manifest/ose-128ads-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1  tvg-name="Nothin But 90s" tvg-id="ext" group-title="Tv_Stingray",Nothin But 90s
+https://lotus.stingray.com/manifest/ose-142ads-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1  tvg-name="Naturescape" tvg-id="ext" group-title="Tv_Stingray",Naturescape
+https://lotus.stingray.com/manifest/naturescape-a003-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1  tvg-name="Naturescape 1" tvg-id="ext" group-title="Tv_Stingray",Naturescape 1
+https://lotus.stingray.com/manifest/naturescape-a002-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1  tvg-name="Classic Rock" tvg-id="ext" group-title="Tv_Stingray",Classic Rock
+https://lotus.stingray.com/manifest/ose-101ads-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1  tvg-name="Classica" tvg-id="ext" group-title="Tv_Stingray",Classica
+https://lotus.stingray.com/manifest/classica-cla008-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1  tvg-name="CMusic" tvg-id="ext" group-title="Tv_Stingray",CMusic
+https://lotus.stingray.com/manifest/cmusic-cme004-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1  tvg-name="Djazz" tvg-id="ext" group-title="Tv_Stingray",Djazz
+https://lotus.stingray.com/manifest/djazz-djaads-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1  tvg-name="Hit List" tvg-id="ext" group-title="Tv_Stingray",Hit List
+https://lotus.stingray.com/manifest/ose-107ads-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1  tvg-name="Hot Country" tvg-id="ext" group-title="Tv_Stingray",Hot Country
+https://lotus.stingray.com/manifest/ose-108ads-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1  tvg-name="Karaoke" tvg-id="ext" group-title="Tv_Stingray",Karaoke
+https://lotus.stingray.com/manifest/karaoke-kar000-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1  tvg-name="Pop Adult" tvg-id="ext" group-title="Tv_Stingray",Pop Adult
+https://lotus.stingray.com/manifest/ose-104ads-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1  tvg-name="Rock Alternative" tvg-id="ext" group-title="Tv_Stingray",Rock Alternative
+https://lotus.stingray.com/manifest/ose-102ads-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1  tvg-name="Romance Latino" tvg-id="ext" group-title="Tv_Stingray",Romance Latino
+https://lotus.stingray.com/manifest/ose-202ads-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1  tvg-name="Smooth Jazz" tvg-id="ext" group-title="Tv_Stingray",Smooth Jazz
+https://lotus.stingray.com/manifest/ose-140ads-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1  tvg-name="The Spa" tvg-id="ext" group-title="Tv_Stingray",The Spa
+https://lotus.stingray.com/manifest/ose-122ads-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1  tvg-name="Todays KPOP" tvg-id="ext" group-title="Tv_Stingray",Todays KPOP
+https://lotus.stingray.com/manifest/ose-317ads-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1  tvg-name="Todays Latin Pop" tvg-id="ext" group-title="Tv_Stingray",Todays Latin Pop
+https://lotus.stingray.com/manifest/ose-190ads-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1  tvg-name="Now 70S" tvg-id="ext" group-title="Tv_Muzik",Now 70S
+https://lightning-now70s-samsungnz.amagi.tv/playlist.m3u8
+#EXTINF:-1  tvg-name="Now 80S" tvg-id="ext" group-title="Tv_Muzik",Now 80S
+https://lightning-now80s-samsungnz.amagi.tv/playlist.m3u8
+#EXTINF:-1  tvg-name="Myzen Tv" tvg-id="ext" group-title="Tv_Muzik",Myzen Tv
+https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01255-secomcofites-my-myzen-en-plex/playlist.m3u8
+#EXTINF:-1  tvg-name="Nr1" tvg-id="ext" group-title="Tv_Muzik",Nr1
+https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/broadcast_5c9e17cd59e8b.smil/chunklist_b400000.m3u8
+#EXTINF:-1  tvg-name="Power Hd" tvg-id="ext" group-title="Tv_Muzik",Power Hd
+https://livetv.powerapp.com.tr/powerTV/powerhd.smil/playist.m3u8
+#EXTINF:-1  tvg-name="Number 1 Dance" tvg-id="ext" group-title="Tv_Muzik",Number 1 Dance
+https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/broadcast_5c9e2aa89e721.smil/chunklist_b400000.m3u8
+#EXTINF:-1  tvg-name="Power Dance" tvg-id="ext" group-title="Tv_Muzik",Power Dance
+https://livetv.powerapp.com.tr/dance/dance.smil/playlist.m3u8
+#EXTINF:-1  tvg-name="Number 1 TV" tvg-id="ext" group-title="Tv_Muzik",Number 1 TV
+https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/broadcast_5c9e17cd59e8b.smil/playlist.m3u8
+#EXTINF:-1  tvg-name="Power Love" tvg-id="ext" group-title="Tv_Muzik",Power Love
+https://livetv.powerapp.com.tr/plove/love.smil/playlist.m3u8
+#EXTINF:-1  tvg-name="Power TV" tvg-id="ext" group-title="Tv_Muzik",Power TV
+https://livetv.powerapp.com.tr/powerTV/powerhd.smil/playlist.m3u8
+#EXTINF:-1  tvg-name="Trace Urban" tvg-id="ext" group-title="Tv_Muzik",Trace Urban
+https://lightning-traceurban-samsungau.amagi.tv/playlist.m3u8
+#EXTINF:-1  tvg-name="Trace Latin" tvg-id="ext" group-title="Tv_Muzik",Trace Latin
+https://amg01131-tracetv-tracelatina-glewed-vtnk7.amagi.tv/playlist1080P.m3u8
+#EXTINF:-1  tvg-name="Company TV" tvg-id="ext" group-title="Tv_Muzik",Company TV
+https://5929b138b139d.streamlock.net/CompanyTV/smil:CompanyTV.smil/chunklist_w2056647378_b1428000_slita.m3u8
+#EXTINF:-1  tvg-name="RTL 102.5 Tv" tvg-id="ext" group-title="Tv_Muzik",RTL 102.5 Tv
+https://streamcdnb4-dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S97044836/tbbP8T1ZRPBL/chunklist_b3256000.m3u8
+#EXTINF:-1  tvg-name="Vevo Pop" tvg-id="ext" group-title="Tv_Muzik",Vevo Pop
+https://amg00056-amg00056c9-rakuten-fr-3243.playouts.now.amagi.tv/playlist/amg00056-vevotvfast-vevopopfr-rakutenfr/playlist.m3u8
+#EXTINF:-1  tvg-name="Qwest Jazz" tvg-id="ext" group-title="Tv_Muzik",Qwest Jazz
+https://qwestjazz-rakuten.amagi.tv/hls/amagi_hls_data_rakutenAA-qwestjazz-rakuten/CDN/master.m3u8
+#EXTINF:-1  tvg-name="Classica" tvg-id="ext" group-title="Tv_Muzik",Classica
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=3038
+#EXTINF:-1  tvg-name="Djazz" tvg-id="ext" group-title="Tv_Muzik",Djazz
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=3037
+#EXTINF:-1  tvg-name="Movie Music" tvg-id="ext" group-title="Tv_Muzik",Movie Music
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=3034
+#EXTINF:-1  tvg-name="Qello Concerts 1" tvg-id="ext" group-title="Tv_Muzik",Qello Concerts 1
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=3031
+#EXTINF:-1  tvg-name="Qello Concerts 2" tvg-id="ext" group-title="Tv_Muzik",Qello Concerts 2
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=3039
+#EXTINF:-1  tvg-name="thats Rock" tvg-id="ext" group-title="Tv_Muzik",thats Rock
+https://lightning-now90s-samsungnz.amagi.tv/playlist.m3u8
+#EXTINF:-1  tvg-name="Music Box Hits" tvg-id="ext" group-title="Tv_Muzik",Music Box Hits
+http://88.212.7.14/live/mb_hits/index.m3u8
+#EXTINF:-1  tvg-name="Music Box Sexy" tvg-id="ext" group-title="Tv_Muzik",Music Box Sexy
+http://88.212.7.14/live/mb_sexy/index.m3u8
+#EXTINF:-1  tvg-name="DELUXE MUSIC Dance" tvg-id="ext" group-title="Tv_Muzik",DELUXE MUSIC Dance
+https://d37i8mvsaxucfl.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-0785d94zsjwwd/index.m3u8?uid=%7BPSID%7D&optout=%7BTARGETOPT%7D&country=DE&vendor=Samsung
+#EXTINF:-1  tvg-name="Bayrak Radyo" tvg-id="ext" group-title="Radyo_Genel",Bayrak Radyo
+http://sc.brtk.net:8002/stream/1/
+#EXTINF:-1  tvg-name="Trt Radyo3" tvg-id="ext" group-title="Radyo_Genel",Trt Radyo3
+https://rd-trtradyo3.medya.trt.com.tr/master_128.m3u8
+#EXTINF:-1  tvg-name="Bayrak Fm" tvg-id="ext" group-title="Radyo_Genel",Bayrak Fm
+http://sc.brtk.net:8000/stream/1/
+#EXTINF:-1  tvg-name="CgtnTurk" tvg-id="ext" group-title="Radyo_Genel",CgtnTurk
+https://criturk.radyotvonline.net/
+#EXTINF:-1  tvg-name="Pal Station" tvg-id="ext" group-title="Radyo_Genel",Pal Station
+http://shoutcast.radyogrup.com:1020/;
+#EXTINF:-1  tvg-name="Kafa_Radyo" tvg-id="ext" group-title="Radyo_Genel",Kafa_Radyo
+https://moondigitaledge2.radyotvonline.net/kafaradyo/playlist.m3u8
+#EXTINF:-1  tvg-name="Sputnik Radyo" tvg-id="ext" group-title="Radyo_Genel",Sputnik Radyo
+https://icecast-rian.cdnvideo.ru/voicestm
+#EXTINF:-1  tvg-name="Radyo Ilef" tvg-id="ext" group-title="Radyo_Sakin",Radyo Ilef
+https://radyo.ilef.net/stream
+#EXTINF:-1  tvg-name="Radyo Voyage" tvg-id="ext" group-title="Radyo_Sakin",Radyo Voyage
+http://voyagewmp.radyotvonline.com/;
+#EXTINF:-1  tvg-name="Bayrak Klasik" tvg-id="ext" group-title="Radyo_Sakin",Bayrak Klasik
+http://sc.brtk.net:8006/stream/1/
+#EXTINF:-1  tvg-name="Joy_Fm" tvg-id="ext" group-title="Radyo_Sakin",Joy_Fm
+https://21633.live.streamtheworld.com/JOY_FM128AAC.aac
+#EXTINF:-1  tvg-name="Borusan" tvg-id="ext" group-title="Radyo_Sakin",Borusan
+https://28553.live.streamtheworld.com/BORUSAN_KLASIK128AAC.aac?/;stream.mp3
+#EXTINF:-1  tvg-name="Borusan_Klasik" tvg-id="ext" group-title="Radyo_Sakin",Borusan_Klasik
+https://27953.live.streamtheworld.com/BORUSAN_KLASIK128AAC.aac
+#EXTINF:-1  tvg-name="Itu Jazz" tvg-id="ext" group-title="Radyo_Sakin",Itu Jazz
+https://22593.live.streamtheworld.com/LITERAL128AAC.aac?/;stream.mp3
+#EXTINF:-1  tvg-name="Itu Jazzblues" tvg-id="ext" group-title="Radyo_Sakin",Itu Jazzblues
+http://160.75.86.29:8088/itucazmp3
+#EXTINF:-1  tvg-name="Nrk Klasik" tvg-id="ext" group-title="Radyo_Sakin",Nrk Klasik
+https://lyd.nrk.no/icecast/mp3/high/s0w7hwn47m/klassisk
+#EXTINF:-1  tvg-name="Number1 Lounge" tvg-id="ext" group-title="Radyo_Sakin",Number1 Lounge
+https://ssldyg2.radyotvonline.com/live/lounge.stream/chunklist_w422275622.m3u8
+#EXTINF:-1  tvg-name="Abc Classic1" tvg-id="ext" group-title="Radyo_Sakin",Abc Classic1
+https://mediaserviceslive.akamaized.net/hls/live/2108546/classic2/v0-222.m3u8
+#EXTINF:-1  tvg-name="Abc Classic2" tvg-id="ext" group-title="Radyo_Sakin",Abc Classic2
+https://mediaserviceslive.akamaized.net/hls/live/2108546/classic2/v0-221.m3u8
+#EXTINF:-1  tvg-name="TRT FM" tvg-id="ext" group-title="Radyo_TRT",TRT FM
+https://rd-trtfm.medya.trt.com.tr/master.m3u8
+#EXTINF:-1  tvg-name="TRT T?rk?" tvg-id="ext" group-title="Radyo_TRT",TRT T?rk?
+https://rd-trtturku.medya.trt.com.tr/master_128.m3u8
+#EXTINF:-1  tvg-name="TRT Nagme" tvg-id="ext" group-title="Radyo_TRT",TRT Nagme
+https://rd-trtnagme.medya.trt.com.tr/master.m3u8
+#EXTINF:-1  tvg-name="TRT Radyo Haber" tvg-id="ext" group-title="Radyo_TRT",TRT Radyo Haber
+https://trt.radyotvonline.net/trt_haber.aac
+#EXTINF:-1  tvg-name="TRT Radyo 3" tvg-id="ext" group-title="Radyo_TRT",TRT Radyo 3
+https://rd-trtradyo3.medya.trt.com.tr/master.m3u8
+#EXTINF:-1  tvg-name="T?rkiye Polis Radyosu" tvg-id="ext" group-title="Radyo_TRT",T?rkiye Polis Radyosu
+https://m.egm.gov.tr:8093/stream
+#EXTINF:-1  tvg-name="Meteorolojinin Sesi" tvg-id="ext" group-title="Radyo_TRT",Meteorolojinin Sesi
+https://radyomgm.canliyayinda.com/;
+#EXTINF:-1  tvg-name="Swiss Pop" tvg-id="ext" group-title="Radyo_Swiss",Swiss Pop
+https://livestreaming-node-3.srg-ssr.ch/srgssr/rsp/aac/96
+#EXTINF:-1  tvg-name="Swiss Classic" tvg-id="ext" group-title="Radyo_Swiss",Swiss Classic
+https://livestreaming-node-4.srg-ssr.ch/srgssr/rsc_de/aac/96
+#EXTINF:-1  tvg-name="Swiss Jazz" tvg-id="ext" group-title="Radyo_Swiss",Swiss Jazz
+https://livestreaming-node-2.srg-ssr.ch/srgssr/rsj/aac/96
+#EXTINF:-1  tvg-name="Swiss Pop Ydk" tvg-id="ext" group-title="Radyo_Swiss",Swiss Pop Ydk
+https://stream.srg-ssr.ch/m/rsp/mp3_128
+#EXTINF:-1  tvg-name="Swiss Classic Ydk" tvg-id="ext" group-title="Radyo_Swiss",Swiss Classic Ydk
+https://stream.srg-ssr.ch/srgssr/rsc_de/mp3/128
+#EXTINF:-1  tvg-name="Swiss Jazz Ydk" tvg-id="ext" group-title="Radyo_Swiss",Swiss Jazz Ydk
+https://stream.srg-ssr.ch/m/rsj/mp3_128
+#EXTINF:-1  tvg-name="Trt1" tvg-id="ext" group-title="Tv_TRT",Trt1
+https://tv-trt1.medya.trt.com.tr/master.m3u8
+#EXTINF:-1  tvg-name="Trt2" tvg-id="ext" group-title="Tv_TRT",Trt2
+https://tv-trt2.medya.trt.com.tr/master.m3u8
+#EXTINF:-1  tvg-name="TrtAvaz" tvg-id="ext" group-title="Tv_TRT",TrtAvaz
+https://tv-trtavaz.medya.trt.com.tr/master.m3u8
+#EXTINF:-1  tvg-name="TrtHaber" tvg-id="ext" group-title="Tv_TRT",TrtHaber
+https://tv-trthaber.medya.trt.com.tr/master.m3u8
+#EXTINF:-1  tvg-name="TrtMuzik" tvg-id="ext" group-title="Tv_TRT",TrtMuzik
+https://tv-trtmuzik.medya.trt.com.tr/master.m3u8
+#EXTINF:-1  tvg-name="TrtSpor1" tvg-id="ext" group-title="Tv_TRT",TrtSpor1
+https://tv-trtspor1.medya.trt.com.tr/master.m3u8
+#EXTINF:-1  tvg-name="TrtSpor2" tvg-id="ext" group-title="Tv_TRT",TrtSpor2
+https://tv-trtspor2.medya.trt.com.tr/master.m3u8
+#EXTINF:-1  tvg-name="TrtTurk" tvg-id="ext" group-title="Tv_TRT",TrtTurk
+https://tv-trtturk.medya.trt.com.tr/master.m3u8
+#EXTINF:-1  tvg-name="TRT 1" tvg-id="ext" group-title="Tv_TRT",TRT 1
+https://trt.daioncdn.net/trt-1/master.m3u8?app=clean
+#EXTINF:-1  tvg-name="TRT GEN?" tvg-id="ext" group-title="Tv_TRT",TRT GEN?
+https://tv-trtgenc.medya.trt.com.tr/master.m3u8
+#EXTINF:-1  tvg-name="TRT Avaz" tvg-id="ext" group-title="Tv_TRT",TRT Avaz
+https://tv-trtavaz.medya.trt.com.tr/master.m3u8
+#EXTINF:-1  tvg-name="TRT T?rk" tvg-id="ext" group-title="Tv_TRT",TRT T?rk
+https://tv-trtturk.medya.trt.com.tr/master.m3u8
+#EXTINF:-1  tvg-name="TRT 2" tvg-id="ext" group-title="Tv_TRT",TRT 2
+https://tv-trt2.medya.trt.com.tr/master.m3u8
+#EXTINF:-1  tvg-name="TRT Spor" tvg-id="ext" group-title="Tv_TRT",TRT Spor
+https://trt.daioncdn.net/trtspor/master.m3u8?app=web
+#EXTINF:-1  tvg-name="TRT EBA" tvg-id="ext" group-title="Tv_TRT",TRT EBA
+https://tv-e-okul01.medya.trt.com.tr/master.m3u8
+#EXTINF:-1  tvg-name="CemTV" tvg-id="ext" group-title="Tv_Genel",CemTV
+https://panel.5gtvhosting.com/hls/cemtv/cemtv.m3u8
+#EXTINF:-1  tvg-name="YOL TV (720p)" tvg-id="ext" group-title="Tv_Genel",YOL TV (720p)
+https://live.yoltv.com/hls/stream.m3u8
+#EXTINF:-1  tvg-name="Ntv" tvg-id="ext" group-title="Tv_Genel",Ntv
+https://dogus.daioncdn.net/ntv/ntv_1080p.m3u8?ce=3
+#EXTINF:-1  tvg-name="Halk Tv" tvg-id="ext" group-title="Tv_Genel",Halk Tv
+https://halktv-live.daioncdn.net/halktv/halktv_1080p.m3u8
+#EXTINF:-1  tvg-name="Trt Haber" tvg-id="ext" group-title="Tv_Genel",Trt Haber
+https://tv-trthaber.medya.trt.com.tr/master.m3u8
+#EXTINF:-1  tvg-name="TRT 1" tvg-id="ext" group-title="Tv_Genel",TRT 1
+https://trt.daioncdn.net/trt-1/master.m3u8?app=web
+#EXTINF:-1  tvg-name="TRT 2" tvg-id="ext" group-title="Tv_Genel",TRT 2
+https://tv-trt2.medya.trt.com.tr/master.m3u8
+#EXTINF:-1  tvg-name="TRT Belgesel" tvg-id="ext" group-title="Tv_Genel",TRT Belgesel
+https://tv-trtbelgesel.medya.trt.com.tr/master.m3u8
+#EXTINF:-1  tvg-name="TRT Haber" tvg-id="ext" group-title="Tv_Genel",TRT Haber
+https://tv-trthaber.medya.trt.com.tr/master.m3u8
+#EXTINF:-1  tvg-name="TRT Spor Yildiz" tvg-id="ext" group-title="Tv_Genel",TRT Spor Yildiz
+https://tv-trtspor2.medya.trt.com.tr/master.m3u8
+#EXTINF:-1  tvg-name="TLC" tvg-id="ext" group-title="Tv_Genel",TLC
+http://dygvideo.dygdigital.com/live/hls/tlctvdai?m3u8
+#EXTINF:-1  tvg-name="DMAX" tvg-id="ext" group-title="Tv_Genel",DMAX
+http://dygvideo.dygdigital.com/live/hls/dmaxdai?m3u8
+#EXTINF:-1  tvg-name="NTV" tvg-id="ext" group-title="Tv_Genel",NTV
+http://dygvideo.dygdigital.com/live/hls/ntv4puhu?m3u8
+#EXTINF:-1  tvg-name="Now TV" tvg-id="ext" group-title="Tv_Genel",Now TV
+https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv_720p.m3u8
+#EXTINF:-1  tvg-name="Halk TV" tvg-id="ext" group-title="Tv_Genel",Halk TV
+https://halktv-live.daioncdn.net/halktv/halktv.m3u8
+#EXTINF:-1  tvg-name="DHA Canli" tvg-id="ext" group-title="Tv_Genel",DHA Canli
+https://603c568fccdf5.streamlock.net/live/dhaweb1_C5efC/playlist.m3u8
+#EXTINF:-1  tvg-name="CNBC-E" tvg-id="ext" group-title="Tv_Genel",CNBC-E
+https://hnpsechtsc.turknet.ercdn.net/xpnvudnlsv/cnbc-e/cnbc-e.m3u8
+#EXTINF:-1  tvg-name="360 TV" tvg-id="ext" group-title="Tv_Genel",360 TV
+https://turkmedya-live.ercdn.net/tv360/tv360.m3u8
+#EXTINF:-1  tvg-name="Rtv" tvg-id="ext" group-title="Tv_Yabanci",Rtv
+https://rt-glb.rttv.com/dvr/rtnews/playlist_2500Kb.m3u8
+#EXTINF:-1  tvg-name="Rt_Doc" tvg-id="ext" group-title="Tv_Yabanci",Rt_Doc
+https://rt-rtd.rttv.com/dvr/rtdoc/playlist_2500Kb.m3u8
+#EXTINF:-1  tvg-name="Nhk1" tvg-id="ext" group-title="Tv_Yabanci",Nhk1
+https://media-osa.hls.nhkworld.jp/hls/w/live/1/sig/f15f9e1edc8ea58b08e14cf65578954528742cadb8d571e09bbbd5850f67daa2/v3.m3u8
+#EXTINF:-1  tvg-name="CgtnEn" tvg-id="ext" group-title="Tv_Yabanci",CgtnEn
+https://english-livebkali.cgtn.com/live/encgtn_1.m3u8
+#EXTINF:-1  tvg-name="CgtnDoc" tvg-id="ext" group-title="Tv_Yabanci",CgtnDoc
+https://english-livebkali.cgtn.com/live/doccgtn_1.m3u8
+#EXTINF:-1  tvg-name="Show TV" tvg-id="ext" group-title="Yedek",Show TV
+https://www.showtv.com.tr/canli-yayin
+#EXTINF:-1  tvg-name="NOW" tvg-id="ext" group-title="Yedek",NOW
+https://www.nowtv.com.tr/canli-yayin
+#EXTINF:-1  tvg-name="Star TV" tvg-id="ext" group-title="Yedek",Star TV
+https://dogus.impresents.workers.dev/startv
+#EXTINF:-1  tvg-name="360" tvg-id="ext" group-title="Yedek",360
+https://360tv-live.lg.mncdn.com/tv360_turkmedya/live.m3u8
+#EXTINF:-1  tvg-name="Kanal 7" tvg-id="ext" group-title="Yedek",Kanal 7
+https://kanal7-live.daioncdn.net/kanal7/kanal7.m3u8
+#EXTINF:-1  tvg-name="A2" tvg-id="ext" group-title="Yedek",A2
+https://www.atv.com.tr/a2tv/canli-yayin
+#EXTINF:-1  tvg-name="Tv2" tvg-id="ext" group-title="Yedek",Tv2
+https://ackaxsqacw.turknet.ercdn.net/ozfkfbbjba/teve2/teve2.m3u8
+#EXTINF:-1  tvg-name="TV4" tvg-id="ext" group-title="Yedek",TV4
+https://tv4-live.lg.mncdn.com/tv4_turkmedya/live.m3u8
+#EXTINF:-1  tvg-name="DMAX" tvg-id="ext" group-title="Yedek",DMAX
+https://dogus.daioncdn.net/dmax/dmax.m3u8?ce=3&app=5a02c599-d17e-4982-9b04-090934d51af7
+#EXTINF:-1  tvg-name="TLC" tvg-id="ext" group-title="Yedek",TLC
+https://dogus.daioncdn.net/tlc/tlc.m3u8?ce=3&app=1aca0aa1-06e3-41ff-a8e5-38d7df475469
+#EXTINF:-1  tvg-name="AZTV 1" tvg-id="ext" group-title="Yedek",AZTV 1
+https://str.yodacdn.net/azertv/index.m3u8
+#EXTINF:-1  tvg-name="Ictimai Televiziya" tvg-id="ext" group-title="Yedek",Ictimai Televiziya
+https://sunar.impresents.workers.dev/itv
+#EXTINF:-1  tvg-name="ARB" tvg-id="ext" group-title="Yedek",ARB
+https://sunar.impresents.workers.dev/arb
+#EXTINF:-1  tvg-name="ARB 24" tvg-id="ext" group-title="Yedek",ARB 24
+https://sunar.impresents.workers.dev/arb24
+#EXTINF:-1  tvg-name="BakuTV" tvg-id="ext" group-title="Yedek",BakuTV
+https://rtmp.baku.tv/hls/bakutv_1080p.m3u8
+#EXTINF:-1  tvg-name="Space TV" tvg-id="ext" group-title="Yedek",Space TV
+https://sunar.impresents.workers.dev/spacetv
+#EXTINF:-1  tvg-name="Real TV" tvg-id="ext" group-title="Yedek",Real TV
+https://sunar.impresents.workers.dev/realtv
+#EXTINF:-1  tvg-name="ARB G?n" tvg-id="ext" group-title="Yedek",ARB G?n
+https://sunar.impresents.workers.dev/arbgunes
+#EXTINF:-1  tvg-name="D?nya TV" tvg-id="ext" group-title="Yedek",D?nya TV
+https://sunar.impresents.workers.dev/dunyatv
+#EXTINF:-1  tvg-name="Kanal S" tvg-id="ext" group-title="Yedek",Kanal S
+https://sunar.impresents.workers.dev/kanals
+#EXTINF:-1  tvg-name="MTV" tvg-id="ext" group-title="Yedek",MTV
+https://sunar.impresents.workers.dev/myztv
+#EXTINF:-1  tvg-name="ATV Azerbaycan" tvg-id="ext" group-title="Yedek",ATV Azerbaycan
+https://lives.atv.az:5443/ATV_TV_STREAM/streams/atvcanli.m3u8
+#EXTINF:-1  tvg-name="Show Plus Tv" tvg-id="ext" group-title="Yedek",Show Plus Tv
+https://rtmp.showplus.tv/hls/myshow.m3u8
+#EXTINF:-1  tvg-name="Ayaz Tv" tvg-id="ext" group-title="Yedek",Ayaz Tv
+https://janya-ayaztv.vgcdn.net/ptnr-VipoTV/title-Ayaz_TV/v1/vglive-sk-934820/main.m3u8
+#EXTINF:-1  tvg-name="TarimTV" tvg-id="ext" group-title="Yedek",TarimTV
+https://tarimtv.impresents.workers.dev/
+#EXTINF:-1  tvg-name="AgroTv" tvg-id="ext" group-title="Yedek",AgroTv
+https://agro.fatihdemirsoy.com:8181/memfs/5ff3d33b-25c1-400c-99ab-a60caa4c6873_output_0.m3u8
+#EXTINF:-1  tvg-name="K?y TV" tvg-id="ext" group-title="Yedek",K?y TV
+http://sultanios.alwaysdata.net/vavo.php?ID=870320507
+#EXTINF:-1  tvg-name="BRT 1" tvg-id="ext" group-title="Yedek",BRT 1
+https://edge.kuzeykibrissmart.tv/brt1hd/bant1/playlist.m3u8
+#EXTINF:-1  tvg-name="BRT 2" tvg-id="ext" group-title="Yedek",BRT 2
+https://edge.kuzeykibrissmart.tv/brt2hd/bant1/playlist.m3u8
+#EXTINF:-1  tvg-name="Virgin Radio T?rkiye" tvg-id="ext" group-title="Yedek",Virgin Radio T?rkiye
+https://playerservices.streamtheworld.com/api/livestream-redirect/VIRGIN_RADIO_ITUNES.mp3
+#EXTINF:-1  tvg-name="Pal Station" tvg-id="ext" group-title="Yedek",Pal Station
+http://shoutcast.radyogrup.com:1020/;
+#EXTINF:-1  tvg-name="Pal Nostalji" tvg-id="ext" group-title="Yedek",Pal Nostalji
+http://shoutcast.radyogrup.com:1010/;
+#EXTINF:-1  tvg-name="Radyo 45lik" tvg-id="ext" group-title="Yedek",Radyo 45lik
+https://stream.radyo45lik.com:4545/stream
+#EXTINF:-1  tvg-name="Radyo ODT?" tvg-id="ext" group-title="Yedek",Radyo ODT?
+http://stream.radyoodtu.com.tr/rock;
+#EXTINF:-1  tvg-name="Blues Radio" tvg-id="ext" group-title="Yedek",Blues Radio
+https://strm112.1.fm/blues_mobile_mp3
+#EXTINF:-1  tvg-name="Best K" tvg-id="ext" group-title="Yedek",Best K
+https://hepsibest.radyotvonline.net/bestkina
+#EXTINF:-1  tvg-name="TRT 1 Test" tvg-id="ext" group-title="Yedek",TRT 1 Test
+https://tv-trt1-esdai.medya.trt.com.tr/master.m3u8
+#EXTINF:-1  tvg-name="Nature Time T?rk?e" tvg-id="ext" group-title="Yedek",Nature Time T?rk?e
+https://raw.githubusercontent.com/sunarproje/yt/main/streams/naturetime.m3u8
+#EXTINF:-1  tvg-name="Nature Time T?rk?e 2" tvg-id="ext" group-title="Yedek",Nature Time T?rk?e 2
+https://raw.githubusercontent.com/sunarproje/yt/main/streams/naturetime2.m3u8
+#EXTINF:-1  tvg-name="DocuScreen" tvg-id="ext" group-title="Yedek",DocuScreen
 https://65.108.239.207/docubox/index.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="Nature Time" tvg-logo="" group-title="Yedek",Nature Time
+#EXTINF:-1  tvg-name="Nature Time" tvg-id="ext" group-title="Yedek",Nature Time
 https://amg00090-blueantmedia-naturetime-samsungfr-yakbf.amagi.tv/playlist/amg00090-blueantmedia-naturetime-samsungfr/playlist.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="Destination Nature" tvg-logo="" group-title="Yedek",Destination Nature
+#EXTINF:-1  tvg-name="Destination Nature" tvg-id="ext" group-title="Yedek",Destination Nature
 https://d2cl8wi5f8zf1j.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-0ay35jkybhd8m/DestinationNature_FR.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="Stingray iConcerts" tvg-logo="" group-title="Yedek",Stingray iConcerts
+#EXTINF:-1  tvg-name="Stingray iConcerts" tvg-id="ext" group-title="Yedek",Stingray iConcerts
 https://dash4.antik.sk/live/test_stingray_iconcerts_hd_hevc50/playlist.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="Qello Concerts by Stingray" tvg-logo="" group-title="Yedek",Qello Concerts by Stingray
+#EXTINF:-1  tvg-name="Qello Concerts by Stingray" tvg-id="ext" group-title="Yedek",Qello Concerts by Stingray
 https://lotus.stingray.com/manifest/qello-qello001-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="idman tv [Sadece Azerbaycan]" tvg-logo="" group-title="Yedek",idman tv [Sadece Azerbaycan]
+#EXTINF:-1  tvg-name="idman tv [Sadece Azerbaycan]" tvg-id="ext" group-title="Yedek",idman tv [Sadece Azerbaycan]
 https://atakannn19833.lxi.be/vaybe.php?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F2368422760ba45ce579307
-#EXTINF:-1 tvg-id="ext" tvg-name="CBC Sport [Sadece Azerbaycan]" tvg-logo="" group-title="Yedek",CBC Sport [Sadece Azerbaycan]
+#EXTINF:-1  tvg-name="CBC Sport [Sadece Azerbaycan]" tvg-id="ext" group-title="Yedek",CBC Sport [Sadece Azerbaycan]
 https://cbcsports-live.lg.mncdn.com/cbcsports_live/cbcsports/playlist.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="CARS" tvg-logo="" group-title="Yedek",CARS
+#EXTINF:-1  tvg-name="CARS" tvg-id="ext" group-title="Yedek",CARS
 https://ctcst.impresents.workers.dev/50941.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="TOM ve JERRY" tvg-logo="" group-title="Yedek",TOM ve JERRY
+#EXTINF:-1  tvg-name="TOM ve JERRY" tvg-id="ext" group-title="Yedek",TOM ve JERRY
 https://ctcst.impresents.workers.dev/50849.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="Adventure Earth (1080p)" tvg-logo="" group-title="Yedek",Adventure Earth (1080p)
-https://a57e9c69976649b582a8d7604c00e69a.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RlaxxTV-eu_AdventureEarth/playlist.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="Allgau TV (1080p)" tvg-logo="" group-title="Yedek",Allgau TV (1080p)
+#EXTINF:-1  tvg-name="Allgau TV (1080p)" tvg-id="ext" group-title="Yedek",Allgau TV (1080p)
 https://stream01.welocal.stream/stream/fhd-allgaeutv_25679/ngrp:stream_all/playlist.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="ARD-alpha (720p)" tvg-logo="" group-title="Yedek",ARD-alpha (720p)
+#EXTINF:-1  tvg-name="ARD-alpha (720p)" tvg-id="ext" group-title="Yedek",ARD-alpha (720p)
 https://mcdn.br.de/br/fs/ard_alpha/hls/de/master.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="arte (Germany) (720p) [Geo-blocked]" tvg-logo="" group-title="Yedek",arte (Germany) (720p) [Geo-blocked]
+#EXTINF:-1  tvg-name="arte (Germany) (720p) [Geo-blocked]" tvg-id="ext" group-title="Yedek",arte (Germany) (720p) [Geo-blocked]
 https://artesimulcast.akamaized.net/hls/live/2030993/artelive_de/index.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="arte (Germany) HD" tvg-logo="" group-title="Yedek",arte (Germany) HD
+#EXTINF:-1  tvg-name="arte (Germany) HD" tvg-id="ext" group-title="Yedek",arte (Germany) HD
 https://dash4.antik.sk/live/test_arte_avc_25p/playlist.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="Augsburg TV (1080p)" tvg-logo="" group-title="Yedek",Augsburg TV (1080p)
+#EXTINF:-1  tvg-name="Augsburg TV (1080p)" tvg-id="ext" group-title="Yedek",Augsburg TV (1080p)
 https://stream02.welocal.stream/stream/fhd-augsburgtv_104951/ngrp:stream_all/playlist.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="Autentic History (1080p)" tvg-logo="" group-title="Yedek",Autentic History (1080p)
+#EXTINF:-1  tvg-name="Autentic History (1080p)" tvg-id="ext" group-title="Yedek",Autentic History (1080p)
 https://9e754fa707344ccca6d84955c8fcaf36.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RlaxxTV-eu_AutenticHistory/playlist.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="Bibel TV Impuls (720p)" tvg-logo="" group-title="Yedek",Bibel TV Impuls (720p)
+#EXTINF:-1  tvg-name="Bibel TV Impuls (720p)" tvg-id="ext" group-title="Yedek",Bibel TV Impuls (720p)
 https://bibeltv02.iptv-playoutcenter.de/bibeltv02/bibeltv02.stream_1/playlist.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="Bibel TV Musik (720p)" tvg-logo="" group-title="Yedek",Bibel TV Musik (720p)
+#EXTINF:-1  tvg-name="Bibel TV Musik (720p)" tvg-id="ext" group-title="Yedek",Bibel TV Musik (720p)
 https://bibeltv03.iptv-playoutcenter.de/bibeltv03/bibeltv03.stream_1/playlist.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="BR Fernsehen (720p)" tvg-logo="" group-title="Yedek",BR Fernsehen (720p)
+#EXTINF:-1  tvg-name="BR Fernsehen (720p)" tvg-id="ext" group-title="Yedek",BR Fernsehen (720p)
 https://mcdn.br.de/br/fs/bfs_nord/hls/de/master.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="BR Fernsehen Sud (1080p)" tvg-logo="" group-title="Yedek",BR Fernsehen Sud (1080p)
+#EXTINF:-1  tvg-name="BR Fernsehen Sud (1080p)" tvg-id="ext" group-title="Yedek",BR Fernsehen Sud (1080p)
 https://mcdn.br.de/br/fs/bfs_sued/hls/de/master.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="BTL TV (Netherlands) (1080p)" tvg-logo="" group-title="Yedek",BTL TV (Netherlands) (1080p)
+#EXTINF:-1  tvg-name="BTL TV (Netherlands) (1080p)" tvg-id="ext" group-title="Yedek",BTL TV (Netherlands) (1080p)
 https://cdn.liveplustv.com/v1/live/btl-tv/master.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="Comedy Central (Germany)" tvg-logo="" group-title="Yedek",Comedy Central (Germany)
+#EXTINF:-1  tvg-name="Comedy Central (Germany)" tvg-id="ext" group-title="Yedek",Comedy Central (Germany)
 https://ma.anixa.tv/clips/stream/comedy_central/playlist.php
-#EXTINF:-1 tvg-id="ext" tvg-name="Curiosity Channel (720p)" tvg-logo="" group-title="Yedek",Curiosity Channel (720p)
+#EXTINF:-1  tvg-name="Curiosity Channel (720p)" tvg-id="ext" group-title="Yedek",Curiosity Channel (720p)
 https://jmp2.uk/plu-6576c20fb3801200084786c9.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="Das Erste HD (1080p)" tvg-logo="" group-title="Yedek",Das Erste HD (1080p)
+#EXTINF:-1  tvg-name="Das Erste HD (1080p)" tvg-id="ext" group-title="Yedek",Das Erste HD (1080p)
 https://daserste-live.ard-mcdn.de/daserste/live/hls/int/master.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="DASDING 90.8 (720p)" tvg-logo="" group-title="Yedek",DASDING 90.8 (720p)
+#EXTINF:-1  tvg-name="DASDING 90.8 (720p)" tvg-id="ext" group-title="Yedek",DASDING 90.8 (720p)
 https://swrdasdingvr-hls.akamaized.net/hls/live/2018681/dasdingvr/master.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="Deluxe Dance (1080p)" tvg-logo="" group-title="Yedek",Deluxe Dance (1080p)
+#EXTINF:-1  tvg-name="Deluxe Dance (1080p)" tvg-id="ext" group-title="Yedek",Deluxe Dance (1080p)
 https://sdn-global-live-streaming-packager-cache.3qsdn.com/64733/64733_264_live.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="Deluxe Lounge (720p)" tvg-logo="" group-title="Yedek",Deluxe Lounge (720p)
+#EXTINF:-1  tvg-name="Deluxe Lounge (720p)" tvg-id="ext" group-title="Yedek",Deluxe Lounge (720p)
 https://jmp2.uk/stvp-CHAJ0500413A
-#EXTINF:-1 tvg-id="ext" tvg-name="Deluxe Music (720p)" tvg-logo="" group-title="Yedek",Deluxe Music (720p)
+#EXTINF:-1  tvg-name="Deluxe Music (720p)" tvg-id="ext" group-title="Yedek",Deluxe Music (720p)
 https://sdn-global-live-streaming-packager-cache.3qsdn.com/13456/13456_264_live.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="Deluxe Rap (1080p)" tvg-logo="" group-title="Yedek",Deluxe Rap (1080p)
+#EXTINF:-1  tvg-name="Deluxe Rap (1080p)" tvg-id="ext" group-title="Yedek",Deluxe Rap (1080p)
 https://sdn-global-live-streaming-packager-cache.3qsdn.com/65183/65183_264_live.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="Die Neue Zeit TV (576p)" tvg-logo="" group-title="Yedek",Die Neue Zeit TV (576p)
+#EXTINF:-1  tvg-name="Die Neue Zeit TV (576p)" tvg-id="ext" group-title="Yedek",Die Neue Zeit TV (576p)
 https://bild-und-ton.stream/die-neue-zeit-tv-live/smil:dnz-de.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="DMF (1080p) [Not 24/7]" tvg-logo="" group-title="Yedek",DMF (1080p) [Not 24/7]
+#EXTINF:-1  tvg-name="DMF (1080p) [Not 24/7]" tvg-id="ext" group-title="Yedek",DMF (1080p) [Not 24/7]
 https://d-m-f.iptv-playoutcenter.de/dmf/dmf1/playlist.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="Dokusat (1080p)" tvg-logo="" group-title="Yedek",Dokusat (1080p)
-https://muc3.iptv-playoutcenter.de/dokusat/dokusat1/playlist.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="DW Russian (1080p)" tvg-logo="" group-title="Yedek",DW Russian (1080p)
+#EXTINF:-1  tvg-name="DW Russian (1080p)" tvg-id="ext" group-title="Yedek",DW Russian (1080p)
 https://dwamdstream110.akamaized.net/hls/live/2017971/dwstream110/master.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="EchtJetzt TV (720p)" tvg-logo="" group-title="Yedek",EchtJetzt TV (720p)
+#EXTINF:-1  tvg-name="EchtJetzt TV (720p)" tvg-id="ext" group-title="Yedek",EchtJetzt TV (720p)
 https://bibeltv03.iptv-playoutcenter.de/bibeltv03/bibeltv03.stream_all/playlist.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="Eurosport 1 Germany" tvg-logo="" group-title="Yedek",Eurosport 1 Germany
+#EXTINF:-1  tvg-name="Eurosport 1 Germany" tvg-id="ext" group-title="Yedek",Eurosport 1 Germany
 http://90.183.52.46:4000/play/a06v/index.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="EWTN (Germany) (720p)" tvg-logo="" group-title="Yedek",EWTN (Germany) (720p)
+#EXTINF:-1  tvg-name="EWTN (Germany) (720p)" tvg-id="ext" group-title="Yedek",EWTN (Germany) (720p)
 https://cdn3.wowza.com/1/ZUkxSDBrZHlMbjVn/ZkhNRFNZ/hls/live/playlist.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="Folx Music Television" tvg-logo="" group-title="Yedek",Folx Music Television
+#EXTINF:-1  tvg-name="Folx Music Television" tvg-id="ext" group-title="Yedek",Folx Music Television
 https://folxapp.b-cdn.net/1080p/index.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="Grjngo Western Movies (720p)" tvg-logo="" group-title="Yedek",Grjngo Western Movies (720p)
+#EXTINF:-1  tvg-name="Grjngo Western Movies (720p)" tvg-id="ext" group-title="Yedek",Grjngo Western Movies (720p)
 https://amogonetworx-grjngo-3-dk.samsung.wurl.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="Handystar (404p) [Not 24/7]" tvg-logo="" group-title="Yedek",Handystar (404p) [Not 24/7]
+#EXTINF:-1  tvg-name="Handystar (404p) [Not 24/7]" tvg-id="ext" group-title="Yedek",Handystar (404p) [Not 24/7]
 https://sparhandytv.cdn.ses-ps.com/live/channel01/hls/index.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="hr-fernsehen HD" tvg-logo="" group-title="Yedek",hr-fernsehen HD
+#EXTINF:-1  tvg-name="hr-fernsehen HD" tvg-id="ext" group-title="Yedek",hr-fernsehen HD
 https://dash4.antik.sk/live/test_hr_tizen/playlist.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="HSE (1080p)" tvg-logo="" group-title="Yedek",HSE (1080p)
+#EXTINF:-1  tvg-name="HSE (1080p)" tvg-id="ext" group-title="Yedek",HSE (1080p)
 https://hse24.akamaized.net/hls/live/2006663/hse24/playlist.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="HSE Extra (1080p)" tvg-logo="" group-title="Yedek",HSE Extra (1080p)
+#EXTINF:-1  tvg-name="HSE Extra (1080p)" tvg-id="ext" group-title="Yedek",HSE Extra (1080p)
 https://hse24extra.akamaized.net/hls/live/2006596/hse24extra/playlist.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="kabel eins" tvg-logo="" group-title="Yedek",kabel eins
+#EXTINF:-1  tvg-name="kabel eins" tvg-id="ext" group-title="Yedek",kabel eins
 https://dash4.antik.sk/live/test_kabel_eins_tizen/playlist.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="KaufBei TV (720p)" tvg-logo="" group-title="Yedek",KaufBei TV (720p)
+#EXTINF:-1  tvg-name="KaufBei TV (720p)" tvg-id="ext" group-title="Yedek",KaufBei TV (720p)
 https://elephant.t62a.com/hls/8103/index.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="KiKA (1080p) [Not 24/7]" tvg-logo="" group-title="Yedek",KiKA (1080p) [Not 24/7]
+#EXTINF:-1  tvg-name="KiKA (1080p) [Not 24/7]" tvg-id="ext" group-title="Yedek",KiKA (1080p) [Not 24/7]
 https://kikahls.akamaized.net/hls/live/2022690/livetvkika_ww/master.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="KiKA HD" tvg-logo="" group-title="Yedek",KiKA HD
+#EXTINF:-1  tvg-name="KiKA HD" tvg-id="ext" group-title="Yedek",KiKA HD
 https://dash4.antik.sk/live/test_kika_tizen/playlist.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="KulturMD (1080p)" tvg-logo="" group-title="Yedek",KulturMD (1080p)
+#EXTINF:-1  tvg-name="KulturMD (1080p)" tvg-id="ext" group-title="Yedek",KulturMD (1080p)
 http://58bd5b7a98e04.streamlock.net/medienasa-live/kulturmd_high/playlist.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="labor14 (720p)" tvg-logo="" group-title="Yedek",labor14 (720p)
+#EXTINF:-1  tvg-name="labor14 (720p)" tvg-id="ext" group-title="Yedek",labor14 (720p)
 https://5acade5fc0c29.streamlock.net/OKGera/tmbz_live_high.stream/playlist.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="MDF.1 (1080p)" tvg-logo="" group-title="Yedek",MDF.1 (1080p)
+#EXTINF:-1  tvg-name="MDF.1 (1080p)" tvg-id="ext" group-title="Yedek",MDF.1 (1080p)
 http://58bd5b7a98e04.streamlock.net/medienasa-live/mdf1_high/playlist.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="MTV (Germany)" tvg-logo="" group-title="Yedek",MTV (Germany)
+#EXTINF:-1  tvg-name="MTV (Germany)" tvg-id="ext" group-title="Yedek",MTV (Germany)
 https://ma.anixa.tv/clips/stream/mtv/playlist.php
-#EXTINF:-1 tvg-id="ext" tvg-name="Munchen TV (1080p) [Not 24/7]" tvg-logo="" group-title="Yedek",Munchen TV (1080p) [Not 24/7]
+#EXTINF:-1  tvg-name="Munchen TV (1080p) [Not 24/7]" tvg-id="ext" group-title="Yedek",Munchen TV (1080p) [Not 24/7]
 https://muenchentv.iptv-playoutcenter.de/muenchentv/muenchentv.stream_1/playlist.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="n-tv" tvg-logo="" group-title="Yedek",n-tv
+#EXTINF:-1  tvg-name="n-tv" tvg-id="ext" group-title="Yedek",n-tv
 https://dash4.antik.sk/live/test_ntv_tizen/playlist.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="Nachrichten 360 (1080p) [Geo-blocked]" tvg-logo="" group-title="Yedek",Nachrichten 360 (1080p) [Geo-blocked]
+#EXTINF:-1  tvg-name="Nachrichten 360 (1080p) [Geo-blocked]" tvg-id="ext" group-title="Yedek",Nachrichten 360 (1080p) [Geo-blocked]
 https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg01821-lovetvfast-nachrichten360-samsungde/playlist.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="NDR Fernsehen (720p)" tvg-logo="" group-title="Yedek",NDR Fernsehen (720p)
+#EXTINF:-1  tvg-name="NDR Fernsehen (720p)" tvg-id="ext" group-title="Yedek",NDR Fernsehen (720p)
 https://mcdn.ndr.de/ndr/hls/ndr_fs/ndr_hh/master.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="Nick/Comedy Central +1" tvg-logo="" group-title="Yedek",Nick/Comedy Central +1
+#EXTINF:-1  tvg-name="Nick/Comedy Central +1" tvg-id="ext" group-title="Yedek",Nick/Comedy Central +1
 http://90.183.52.46:4000/play/a046/index.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="Nickelodeon (Germany)" tvg-logo="" group-title="Yedek",Nickelodeon (Germany)
-https://ma.anixa.tv/clips/stream/nickelodeon/playlist.php
-#EXTINF:-1 tvg-id="ext" tvg-name="Niederbayern TV Deggendorf & Straubing (1080p)" tvg-logo="" group-title="Yedek",Niederbayern TV Deggendorf & Straubing (1080p)
+#EXTINF:-1  tvg-name="Niederbayern TV Deggendorf & Straubing (1080p)" tvg-id="ext" group-title="Yedek",Niederbayern TV Deggendorf & Straubing (1080p)
 https://stream03.welocal.stream/stream/fhd-nbydeggendorf_99148/ngrp:stream_all/index.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="Niederbayern TV Passau (1080p)" tvg-logo="" group-title="Yedek",Niederbayern TV Passau (1080p)
+#EXTINF:-1  tvg-name="Niederbayern TV Passau (1080p)" tvg-id="ext" group-title="Yedek",Niederbayern TV Passau (1080p)
 https://stream03.welocal.stream/stream/fhd-nbypassau_49171/ngrp:stream_all/index.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="Nitro" tvg-logo="" group-title="Yedek",Nitro
+#EXTINF:-1  tvg-name="Nitro" tvg-id="ext" group-title="Yedek",Nitro
 https://dash4.antik.sk/live/test_rtl_nitro_tizen/playlist.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="noa4 Hamburg (1080p)" tvg-logo="" group-title="Yedek",noa4 Hamburg (1080p)
+#EXTINF:-1  tvg-name="noa4 Hamburg (1080p)" tvg-id="ext" group-title="Yedek",noa4 Hamburg (1080p)
 https://hls1.wtnet.de/noa4hh/apple/wifi6500.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="OK Dessau (1080p) [Not 24/7]" tvg-logo="" group-title="Yedek",OK Dessau (1080p) [Not 24/7]
+#EXTINF:-1  tvg-name="OK Dessau (1080p) [Not 24/7]" tvg-id="ext" group-title="Yedek",OK Dessau (1080p) [Not 24/7]
 http://58bd5b7a98e04.streamlock.net/medienasa-live/ok-dessau_high/playlist.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="OK Flensburg (576p)" tvg-logo="" group-title="Yedek",OK Flensburg (576p)
+#EXTINF:-1  tvg-name="OK Flensburg (576p)" tvg-id="ext" group-title="Yedek",OK Flensburg (576p)
 https://live-cdn.oksh.de/play/hls/flensburgtv/index.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="OK Kiel (576p)" tvg-logo="" group-title="Yedek",OK Kiel (576p)
+#EXTINF:-1  tvg-name="OK Kiel (576p)" tvg-id="ext" group-title="Yedek",OK Kiel (576p)
 https://live-cdn.oksh.de/play/hls/kieltv/index.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="OK Merseburg-Querfurt (1080p) [Not 24/7]" tvg-logo="" group-title="Yedek",OK Merseburg-Querfurt (1080p) [Not 24/7]
+#EXTINF:-1  tvg-name="OK Merseburg-Querfurt (1080p) [Not 24/7]" tvg-id="ext" group-title="Yedek",OK Merseburg-Querfurt (1080p) [Not 24/7]
 http://58bd5b7a98e04.streamlock.net/medienasa-live/ok-merseburg_high/playlist.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="OK Salzwedel (1080p) [Not 24/7]" tvg-logo="" group-title="Yedek",OK Salzwedel (1080p) [Not 24/7]
+#EXTINF:-1  tvg-name="OK Salzwedel (1080p) [Not 24/7]" tvg-id="ext" group-title="Yedek",OK Salzwedel (1080p) [Not 24/7]
 http://58bd5b7a98e04.streamlock.net/medienasa-live/ok-salzwedel_high/playlist.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="OK Stendal (1080p)" tvg-logo="" group-title="Yedek",OK Stendal (1080p)
+#EXTINF:-1  tvg-name="OK Stendal (1080p)" tvg-id="ext" group-title="Yedek",OK Stendal (1080p)
 http://58bd5b7a98e04.streamlock.net/medienasa-live/ok-stendal_high/playlist.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="One Music Television" tvg-logo="" group-title="Yedek",One Music Television
+#EXTINF:-1  tvg-name="One Music Television" tvg-id="ext" group-title="Yedek",One Music Television
 https://oneapp.b-cdn.net/1080p/index.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="ProSieben (1080p)" tvg-logo="" group-title="Yedek",ProSieben (1080p)
+#EXTINF:-1  tvg-name="ProSieben (1080p)" tvg-id="ext" group-title="Yedek",ProSieben (1080p)
 https://dash4.antik.sk/live/test_pro_sieben_tizen/playlist.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="RTL (Germany)" tvg-logo="" group-title="Yedek",RTL (Germany)
+#EXTINF:-1  tvg-name="RTL (Germany)" tvg-id="ext" group-title="Yedek",RTL (Germany)
 https://dash4.antik.sk/live/test_rtl_ger_tizen/playlist.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="RTL Super" tvg-logo="" group-title="Yedek",RTL Super
+#EXTINF:-1  tvg-name="RTL Super" tvg-id="ext" group-title="Yedek",RTL Super
 https://dash4.antik.sk/live/test_super_rtl_tizen/playlist.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="RTL Zwei" tvg-logo="" group-title="Yedek",RTL Zwei
+#EXTINF:-1  tvg-name="RTL Zwei" tvg-id="ext" group-title="Yedek",RTL Zwei
 https://dash4.antik.sk/live/test_rtl_zwei_tizen/playlist.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="Saarland Fernsehen 1 (1080p)" tvg-logo="" group-title="Yedek",Saarland Fernsehen 1 (1080p)
+#EXTINF:-1  tvg-name="Saarland Fernsehen 1 (1080p)" tvg-id="ext" group-title="Yedek",Saarland Fernsehen 1 (1080p)
 https://saarland1.iptv-playoutcenter.de/saarland1/saarland1.stream_1/playlist.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="Saarland Fernsehen 2 (720p) [Not 24/7]" tvg-logo="" group-title="Yedek",Saarland Fernsehen 2 (720p) [Not 24/7]
+#EXTINF:-1  tvg-name="Saarland Fernsehen 2 (720p) [Not 24/7]" tvg-id="ext" group-title="Yedek",Saarland Fernsehen 2 (720p) [Not 24/7]
 https://saarland2.iptv-playoutcenter.de/saarland2/saarland2.stream_2/playlist.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="Sabrina: Total verhext!" tvg-logo="" group-title="Yedek",Sabrina: Total verhext!
+#EXTINF:-1  tvg-name="Sabrina: Total verhext!" tvg-id="ext" group-title="Yedek",Sabrina: Total verhext!
 https://jmp2.uk/plu-622f40c901d4b70007ad7609.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="Sachsen Eins (1080p)" tvg-logo="" group-title="Yedek",Sachsen Eins (1080p)
+#EXTINF:-1  tvg-name="Sachsen Eins (1080p)" tvg-id="ext" group-title="Yedek",Sachsen Eins (1080p)
 https://sachsen1.iptv-playoutcenter.de/sachsen1/sachsen1.stream_1/playlist.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="Sachsen Fernsehen Chemnitz (1080p)" tvg-logo="" group-title="Yedek",Sachsen Fernsehen Chemnitz (1080p)
+#EXTINF:-1  tvg-name="Sachsen Fernsehen Chemnitz (1080p)" tvg-id="ext" group-title="Yedek",Sachsen Fernsehen Chemnitz (1080p)
 https://chemnitz.iptv-playoutcenter.de/chemnitz/chemnitzfernsehen.stream_1/playlist.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="Sachsen Fernsehen Dresden (1080p) [Not 24/7]" tvg-logo="" group-title="Yedek",Sachsen Fernsehen Dresden (1080p) [Not 24/7]
-https://dresden.iptv-playoutcenter.de/dresden/dresdenfernsehen.stream_1/playlist.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="Sachsen Fernsehen Leipzig (1080p)" tvg-logo="" group-title="Yedek",Sachsen Fernsehen Leipzig (1080p)
+#EXTINF:-1  tvg-name="Sachsen Fernsehen Leipzig (1080p)" tvg-id="ext" group-title="Yedek",Sachsen Fernsehen Leipzig (1080p)
 https://leipzig.iptv-playoutcenter.de/leipzig/leipzigfernsehen.stream_1/playlist.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="SAT.1 Gold (576p)" tvg-logo="" group-title="Yedek",SAT.1 Gold (576p)
+#EXTINF:-1  tvg-name="SAT.1 Gold (576p)" tvg-id="ext" group-title="Yedek",SAT.1 Gold (576p)
 https://dash4.antik.sk/live/test_sat_eins_gold_tizen/playlist.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="sixx" tvg-logo="" group-title="Yedek",sixx
+#EXTINF:-1  tvg-name="sixx" tvg-id="ext" group-title="Yedek",sixx
 https://dash4.antik.sk/live/test_sixx_tizen/playlist.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="SR Fernsehen (720p)" tvg-logo="" group-title="Yedek",SR Fernsehen (720p)
+#EXTINF:-1  tvg-name="SR Fernsehen (720p)" tvg-id="ext" group-title="Yedek",SR Fernsehen (720p)
 https://srfs.akamaized.net/hls/live/689649/srfsgeo/index.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="SWR Fernsehen HD" tvg-logo="" group-title="Yedek",SWR Fernsehen HD
+#EXTINF:-1  tvg-name="SWR Fernsehen HD" tvg-id="ext" group-title="Yedek",SWR Fernsehen HD
 https://dash4.antik.sk/live/test_swr_tizen/playlist.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="SWR Fernsehen Rheinland-Pfalz (720p) [Geo-blocked]" tvg-logo="" group-title="Yedek",SWR Fernsehen Rheinland-Pfalz (720p) [Geo-blocked]
+#EXTINF:-1  tvg-name="SWR Fernsehen Rheinland-Pfalz (720p) [Geo-blocked]" tvg-id="ext" group-title="Yedek",SWR Fernsehen Rheinland-Pfalz (720p) [Geo-blocked]
 https://swrrpd-hls.akamaized.net/hls/live/2018676/swrrpd/master.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="Takeshis Castle" tvg-logo="" group-title="Yedek",Takeshis Castle
+#EXTINF:-1  tvg-name="Takeshis Castle" tvg-id="ext" group-title="Yedek",Takeshis Castle
 https://jmp2.uk/plu-6054a9f4bc8a5f000771504c.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="VOX" tvg-logo="" group-title="Yedek",VOX
+#EXTINF:-1  tvg-name="VOX" tvg-id="ext" group-title="Yedek",VOX
 https://dash4.antik.sk/live/test_vox_tizen/playlist.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="WDR Fernsehen (720p)" tvg-logo="" group-title="Yedek",WDR Fernsehen (720p)
+#EXTINF:-1  tvg-name="WDR Fernsehen (720p)" tvg-id="ext" group-title="Yedek",WDR Fernsehen (720p)
 https://wdr-live.ard-mcdn.de/wdr/live/hls/de/master.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="WDR Fernsehen Bonn (720p) [Geo-blocked]" tvg-logo="" group-title="Yedek",WDR Fernsehen Bonn (720p) [Geo-blocked]
+#EXTINF:-1  tvg-name="WDR Fernsehen Bonn (720p) [Geo-blocked]" tvg-id="ext" group-title="Yedek",WDR Fernsehen Bonn (720p) [Geo-blocked]
 https://wdrlokalzeit.akamaized.net/hls/live/2018021-b/wdrlz_bonn/master.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="ZDF" tvg-logo="" group-title="Yedek",ZDF
+#EXTINF:-1  tvg-name="ZDF" tvg-id="ext" group-title="Yedek",ZDF
 https://dash4.antik.sk/live/test_zdf_avc_25p/playlist.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="ZDF HD (540p)" tvg-logo="" group-title="Yedek",ZDF HD (540p)
+#EXTINF:-1  tvg-name="ZDF HD (540p)" tvg-id="ext" group-title="Yedek",ZDF HD (540p)
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/zdf/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="ZDFinfo (720p)" tvg-logo="" group-title="Yedek",ZDFinfo (720p)
+#EXTINF:-1  tvg-name="ZDFinfo (720p)" tvg-id="ext" group-title="Yedek",ZDFinfo (720p)
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/zdfinfo/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="ZDFneo (1080p)" tvg-logo="" group-title="Yedek",ZDFneo (1080p)
+#EXTINF:-1  tvg-name="ZDFneo (1080p)" tvg-id="ext" group-title="Yedek",ZDFneo (1080p)
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/zdfneo/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="Zee One German (720p)" tvg-logo="" group-title="Yedek",Zee One German (720p)
+#EXTINF:-1  tvg-name="Zee One German (720p)" tvg-id="ext" group-title="Yedek",Zee One German (720p)
 https://e4955b54.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1kZV9aZWVPbmVfSExT/playlist.m3u8
-#EXTINF:-1 tvg-id="ext" tvg-name="Zwei Music Television" tvg-logo="" group-title="Yedek",Zwei Music Television
+#EXTINF:-1  tvg-name="Zwei Music Television" tvg-id="ext" group-title="Yedek",Zwei Music Television
 https://zweiapp.b-cdn.net/1080p/index.m3u8
-
-
-
-
-
