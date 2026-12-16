@@ -524,247 +524,6 @@ https://ctcst.impresents.workers.dev/50941.m3u8
 #EXTINF:-1 tvg-id="ext" tvg-name="TOM ve JERRY" tvg-logo="" group-title="Yedek",TOM ve JERRY
 https://ctcst.impresents.workers.dev/50849.m3u8
 
-#EXTINF:-1 tvg-id="ext" tvg-name="Allgau TV (1080p)" tvg-logo="" group-title="Yedek",Allgau TV (1080p)
-https://stream01.welocal.stream/stream/fhd-allgaeutv_25679/ngrp:stream_all/playlist.m3u8
-
-#EXTINF:-1 tvg-id="ext" tvg-name="ARD-alpha (720p)" tvg-logo="" group-title="Yedek",ARD-alpha (720p)
-https://mcdn.br.de/br/fs/ard_alpha/hls/de/master.m3u8
-
-#EXTINF:-1 tvg-id="ext" tvg-name="arte (Germany) (720p) [Geo-blocked]" tvg-logo="" group-title="Yedek",arte (Germany) (720p) [Geo-blocked]
-https://artesimulcast.akamaized.net/hls/live/2030993/artelive_de/index.m3u8
-
-#EXTINF:-1 tvg-id="ext" tvg-name="arte (Germany) HD" tvg-logo="" group-title="Yedek",arte (Germany) HD
-https://dash4.antik.sk/live/test_arte_avc_25p/playlist.m3u8
-
-#EXTINF:-1 tvg-id="ext" tvg-name="Augsburg TV (1080p)" tvg-logo="" group-title="Yedek",Augsburg TV (1080p)
-https://stream02.welocal.stream/stream/fhd-augsburgtv_104951/ngrp:stream_all/playlist.m3u8
-
-#EXTINF:-1 tvg-id="ext" tvg-name="Autentic History (1080p)" tvg-logo="" group-title="Yedek",Autentic History (1080p)
-https://9e754fa707344ccca6d84955c8fcaf36.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RlaxxTV-eu_AutenticHistory/playlist.m3u8
-
-#EXTINF:-1 tvg-id="ext" tvg-name="Bibel TV Impuls (720p)" tvg-logo="" group-title="Yedek",Bibel TV Impuls (720p)
-https://bibeltv02.iptv-playoutcenter.de/bibeltv02/bibeltv02.stream_1/playlist.m3u8
-
-#EXTINF:-1 tvg-id="ext" tvg-name="Bibel TV Musik (720p)" tvg-logo="" group-title="Yedek",Bibel TV Musik (720p)
-https://bibeltv03.iptv-playoutcenter.de/bibeltv03/bibeltv03.stream_1/playlist.m3u8
-
-#EXTINF:-1 tvg-id="ext" tvg-name="BR Fernsehen (720p)" tvg-logo="" group-title="Yedek",BR Fernsehen (720p)
-https://mcdn.br.de/br/fs/bfs_nord/hls/de/master.m3u8
-
-#EXTINF:-1 tvg-id="ext" tvg-name="BR Fernsehen Sud (1080p)" tvg-logo="" group-title="Yedek",BR Fernsehen Sud (1080p)
-https://mcdn.br.de/br/fs/bfs_sued/hls/de/master.m3u8
-
-#EXTINF:-1 tvg-id="ext" tvg-name="BTL TV (Netherlands) (1080p)" tvg-logo="" group-title="Yedek",BTL TV (Netherlands) (1080p)
-https://cdn.liveplustv.com/v1/live/btl-tv/master.m3u8
-
-#EXTINF:-1 tvg-id="ext" tvg-name="Comedy Central (Germany)" tvg-logo="" group-title="Yedek",Comedy Central (Germany)
-https://ma.anixa.tv/clips/stream/comedy_central/playlist.php
-
-#EXTINF:-1 tvg-id="ext" tvg-name="Curiosity Channel (720p)" tvg-logo="" group-title="Yedek",Curiosity Channel (720p)
-https://jmp2.uk/plu-6576c20fb3801200084786c9.m3u8
-
-#EXTINF:-1 tvg-id="ext" tvg-name="Das Erste HD (1080p)" tvg-logo="" group-title="Yedek",Das Erste HD (1080p)
-https://daserste-live.ard-mcdn.de/daserste/live/hls/int/master.m3u8
-
-#EXTINF:-1 tvg-id="ext" tvg-name="DASDING 90.8 (720p)" tvg-logo="" group-title="Yedek",DASDING 90.8 (720p)
-https://swrdasdingvr-hls.akamaized.net/hls/live/2018681/dasdingvr/master.m3u8
-
-#EXTINF:-1 tvg-id="ext" tvg-name="Deluxe Dance (1080p)" tvg-logo="" group-title="Yedek",Deluxe Dance (1080p)
-https://sdn-global-live-streaming-packager-cache.3qsdn.com/64733/64733_264_live.m3u8
-
-#EXTINF:-1 tvg-id="ext" tvg-name="Deluxe Lounge (720p)" tvg-logo="" group-title="Yedek",Deluxe Lounge (720p)
-https://jmp2.uk/stvp-CHAJ0500413A
-
-#EXTINF:-1 tvg-id="ext" tvg-name="Deluxe Music (720p)" tvg-logo="" group-title="Yedek",Deluxe Music (720p)
-https://sdn-global-live-streaming-packager-cache.3qsdn.com/13456/13456_264_live.m3u8
-
-#EXTINF:-1 tvg-id="ext" tvg-name="Deluxe Rap (1080p)" tvg-logo="" group-title="Yedek",Deluxe Rap (1080p)
-https://sdn-global-live-streaming-packager-cache.3qsdn.com/65183/65183_264_live.m3u8
-
-#EXTINF:-1 tvg-id="ext" tvg-name="Die Neue Zeit TV (576p)" tvg-logo="" group-title="Yedek",Die Neue Zeit TV (576p)
-https://bild-und-ton.stream/die-neue-zeit-tv-live/smil:dnz-de.smil/playlist.m3u8
-
-#EXTINF:-1 tvg-id="ext" tvg-name="DMF (1080p) [Not 24/7]" tvg-logo="" group-title="Yedek",DMF (1080p) [Not 24/7]
-https://d-m-f.iptv-playoutcenter.de/dmf/dmf1/playlist.m3u8
-
-#EXTINF:-1 tvg-id="ext" tvg-name="DW Russian (1080p)" tvg-logo="" group-title="Yedek",DW Russian (1080p)
-https://dwamdstream110.akamaized.net/hls/live/2017971/dwstream110/master.m3u8
-
-#EXTINF:-1 tvg-id="ext" tvg-name="EchtJetzt TV (720p)" tvg-logo="" group-title="Yedek",EchtJetzt TV (720p)
-https://bibeltv03.iptv-playoutcenter.de/bibeltv03/bibeltv03.stream_all/playlist.m3u8
-
-#EXTINF:-1 tvg-id="ext" tvg-name="Eurosport 1 Germany" tvg-logo="" group-title="Yedek",Eurosport 1 Germany
-http://90.183.52.46:4000/play/a06v/index.m3u8
-
-#EXTINF:-1 tvg-id="ext" tvg-name="EWTN (Germany) (720p)" tvg-logo="" group-title="Yedek",EWTN (Germany) (720p)
-https://cdn3.wowza.com/1/ZUkxSDBrZHlMbjVn/ZkhNRFNZ/hls/live/playlist.m3u8
-
-#EXTINF:-1 tvg-id="ext" tvg-name="Folx Music Television" tvg-logo="" group-title="Yedek",Folx Music Television
-https://folxapp.b-cdn.net/1080p/index.m3u8
-
-#EXTINF:-1 tvg-id="ext" tvg-name="Grjngo Western Movies (720p)" tvg-logo="" group-title="Yedek",Grjngo Western Movies (720p)
-https://amogonetworx-grjngo-3-dk.samsung.wurl.tv/playlist.m3u8
-
-#EXTINF:-1 tvg-id="ext" tvg-name="Handystar (404p) [Not 24/7]" tvg-logo="" group-title="Yedek",Handystar (404p) [Not 24/7]
-https://sparhandytv.cdn.ses-ps.com/live/channel01/hls/index.m3u8
-
-#EXTINF:-1 tvg-id="ext" tvg-name="hr-fernsehen HD" tvg-logo="" group-title="Yedek",hr-fernsehen HD
-https://dash4.antik.sk/live/test_hr_tizen/playlist.m3u8
-
-#EXTINF:-1 tvg-id="ext" tvg-name="HSE (1080p)" tvg-logo="" group-title="Yedek",HSE (1080p)
-https://hse24.akamaized.net/hls/live/2006663/hse24/playlist.m3u8
-
-#EXTINF:-1 tvg-id="ext" tvg-name="HSE Extra (1080p)" tvg-logo="" group-title="Yedek",HSE Extra (1080p)
-https://hse24extra.akamaized.net/hls/live/2006596/hse24extra/playlist.m3u8
-
-#EXTINF:-1 tvg-id="ext" tvg-name="kabel eins" tvg-logo="" group-title="Yedek",kabel eins
-https://dash4.antik.sk/live/test_kabel_eins_tizen/playlist.m3u8
-
-#EXTINF:-1 tvg-id="ext" tvg-name="KaufBei TV (720p)" tvg-logo="" group-title="Yedek",KaufBei TV (720p)
-https://elephant.t62a.com/hls/8103/index.m3u8
-
-#EXTINF:-1 tvg-id="ext" tvg-name="KiKA (1080p) [Not 24/7]" tvg-logo="" group-title="Yedek",KiKA (1080p) [Not 24/7]
-https://kikahls.akamaized.net/hls/live/2022690/livetvkika_ww/master.m3u8
-
-#EXTINF:-1 tvg-id="ext" tvg-name="KiKA HD" tvg-logo="" group-title="Yedek",KiKA HD
-https://dash4.antik.sk/live/test_kika_tizen/playlist.m3u8
-
-#EXTINF:-1 tvg-id="ext" tvg-name="KulturMD (1080p)" tvg-logo="" group-title="Yedek",KulturMD (1080p)
-http://58bd5b7a98e04.streamlock.net/medienasa-live/kulturmd_high/playlist.m3u8
-
-#EXTINF:-1 tvg-id="ext" tvg-name="labor14 (720p)" tvg-logo="" group-title="Yedek",labor14 (720p)
-https://5acade5fc0c29.streamlock.net/OKGera/tmbz_live_high.stream/playlist.m3u8
-
-#EXTINF:-1 tvg-id="ext" tvg-name="MDF.1 (1080p)" tvg-logo="" group-title="Yedek",MDF.1 (1080p)
-http://58bd5b7a98e04.streamlock.net/medienasa-live/mdf1_high/playlist.m3u8
-
-#EXTINF:-1 tvg-id="ext" tvg-name="MTV (Germany)" tvg-logo="" group-title="Yedek",MTV (Germany)
-https://ma.anixa.tv/clips/stream/mtv/playlist.php
-
-#EXTINF:-1 tvg-id="ext" tvg-name="Munchen TV (1080p) [Not 24/7]" tvg-logo="" group-title="Yedek",Munchen TV (1080p) [Not 24/7]
-https://muenchentv.iptv-playoutcenter.de/muenchentv/muenchentv.stream_1/playlist.m3u8
-
-#EXTINF:-1 tvg-id="ext" tvg-name="n-tv" tvg-logo="" group-title="Yedek",n-tv
-https://dash4.antik.sk/live/test_ntv_tizen/playlist.m3u8
-
-#EXTINF:-1 tvg-id="ext" tvg-name="Nachrichten 360 (1080p) [Geo-blocked]" tvg-logo="" group-title="Yedek",Nachrichten 360 (1080p) [Geo-blocked]
-https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg01821-lovetvfast-nachrichten360-samsungde/playlist.m3u8
-
-#EXTINF:-1 tvg-id="ext" tvg-name="NDR Fernsehen (720p)" tvg-logo="" group-title="Yedek",NDR Fernsehen (720p)
-https://mcdn.ndr.de/ndr/hls/ndr_fs/ndr_hh/master.m3u8
-
-#EXTINF:-1 tvg-id="ext" tvg-name="Nick/Comedy Central +1" tvg-logo="" group-title="Yedek",Nick/Comedy Central +1
-http://90.183.52.46:4000/play/a046/index.m3u8
-
-#EXTINF:-1 tvg-id="ext" tvg-name="Niederbayern TV Deggendorf & Straubing (1080p)" tvg-logo="" group-title="Yedek",Niederbayern TV Deggendorf & Straubing (1080p)
-https://stream03.welocal.stream/stream/fhd-nbydeggendorf_99148/ngrp:stream_all/index.m3u8
-
-#EXTINF:-1 tvg-id="ext" tvg-name="Niederbayern TV Passau (1080p)" tvg-logo="" group-title="Yedek",Niederbayern TV Passau (1080p)
-https://stream03.welocal.stream/stream/fhd-nbypassau_49171/ngrp:stream_all/index.m3u8
-
-#EXTINF:-1 tvg-id="ext" tvg-name="Nitro" tvg-logo="" group-title="Yedek",Nitro
-https://dash4.antik.sk/live/test_rtl_nitro_tizen/playlist.m3u8
-
-#EXTINF:-1 tvg-id="ext" tvg-name="noa4 Hamburg (1080p)" tvg-logo="" group-title="Yedek",noa4 Hamburg (1080p)
-https://hls1.wtnet.de/noa4hh/apple/wifi6500.m3u8
-
-#EXTINF:-1 tvg-id="ext" tvg-name="OK Dessau (1080p) [Not 24/7]" tvg-logo="" group-title="Yedek",OK Dessau (1080p) [Not 24/7]
-http://58bd5b7a98e04.streamlock.net/medienasa-live/ok-dessau_high/playlist.m3u8
-
-#EXTINF:-1 tvg-id="ext" tvg-name="OK Flensburg (576p)" tvg-logo="" group-title="Yedek",OK Flensburg (576p)
-https://live-cdn.oksh.de/play/hls/flensburgtv/index.m3u8
-
-#EXTINF:-1 tvg-id="ext" tvg-name="OK Kiel (576p)" tvg-logo="" group-title="Yedek",OK Kiel (576p)
-https://live-cdn.oksh.de/play/hls/kieltv/index.m3u8
-
-#EXTINF:-1 tvg-id="ext" tvg-name="OK Merseburg-Querfurt (1080p) [Not 24/7]" tvg-logo="" group-title="Yedek",OK Merseburg-Querfurt (1080p) [Not 24/7]
-http://58bd5b7a98e04.streamlock.net/medienasa-live/ok-merseburg_high/playlist.m3u8
-
-#EXTINF:-1 tvg-id="ext" tvg-name="OK Salzwedel (1080p) [Not 24/7]" tvg-logo="" group-title="Yedek",OK Salzwedel (1080p) [Not 24/7]
-http://58bd5b7a98e04.streamlock.net/medienasa-live/ok-salzwedel_high/playlist.m3u8
-
-#EXTINF:-1 tvg-id="ext" tvg-name="OK Stendal (1080p)" tvg-logo="" group-title="Yedek",OK Stendal (1080p)
-http://58bd5b7a98e04.streamlock.net/medienasa-live/ok-stendal_high/playlist.m3u8
-
-#EXTINF:-1 tvg-id="ext" tvg-name="One Music Television" tvg-logo="" group-title="Yedek",One Music Television
-https://oneapp.b-cdn.net/1080p/index.m3u8
-
-#EXTINF:-1 tvg-id="ext" tvg-name="ProSieben (1080p)" tvg-logo="" group-title="Yedek",ProSieben (1080p)
-https://dash4.antik.sk/live/test_pro_sieben_tizen/playlist.m3u8
-
-#EXTINF:-1 tvg-id="ext" tvg-name="RTL (Germany)" tvg-logo="" group-title="Yedek",RTL (Germany)
-https://dash4.antik.sk/live/test_rtl_ger_tizen/playlist.m3u8
-
-#EXTINF:-1 tvg-id="ext" tvg-name="RTL Super" tvg-logo="" group-title="Yedek",RTL Super
-https://dash4.antik.sk/live/test_super_rtl_tizen/playlist.m3u8
-
-#EXTINF:-1 tvg-id="ext" tvg-name="RTL Zwei" tvg-logo="" group-title="Yedek",RTL Zwei
-https://dash4.antik.sk/live/test_rtl_zwei_tizen/playlist.m3u8
-
-#EXTINF:-1 tvg-id="ext" tvg-name="Saarland Fernsehen 1 (1080p)" tvg-logo="" group-title="Yedek",Saarland Fernsehen 1 (1080p)
-https://saarland1.iptv-playoutcenter.de/saarland1/saarland1.stream_1/playlist.m3u8
-
-#EXTINF:-1 tvg-id="ext" tvg-name="Saarland Fernsehen 2 (720p) [Not 24/7]" tvg-logo="" group-title="Yedek",Saarland Fernsehen 2 (720p) [Not 24/7]
-https://saarland2.iptv-playoutcenter.de/saarland2/saarland2.stream_2/playlist.m3u8
-
-#EXTINF:-1 tvg-id="ext" tvg-name="Sabrina: Total verhext!" tvg-logo="" group-title="Yedek",Sabrina: Total verhext!
-https://jmp2.uk/plu-622f40c901d4b70007ad7609.m3u8
-
-#EXTINF:-1 tvg-id="ext" tvg-name="Sachsen Eins (1080p)" tvg-logo="" group-title="Yedek",Sachsen Eins (1080p)
-https://sachsen1.iptv-playoutcenter.de/sachsen1/sachsen1.stream_1/playlist.m3u8
-
-#EXTINF:-1 tvg-id="ext" tvg-name="Sachsen Fernsehen Chemnitz (1080p)" tvg-logo="" group-title="Yedek",Sachsen Fernsehen Chemnitz (1080p)
-https://chemnitz.iptv-playoutcenter.de/chemnitz/chemnitzfernsehen.stream_1/playlist.m3u8
-
-#EXTINF:-1 tvg-id="ext" tvg-name="Sachsen Fernsehen Leipzig (1080p)" tvg-logo="" group-title="Yedek",Sachsen Fernsehen Leipzig (1080p)
-https://leipzig.iptv-playoutcenter.de/leipzig/leipzigfernsehen.stream_1/playlist.m3u8
-
-#EXTINF:-1 tvg-id="ext" tvg-name="SAT.1 Gold (576p)" tvg-logo="" group-title="Yedek",SAT.1 Gold (576p)
-https://dash4.antik.sk/live/test_sat_eins_gold_tizen/playlist.m3u8
-
-#EXTINF:-1 tvg-id="ext" tvg-name="sixx" tvg-logo="" group-title="Yedek",sixx
-https://dash4.antik.sk/live/test_sixx_tizen/playlist.m3u8
-
-#EXTINF:-1 tvg-id="ext" tvg-name="SR Fernsehen (720p)" tvg-logo="" group-title="Yedek",SR Fernsehen (720p)
-https://srfs.akamaized.net/hls/live/689649/srfsgeo/index.m3u8
-
-#EXTINF:-1 tvg-id="ext" tvg-name="SWR Fernsehen HD" tvg-logo="" group-title="Yedek",SWR Fernsehen HD
-https://dash4.antik.sk/live/test_swr_tizen/playlist.m3u8
-
-#EXTINF:-1 tvg-id="ext" tvg-name="SWR Fernsehen Rheinland-Pfalz (720p) [Geo-blocked]" tvg-logo="" group-title="Yedek",SWR Fernsehen Rheinland-Pfalz (720p) [Geo-blocked]
-https://swrrpd-hls.akamaized.net/hls/live/2018676/swrrpd/master.m3u8
-
-#EXTINF:-1 tvg-id="ext" tvg-name="Takeshis Castle" tvg-logo="" group-title="Yedek",Takeshis Castle
-https://jmp2.uk/plu-6054a9f4bc8a5f000771504c.m3u8
-
-#EXTINF:-1 tvg-id="ext" tvg-name="VOX" tvg-logo="" group-title="Yedek",VOX
-https://dash4.antik.sk/live/test_vox_tizen/playlist.m3u8
-
-#EXTINF:-1 tvg-id="ext" tvg-name="WDR Fernsehen (720p)" tvg-logo="" group-title="Yedek",WDR Fernsehen (720p)
-https://wdr-live.ard-mcdn.de/wdr/live/hls/de/master.m3u8
-
-#EXTINF:-1 tvg-id="ext" tvg-name="WDR Fernsehen Bonn (720p) [Geo-blocked]" tvg-logo="" group-title="Yedek",WDR Fernsehen Bonn (720p) [Geo-blocked]
-https://wdrlokalzeit.akamaized.net/hls/live/2018021-b/wdrlz_bonn/master.m3u8
-
-#EXTINF:-1 tvg-id="ext" tvg-name="ZDF" tvg-logo="" group-title="Yedek",ZDF
-https://dash4.antik.sk/live/test_zdf_avc_25p/playlist.m3u8
-
-#EXTINF:-1 tvg-id="ext" tvg-name="ZDF HD (540p)" tvg-logo="" group-title="Yedek",ZDF HD (540p)
-https://r.eu.cdn-redge.media/livehls/oeu/mt/live/zdf/live.livx/playlist.m3u8
-
-#EXTINF:-1 tvg-id="ext" tvg-name="ZDFinfo (720p)" tvg-logo="" group-title="Yedek",ZDFinfo (720p)
-https://r.eu.cdn-redge.media/livehls/oeu/mt/live/zdfinfo/live.livx/playlist.m3u8
-
-#EXTINF:-1 tvg-id="ext" tvg-name="ZDFneo (1080p)" tvg-logo="" group-title="Yedek",ZDFneo (1080p)
-https://r.eu.cdn-redge.media/livehls/oeu/mt/live/zdfneo/live.livx/playlist.m3u8
-
-#EXTINF:-1 tvg-id="ext" tvg-name="Zee One German (720p)" tvg-logo="" group-title="Yedek",Zee One German (720p)
-https://e4955b54.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1kZV9aZWVPbmVfSExT/playlist.m3u8
-
-#EXTINF:-1 tvg-id="ext" tvg-name="Zwei Music Television" tvg-logo="" group-title="Yedek",Zwei Music Television
-https://zweiapp.b-cdn.net/1080p/index.m3u8
-
-
 #EXTINF:-1 tvg-id="ext" tvg-name="A2TV (1080p)" tvg-logo="" group-title="TV_Genel",A2TV (1080p)
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/a2tv/a2tv.m3u8
 
@@ -1424,6 +1183,187 @@ https://kanal24-live.lg.mncdn.com/kanal24_turkmedya/live.m3u8
 
 #EXTINF:-1 tvg-id="ext" tvg-name="TV 4 (1080p)" tvg-logo="" group-title="TV_Genel",TV 4 (1080p)
 https://tv4-live.lg.mncdn.com/tv4_turkmedya/live.m3u8
+
+
+#EXTINF:-1 tvg-id="ext" tvg-name="ARD-alpha (720p)" tvg-logo="" group-title="Germany",ARD-alpha (720p)
+https://mcdn.br.de/br/fs/ard_alpha/hls/de/master.m3u8
+
+#EXTINF:-1 tvg-id="ext" tvg-name="arte (Germany) (720p) [Geo-blocked]" tvg-logo="" group-title="Germany",arte (Germany) (720p) [Geo-blocked]
+https://artesimulcast.akamaized.net/hls/live/2030993/artelive_de/index.m3u8
+
+#EXTINF:-1 tvg-id="ext" tvg-name="arte (Germany) HD" tvg-logo="" group-title="Germany",arte (Germany) HD
+https://dash4.antik.sk/live/test_arte_avc_25p/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ext" tvg-name="Augsburg TV (1080p)" tvg-logo="" group-title="Germany",Augsburg TV (1080p)
+https://stream02.welocal.stream/stream/fhd-augsburgtv_104951/ngrp:stream_all/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ext" tvg-name="Autentic History (1080p)" tvg-logo="" group-title="Germany",Autentic History (1080p)
+https://9e754fa707344ccca6d84955c8fcaf36.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RlaxxTV-eu_AutenticHistory/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ext" tvg-name="Bibel TV Impuls (720p)" tvg-logo="" group-title="Germany",Bibel TV Impuls (720p)
+https://bibeltv02.iptv-playoutcenter.de/bibeltv02/bibeltv02.stream_1/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ext" tvg-name="Bibel TV Musik (720p)" tvg-logo="" group-title="Germany",Bibel TV Musik (720p)
+https://bibeltv03.iptv-playoutcenter.de/bibeltv03/bibeltv03.stream_1/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ext" tvg-name="BR Fernsehen (720p)" tvg-logo="" group-title="Germany",BR Fernsehen (720p)
+https://mcdn.br.de/br/fs/bfs_nord/hls/de/master.m3u8
+
+#EXTINF:-1 tvg-id="ext" tvg-name="BR Fernsehen Sud (1080p)" tvg-logo="" group-title="Germany",BR Fernsehen Sud (1080p)
+https://mcdn.br.de/br/fs/bfs_sued/hls/de/master.m3u8
+
+#EXTINF:-1 tvg-id="ext" tvg-name="BTL TV (Netherlands) (1080p)" tvg-logo="" group-title="Germany",BTL TV (Netherlands) (1080p)
+https://cdn.liveplustv.com/v1/live/btl-tv/master.m3u8
+
+#EXTINF:-1 tvg-id="ext" tvg-name="Comedy Central (Germany)" tvg-logo="" group-title="Germany",Comedy Central (Germany)
+https://ma.anixa.tv/clips/stream/comedy_central/playlist.php
+
+#EXTINF:-1 tvg-id="ext" tvg-name="Curiosity Channel (720p)" tvg-logo="" group-title="Germany",Curiosity Channel (720p)
+https://jmp2.uk/plu-6576c20fb3801200084786c9.m3u8
+
+#EXTINF:-1 tvg-id="ext" tvg-name="Das Erste HD (1080p)" tvg-logo="" group-title="Germany",Das Erste HD (1080p)
+https://daserste-live.ard-mcdn.de/daserste/live/hls/int/master.m3u8
+
+#EXTINF:-1 tvg-id="ext" tvg-name="DASDING 90.8 (720p)" tvg-logo="" group-title="Germany",DASDING 90.8 (720p)
+https://swrdasdingvr-hls.akamaized.net/hls/live/2018681/dasdingvr/master.m3u8
+
+#EXTINF:-1 tvg-id="ext" tvg-name="Deluxe Dance (1080p)" tvg-logo="" group-title="Germany",Deluxe Dance (1080p)
+https://sdn-global-live-streaming-packager-cache.3qsdn.com/64733/64733_264_live.m3u8
+
+#EXTINF:-1 tvg-id="ext" tvg-name="Deluxe Lounge (720p)" tvg-logo="" group-title="Germany",Deluxe Lounge (720p)
+https://jmp2.uk/stvp-CHAJ0500413A
+
+#EXTINF:-1 tvg-id="ext" tvg-name="Deluxe Music (720p)" tvg-logo="" group-title="Germany",Deluxe Music (720p)
+https://sdn-global-live-streaming-packager-cache.3qsdn.com/13456/13456_264_live.m3u8
+
+#EXTINF:-1 tvg-id="ext" tvg-name="Deluxe Rap (1080p)" tvg-logo="" group-title="Germany",Deluxe Rap (1080p)
+https://sdn-global-live-streaming-packager-cache.3qsdn.com/65183/65183_264_live.m3u8
+
+#EXTINF:-1 tvg-id="ext" tvg-name="DW Russian (1080p)" tvg-logo="" group-title="Germany",DW Russian (1080p)
+https://dwamdstream110.akamaized.net/hls/live/2017971/dwstream110/master.m3u8
+
+#EXTINF:-1 tvg-id="ext" tvg-name="Eurosport 1 Deutschland" tvg-logo="" group-title="Germany",Eurosport 1 Deutschland
+http://90.183.52.46:4000/play/a06v/index.m3u8
+
+#EXTINF:-1 tvg-id="ext" tvg-name="Grjngo Western Movies (720p)" tvg-logo="" group-title="Germany",Grjngo Western Movies (720p)
+https://amogonetworx-grjngo-3-dk.samsung.wurl.tv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ext" tvg-name="hr-fernsehen HD" tvg-logo="" group-title="Germany",hr-fernsehen HD
+https://dash4.antik.sk/live/test_hr_tizen/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ext" tvg-name="kabel eins" tvg-logo="" group-title="Germany",kabel eins
+https://dash4.antik.sk/live/test_kabel_eins_tizen/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ext" tvg-name="KiKA HD" tvg-logo="" group-title="Germany",KiKA HD
+https://dash4.antik.sk/live/test_kika_tizen/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ext" tvg-name="KulturMD (1080p)" tvg-logo="" group-title="Germany",KulturMD (1080p)
+http://58bd5b7a98e04.streamlock.net/medienasa-live/kulturmd_high/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ext" tvg-name="labor14 (720p)" tvg-logo="" group-title="Germany",labor14 (720p)
+https://5acade5fc0c29.streamlock.net/OKGera/tmbz_live_high.stream/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ext" tvg-name="MTV (Germany)" tvg-logo="" group-title="Germany",MTV (Germany)
+https://ma.anixa.tv/clips/stream/mtv/playlist.php
+
+#EXTINF:-1 tvg-id="ext" tvg-name="Munchen TV (1080p) [Not 24/7]" tvg-logo="" group-title="Germany",Munchen TV (1080p) [Not 24/7]
+https://muenchentv.iptv-playoutcenter.de/muenchentv/muenchentv.stream_1/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ext" tvg-name="n-tv" tvg-logo="" group-title="Germany",n-tv
+https://dash4.antik.sk/live/test_ntv_tizen/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ext" tvg-name="NDR Fernsehen" tvg-logo="" group-title="Germany",NDR Fernsehen
+https://mcdn.ndr.de/ndr/hls/ndr_fs/ndr_hh/master.m3u8
+
+#EXTINF:-1 tvg-id="ext" tvg-name="Nick/Comedy Central+1" tvg-logo="" group-title="Germany",Nick/Comedy Central+1
+http://90.183.52.46:4000/play/a046/index.m3u8
+
+#EXTINF:-1 tvg-id="ext" tvg-name="Nitro" tvg-logo="" group-title="Germany",Nitro
+https://dash4.antik.sk/live/test_rtl_nitro_tizen/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ext" tvg-name="noa4 Hamburg (1080p)" tvg-logo="" group-title="Germany",noa4 Hamburg (1080p)
+https://hls1.wtnet.de/noa4hh/apple/wifi6500.m3u8
+
+#EXTINF:-1 tvg-id="ext" tvg-name="OK Dessau (1080p) [Not 24/7]" tvg-logo="" group-title="Germany",OK Dessau (1080p) [Not 24/7]
+http://58bd5b7a98e04.streamlock.net/medienasa-live/ok-dessau_high/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ext" tvg-name="OK Flensburg (576p)" tvg-logo="" group-title="Germany",OK Flensburg (576p)
+https://live-cdn.oksh.de/play/hls/flensburgtv/index.m3u8
+
+#EXTINF:-1 tvg-id="ext" tvg-name="OK Kiel (576p)" tvg-logo="" group-title="Germany",OK Kiel (576p)
+https://live-cdn.oksh.de/play/hls/kieltv/index.m3u8
+
+#EXTINF:-1 tvg-id="ext" tvg-name="OK Merseburg-Querfurt (1080p) [Not 24/7]" tvg-logo="" group-title="Germany",OK Merseburg-Querfurt (1080p) [Not 24/7]
+http://58bd5b7a98e04.streamlock.net/medienasa-live/ok-merseburg_high/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ext" tvg-name="OK Salzwedel (1080p) [Not 24/7]" tvg-logo="" group-title="Germany",OK Salzwedel (1080p) [Not 24/7]
+http://58bd5b7a98e04.streamlock.net/medienasa-live/ok-salzwedel_high/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ext" tvg-name="OK Stendal (1080p)" tvg-logo="" group-title="Germany",OK Stendal (1080p)
+http://58bd5b7a98e04.streamlock.net/medienasa-live/ok-stendal_high/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ext" tvg-name="ProSieben (1080p)" tvg-logo="" group-title="Germany",ProSieben (1080p)
+https://dash4.antik.sk/live/test_pro_sieben_tizen/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ext" tvg-name="RTL (Germany)" tvg-logo="" group-title="Germany",RTL (Germany)
+https://dash4.antik.sk/live/test_rtl_ger_tizen/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ext" tvg-name="RTL Super" tvg-logo="" group-title="Germany",RTL Super
+https://dash4.antik.sk/live/test_super_rtl_tizen/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ext" tvg-name="RTL Zwei" tvg-logo="" group-title="Germany",RTL Zwei
+https://dash4.antik.sk/live/test_rtl_zwei_tizen/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ext" tvg-name="Saarland Fernsehen 1 (1080p)" tvg-logo="" group-title="Germany",Saarland Fernsehen 1 (1080p)
+https://saarland1.iptv-playoutcenter.de/saarland1/saarland1.stream_1/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ext" tvg-name="Saarland Fernsehen 2 (720p) [Not 24/7]" tvg-logo="" group-title="Germany",Saarland Fernsehen 2 (720p) [Not 24/7]
+https://saarland2.iptv-playoutcenter.de/saarland2/saarland2.stream_2/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ext" tvg-name="Sabrina: Total verhext!" tvg-logo="" group-title="Germany",Sabrina: Total verhext!
+https://jmp2.uk/plu-622f40c901d4b70007ad7609.m3u8
+
+#EXTINF:-1 tvg-id="ext" tvg-name="Sachsen Eins (1080p)" tvg-logo="" group-title="Germany",Sachsen Eins (1080p)
+https://sachsen1.iptv-playoutcenter.de/sachsen1/sachsen1.stream_1/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ext" tvg-name="SAT.1 Gold (576p)" tvg-logo="" group-title="Germany",SAT.1 Gold (576p)
+https://dash4.antik.sk/live/test_sat_eins_gold_tizen/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ext" tvg-name="sixx" tvg-logo="" group-title="Germany",sixx
+https://dash4.antik.sk/live/test_sixx_tizen/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ext" tvg-name="SR Fernsehen (720p)" tvg-logo="" group-title="Germany",SR Fernsehen (720p)
+https://srfs.akamaized.net/hls/live/689649/srfsgeo/index.m3u8
+
+#EXTINF:-1 tvg-id="ext" tvg-name="SWR Fernsehen HD" tvg-logo="" group-title="Germany",SWR Fernsehen HD
+https://dash4.antik.sk/live/test_swr_tizen/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ext" tvg-name="SWR Fernsehen Rheinland-Pfalz (720p) [Geo-blocked]" tvg-logo="" group-title="Germany",SWR Fernsehen Rheinland-Pfalz (720p) [Geo-blocked]
+https://swrrpd-hls.akamaized.net/hls/live/2018676/swrrpd/master.m3u8
+
+#EXTINF:-1 tvg-id="ext" tvg-name="VOX" tvg-logo="" group-title="Germany",VOX
+https://dash4.antik.sk/live/test_vox_tizen/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ext" tvg-name="WDR Fernsehen (720p)" tvg-logo="" group-title="Germany",WDR Fernsehen (720p)
+https://wdr-live.ard-mcdn.de/wdr/live/hls/de/master.m3u8
+
+#EXTINF:-1 tvg-id="ext" tvg-name="WDR Fernsehen Bonn (720p) [Geo-blocked]" tvg-logo="" group-title="Germany",WDR Fernsehen Bonn (720p) [Geo-blocked]
+https://wdrlokalzeit.akamaized.net/hls/live/2018021-b/wdrlz_bonn/master.m3u8
+
+#EXTINF:-1 tvg-id="ext" tvg-name="ZDF" tvg-logo="" group-title="Germany",ZDF
+https://dash4.antik.sk/live/test_zdf_avc_25p/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ext" tvg-name="ZDF HD (540p)" tvg-logo="" group-title="Germany",ZDF HD (540p)
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/zdf/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ext" tvg-name="ZDFinfo (720p)" tvg-logo="" group-title="Germany",ZDFinfo (720p)
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/zdfinfo/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ext" tvg-name="ZDFneo (1080p)" tvg-logo="" group-title="Germany",ZDFneo (1080p)
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/zdfneo/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ext" tvg-name="Zee One German (720p)" tvg-logo="" group-title="Germany",Zee One German (720p)
+https://e4955b54.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1kZV9aZWVPbmVfSExT/playlist.m3u8
 
 
 
